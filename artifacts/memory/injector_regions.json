@@ -1,0 +1,1786 @@
+[
+ {
+  "base": "0x000000007FFE0000",
+  "size": 4096,
+  "protect": "R",
+  "type": 131072,
+  "file": "inj_000000007FFE0000_00001000_R.bin",
+  "sha256": "d13d777540c7a1ec"
+ },
+ {
+  "base": "0x000000007FFE3000",
+  "size": 4096,
+  "protect": "R",
+  "type": 131072,
+  "file": "inj_000000007FFE3000_00001000_R.bin",
+  "sha256": "9b129300dd148609"
+ },
+ {
+  "base": "0x000000A3D91CA000",
+  "size": 24576,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_000000A3D91CA000_00006000_RW.bin",
+  "sha256": "a76d53ff5b6569a7"
+ },
+ {
+  "base": "0x000000A3D9389000",
+  "size": 12288,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_000000A3D9389000_00003000_RW.bin",
+  "sha256": "e2fc4808ac9d59b4"
+ },
+ {
+  "base": "0x000000A3D9392000",
+  "size": 16384,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_000000A3D9392000_00004000_RW.bin",
+  "sha256": "34836782dd83258b"
+ },
+ {
+  "base": "0x000000A3D97FD000",
+  "size": 12288,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_000000A3D97FD000_00003000_RW.bin",
+  "sha256": "6074287d05f8e826"
+ },
+ {
+  "base": "0x000000A3D98FD000",
+  "size": 12288,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_000000A3D98FD000_00003000_RW.bin",
+  "sha256": "cc89e8330593964b"
+ },
+ {
+  "base": "0x0000025AE4E60000",
+  "size": 4096,
+  "protect": "RW",
+  "type": 262144,
+  "file": "inj_0000025AE4E60000_00001000_RW.bin",
+  "sha256": "ad7facb2586fc6e9"
+ },
+ {
+  "base": "0x0000025AE4E70000",
+  "size": 65536,
+  "protect": "RW",
+  "type": 262144,
+  "file": "inj_0000025AE4E70000_00010000_RW.bin",
+  "sha256": "0488e4efd6ead787"
+ },
+ {
+  "base": "0x0000025AE4E80000",
+  "size": 172032,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE4E80000_0002A000_R.bin",
+  "sha256": "4b10bbeae9154c8c"
+ },
+ {
+  "base": "0x0000025AE4EB0000",
+  "size": 16384,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE4EB0000_00004000_R.bin",
+  "sha256": "ccbba18ea12a3f6a"
+ },
+ {
+  "base": "0x0000025AE4EC0000",
+  "size": 4096,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE4EC0000_00001000_R.bin",
+  "sha256": "081cdd365c5f57fd"
+ },
+ {
+  "base": "0x0000025AE4ED0000",
+  "size": 8192,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_0000025AE4ED0000_00002000_RW.bin",
+  "sha256": "22a71f7d5e990807"
+ },
+ {
+  "base": "0x0000025AE4EE0000",
+  "size": 200704,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE4EE0000_00031000_R.bin",
+  "sha256": "e0e7860195b2e317"
+ },
+ {
+  "base": "0x0000025AE4F20000",
+  "size": 12288,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE4F20000_00003000_R.bin",
+  "sha256": "b93c37e93950544f"
+ },
+ {
+  "base": "0x0000025AE4F30000",
+  "size": 94208,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE4F30000_00017000_R.bin",
+  "sha256": "9b894209f8a9900a"
+ },
+ {
+  "base": "0x0000025AE4F50000",
+  "size": 94208,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE4F50000_00017000_R.bin",
+  "sha256": "6720f7e87aaaff99"
+ },
+ {
+  "base": "0x0000025AE4F70000",
+  "size": 36864,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE4F70000_00009000_R.bin",
+  "sha256": "35b78d2f6d705519"
+ },
+ {
+  "base": "0x0000025AE4F80000",
+  "size": 49152,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE4F80000_0000C000_R.bin",
+  "sha256": "ed9939fab0fa625d"
+ },
+ {
+  "base": "0x0000025AE4F90000",
+  "size": 8192,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_0000025AE4F90000_00002000_RW.bin",
+  "sha256": "11e0d3892a108c13"
+ },
+ {
+  "base": "0x0000025AE5000000",
+  "size": 135168,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_0000025AE5000000_00021000_RW.bin",
+  "sha256": "abcc3b3d46807553"
+ },
+ {
+  "base": "0x0000025AE5100000",
+  "size": 12288,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE5100000_00003000_R.bin",
+  "sha256": "b93c37e93950544f"
+ },
+ {
+  "base": "0x0000025AE5110000",
+  "size": 864256,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE5110000_000D3000_R.bin",
+  "sha256": "8f609f3cbf874f39"
+ },
+ {
+  "base": "0x0000025AE51F0000",
+  "size": 200704,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE51F0000_00031000_R.bin",
+  "sha256": "e0e7860195b2e317"
+ },
+ {
+  "base": "0x0000025AE5230000",
+  "size": 245760,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE5230000_0003C000_R.bin",
+  "sha256": "aa709b9832d36802"
+ },
+ {
+  "base": "0x0000025AE5430000",
+  "size": 32768,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE5430000_00008000_R.bin",
+  "sha256": "50982d85a360ff79"
+ },
+ {
+  "base": "0x0000025AE5440000",
+  "size": 1576960,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE5440000_00181000_R.bin",
+  "sha256": "4f3ad021cc8b788f"
+ },
+ {
+  "base": "0x0000025AE55D0000",
+  "size": 28672,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE55D0000_00007000_R.bin",
+  "sha256": "b031c5bbb303a5f9"
+ },
+ {
+  "base": "0x0000025AE55E0000",
+  "size": 4096,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_0000025AE55E0000_00001000_RW.bin",
+  "sha256": "342c80f89c0a10c3"
+ },
+ {
+  "base": "0x0000025AE55F0000",
+  "size": 4096,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_0000025AE55F0000_00001000_RW.bin",
+  "sha256": "343fb79c92fa0ad0"
+ },
+ {
+  "base": "0x0000025AE5600000",
+  "size": 24576,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE5600000_00006000_R.bin",
+  "sha256": "137e9110b20f9222"
+ },
+ {
+  "base": "0x0000025AE5610000",
+  "size": 8192,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_0000025AE5610000_00002000_RW.bin",
+  "sha256": "6c856c858e2c1986"
+ },
+ {
+  "base": "0x0000025AE5620000",
+  "size": 1679360,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE5620000_0019A000_R.bin",
+  "sha256": "93b509ea5009db0e"
+ },
+ {
+  "base": "0x0000025AE6A30000",
+  "size": 12288,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE6A30000_00003000_R.bin",
+  "sha256": "55e01403bbd58d33"
+ },
+ {
+  "base": "0x0000025AE6A90000",
+  "size": 32768,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_0000025AE6A90000_00008000_RW.bin",
+  "sha256": "5eb958c12dbcfc67"
+ },
+ {
+  "base": "0x0000025AE6AA0000",
+  "size": 4096,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_0000025AE6AA0000_00001000_RW.bin",
+  "sha256": "a40b7f40eb33b4ca"
+ },
+ {
+  "base": "0x0000025AE6B10000",
+  "size": 8192,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_0000025AE6B10000_00002000_RW.bin",
+  "sha256": "7ddf327caba099f9"
+ },
+ {
+  "base": "0x0000025AE6BB0000",
+  "size": 32768,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_0000025AE6BB0000_00008000_RW.bin",
+  "sha256": "f492b6a931b800bc"
+ },
+ {
+  "base": "0x0000025AE6BC0000",
+  "size": 8192,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_0000025AE6BC0000_00002000_RW.bin",
+  "sha256": "05e106df2ab4ce53"
+ },
+ {
+  "base": "0x0000025AE6CE0000",
+  "size": 24576,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_0000025AE6CE0000_00006000_RW.bin",
+  "sha256": "46e9f9345386993a"
+ },
+ {
+  "base": "0x0000025AE6CF0000",
+  "size": 4096,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_0000025AE6CF0000_00001000_RW.bin",
+  "sha256": "0f2accfc94b4759b"
+ },
+ {
+  "base": "0x0000025AE6DF0000",
+  "size": 3387392,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE6DF0000_0033B000_R.bin",
+  "sha256": "1a6c53327090607a"
+ },
+ {
+  "base": "0x0000025AE7450000",
+  "size": 995328,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_0000025AE7450000_000F3000_RW.bin",
+  "sha256": "c229ec4c9bdbd2b9"
+ },
+ {
+  "base": "0x0000025AE9AB0000",
+  "size": 20185088,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AE9AB0000_01340000_R.bin",
+  "sha256": "4d602f62ea3cb34e"
+ },
+ {
+  "base": "0x0000025AEADF0000",
+  "size": 1449984,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_0000025AEADF0000_00162000_R.bin",
+  "sha256": "76c9cdad7096e757"
+ },
+ {
+  "base": "0x00007FF4E38B0000",
+  "size": 20480,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_00007FF4E38B0000_00005000_R.bin",
+  "sha256": "277989172ef2841a"
+ },
+ {
+  "base": "0x00007FF5E59D0000",
+  "size": 4096,
+  "protect": "RW",
+  "type": 131072,
+  "file": "inj_00007FF5E59D0000_00001000_RW.bin",
+  "sha256": "ad7facb2586fc6e9"
+ },
+ {
+  "base": "0x00007FF5E59E0000",
+  "size": 4096,
+  "protect": "R",
+  "type": 262144,
+  "file": "inj_00007FF5E59E0000_00001000_R.bin",
+  "sha256": "f0c500e2401e1aee"
+ },
+ {
+  "base": "0x00007FF7985F0000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FF7985F0000_00001000_R.bin",
+  "sha256": "0d3156ff80c39118"
+ },
+ {
+  "base": "0x00007FF7985F1000",
+  "size": 212992,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FF7985F1000_00034000_RX.bin",
+  "sha256": "7a1d04ab9aece453"
+ },
+ {
+  "base": "0x00007FF798625000",
+  "size": 110592,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FF798625000_0001B000_R.bin",
+  "sha256": "8e34806648d3894f"
+ },
+ {
+  "base": "0x00007FF798640000",
+  "size": 24576,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FF798640000_00006000_RW.bin",
+  "sha256": "99dba8293f3d83c6"
+ },
+ {
+  "base": "0x00007FF798646000",
+  "size": 12288,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FF798646000_00003000_R.bin",
+  "sha256": "e65f2f2c735e0c25"
+ },
+ {
+  "base": "0x00007FF798649000",
+  "size": 212992,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FF798649000_00034000_RX.bin",
+  "sha256": "22e220337f177ce1"
+ },
+ {
+  "base": "0x00007FF79867D000",
+  "size": 24576,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FF79867D000_00006000_RW.bin",
+  "sha256": "5befbb32fcc8b4de"
+ },
+ {
+  "base": "0x00007FF798683000",
+  "size": 9814016,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FF798683000_0095C000_RX.bin",
+  "sha256": "aaeb667b5ed5d1b9"
+ },
+ {
+  "base": "0x00007FF798FDF000",
+  "size": 4096,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FF798FDF000_00001000_RW.bin",
+  "sha256": "e248e0afccbe6835"
+ },
+ {
+  "base": "0x00007FF798FE0000",
+  "size": 16822272,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FF798FE0000_0100B000_RX.bin",
+  "sha256": "3ee4ef3166c902ec"
+ },
+ {
+  "base": "0x00007FF799FEB000",
+  "size": 8192,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FF799FEB000_00002000_R.bin",
+  "sha256": "0c8a8fff7504b8e1"
+ },
+ {
+  "base": "0x00007FFC53E20000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC53E20000_00001000_R.bin",
+  "sha256": "0111a7acf30597e9"
+ },
+ {
+  "base": "0x00007FFC53E21000",
+  "size": 323584,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC53E21000_0004F000_RX.bin",
+  "sha256": "16640b385e87ace7"
+ },
+ {
+  "base": "0x00007FFC53E70000",
+  "size": 188416,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC53E70000_0002E000_R.bin",
+  "sha256": "66db71a69fbaec73"
+ },
+ {
+  "base": "0x00007FFC53E9E000",
+  "size": 16384,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC53E9E000_00004000_RW.bin",
+  "sha256": "7070b8ebec4a5fcf"
+ },
+ {
+  "base": "0x00007FFC53EA2000",
+  "size": 24576,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC53EA2000_00006000_R.bin",
+  "sha256": "c194a257b259906f"
+ },
+ {
+  "base": "0x00007FFC53F30000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC53F30000_00001000_R.bin",
+  "sha256": "1d871c235c9da05c"
+ },
+ {
+  "base": "0x00007FFC53F31000",
+  "size": 77824,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC53F31000_00013000_RX.bin",
+  "sha256": "5ad8f0fbd57c3d78"
+ },
+ {
+  "base": "0x00007FFC53F44000",
+  "size": 20480,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC53F44000_00005000_R.bin",
+  "sha256": "64b239bc6e21f582"
+ },
+ {
+  "base": "0x00007FFC53F49000",
+  "size": 4096,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC53F49000_00001000_RW.bin",
+  "sha256": "abb8417bc296125e"
+ },
+ {
+  "base": "0x00007FFC53F4A000",
+  "size": 16384,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC53F4A000_00004000_R.bin",
+  "sha256": "0792a1f1e749aff7"
+ },
+ {
+  "base": "0x00007FFC56480000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC56480000_00001000_R.bin",
+  "sha256": "518152e257d60229"
+ },
+ {
+  "base": "0x00007FFC56481000",
+  "size": 1011712,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC56481000_000F7000_RX.bin",
+  "sha256": "e45e520071953c0a"
+ },
+ {
+  "base": "0x00007FFC56578000",
+  "size": 229376,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC56578000_00038000_R.bin",
+  "sha256": "f2ec0af1a0d76d22"
+ },
+ {
+  "base": "0x00007FFC565B0000",
+  "size": 12288,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC565B0000_00003000_RW.bin",
+  "sha256": "5e75081e6eb40375"
+ },
+ {
+  "base": "0x00007FFC565B3000",
+  "size": 73728,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC565B3000_00012000_R.bin",
+  "sha256": "7eb77123b2e40055"
+ },
+ {
+  "base": "0x00007FFC565C5000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC565C5000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC565D0000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC565D0000_00001000_R.bin",
+  "sha256": "8ab1750e2bb13eca"
+ },
+ {
+  "base": "0x00007FFC565D1000",
+  "size": 356352,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC565D1000_00057000_RX.bin",
+  "sha256": "9a7c7599129b2d96"
+ },
+ {
+  "base": "0x00007FFC56628000",
+  "size": 655360,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC56628000_000A0000_R.bin",
+  "sha256": "b298397308e8b520"
+ },
+ {
+  "base": "0x00007FFC566C8000",
+  "size": 4096,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC566C8000_00001000_RW.bin",
+  "sha256": "56afe4f4e6c9abbb"
+ },
+ {
+  "base": "0x00007FFC566C9000",
+  "size": 24576,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC566C9000_00006000_R.bin",
+  "sha256": "9e19e195993cbc7f"
+ },
+ {
+  "base": "0x00007FFC566CF000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC566CF000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC6C450000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC6C450000_00001000_R.bin",
+  "sha256": "3107ec1847413396"
+ },
+ {
+  "base": "0x00007FFC6C451000",
+  "size": 16384,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC6C451000_00004000_RX.bin",
+  "sha256": "00c5075977ff69dc"
+ },
+ {
+  "base": "0x00007FFC6C455000",
+  "size": 8192,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC6C455000_00002000_R.bin",
+  "sha256": "7fa140b415e5e3da"
+ },
+ {
+  "base": "0x00007FFC6C457000",
+  "size": 4096,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC6C457000_00001000_RW.bin",
+  "sha256": "e9e5c60f0a9523e7"
+ },
+ {
+  "base": "0x00007FFC6C458000",
+  "size": 12288,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC6C458000_00003000_R.bin",
+  "sha256": "d053f088a1841b00"
+ },
+ {
+  "base": "0x00007FFC6DAB0000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC6DAB0000_00001000_R.bin",
+  "sha256": "64583357f59f762c"
+ },
+ {
+  "base": "0x00007FFC6DAB1000",
+  "size": 315392,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC6DAB1000_0004D000_RX.bin",
+  "sha256": "53471d24d61353ff"
+ },
+ {
+  "base": "0x00007FFC6DAFE000",
+  "size": 94208,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC6DAFE000_00017000_R.bin",
+  "sha256": "6c09649d2cba811d"
+ },
+ {
+  "base": "0x00007FFC6DB15000",
+  "size": 8192,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC6DB15000_00002000_RW.bin",
+  "sha256": "a17974c61e2d9df4"
+ },
+ {
+  "base": "0x00007FFC6DB17000",
+  "size": 57344,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC6DB17000_0000E000_R.bin",
+  "sha256": "7981c6a6f2f5aaae"
+ },
+ {
+  "base": "0x00007FFC6DB25000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC6DB25000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC86E80000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC86E80000_00001000_R.bin",
+  "sha256": "ec96291e9a7db76b"
+ },
+ {
+  "base": "0x00007FFC86E81000",
+  "size": 430080,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC86E81000_00069000_RX.bin",
+  "sha256": "f1ef3a16478434d1"
+ },
+ {
+  "base": "0x00007FFC86EEA000",
+  "size": 208896,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC86EEA000_00033000_R.bin",
+  "sha256": "7aea4ce1f1231aeb"
+ },
+ {
+  "base": "0x00007FFC86F1D000",
+  "size": 12288,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC86F1D000_00003000_RW.bin",
+  "sha256": "6edd29a50c9597d2"
+ },
+ {
+  "base": "0x00007FFC86F20000",
+  "size": 40960,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC86F20000_0000A000_R.bin",
+  "sha256": "c64faf25c916a295"
+ },
+ {
+  "base": "0x00007FFC86F2A000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC86F2A000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC89F50000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC89F50000_00001000_R.bin",
+  "sha256": "c83b2863f9cfe458"
+ },
+ {
+  "base": "0x00007FFC89F51000",
+  "size": 45056,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC89F51000_0000B000_RX.bin",
+  "sha256": "58922452cfb4fdea"
+ },
+ {
+  "base": "0x00007FFC89F5C000",
+  "size": 40960,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC89F5C000_0000A000_R.bin",
+  "sha256": "73b60a0a3e7e32b4"
+ },
+ {
+  "base": "0x00007FFC89F66000",
+  "size": 4096,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC89F66000_00001000_RW.bin",
+  "sha256": "11ab1fa7ef060ffa"
+ },
+ {
+  "base": "0x00007FFC89F67000",
+  "size": 16384,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC89F67000_00004000_R.bin",
+  "sha256": "fd798bca987967ef"
+ },
+ {
+  "base": "0x00007FFC89F6B000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC89F6B000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC8B350000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8B350000_00001000_R.bin",
+  "sha256": "b5f6c541e9671868"
+ },
+ {
+  "base": "0x00007FFC8B351000",
+  "size": 1015808,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8B351000_000F8000_RX.bin",
+  "sha256": "fc74cc6fc90bc59a"
+ },
+ {
+  "base": "0x00007FFC8B449000",
+  "size": 258048,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8B449000_0003F000_R.bin",
+  "sha256": "37b17e9ae562d3f4"
+ },
+ {
+  "base": "0x00007FFC8B488000",
+  "size": 12288,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8B488000_00003000_RW.bin",
+  "sha256": "7b5eb7b0c9f6f4b6"
+ },
+ {
+  "base": "0x00007FFC8B48B000",
+  "size": 69632,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8B48B000_00011000_R.bin",
+  "sha256": "ae7148a56b3a8d36"
+ },
+ {
+  "base": "0x00007FFC8B49C000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8B49C000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC8B4A0000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8B4A0000_00001000_R.bin",
+  "sha256": "8e9ba95d0aacd4ff"
+ },
+ {
+  "base": "0x00007FFC8B4A1000",
+  "size": 49152,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8B4A1000_0000C000_RX.bin",
+  "sha256": "432ae146b8768dc5"
+ },
+ {
+  "base": "0x00007FFC8B4AD000",
+  "size": 73728,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8B4AD000_00012000_R.bin",
+  "sha256": "08166508a45dd8ce"
+ },
+ {
+  "base": "0x00007FFC8B4BF000",
+  "size": 4096,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8B4BF000_00001000_RW.bin",
+  "sha256": "bad510cd3cc75be8"
+ },
+ {
+  "base": "0x00007FFC8B4C0000",
+  "size": 28672,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8B4C0000_00007000_R.bin",
+  "sha256": "d4fbfaa3c07bc598"
+ },
+ {
+  "base": "0x00007FFC8B4D0000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8B4D0000_00001000_R.bin",
+  "sha256": "e950cd1136133cf5"
+ },
+ {
+  "base": "0x00007FFC8B4D1000",
+  "size": 1748992,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8B4D1000_001AB000_RX.bin",
+  "sha256": "0aac781f90a87d05"
+ },
+ {
+  "base": "0x00007FFC8B67C000",
+  "size": 2097152,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8B67C000_00200000_R.bin",
+  "sha256": "86828ba9a3f01f6a"
+ },
+ {
+  "base": "0x00007FFC8B87C000",
+  "size": 16384,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8B87C000_00004000_RW.bin",
+  "sha256": "023341866c604d7a"
+ },
+ {
+  "base": "0x00007FFC8B880000",
+  "size": 4096,
+  "protect": "WC",
+  "type": 16777216,
+  "file": "inj_00007FFC8B880000_00001000_WC.bin",
+  "sha256": "ad7facb2586fc6e9"
+ },
+ {
+  "base": "0x00007FFC8B881000",
+  "size": 16384,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8B881000_00004000_RW.bin",
+  "sha256": "bf06ad207438cce7"
+ },
+ {
+  "base": "0x00007FFC8B885000",
+  "size": 4096,
+  "protect": "WC",
+  "type": 16777216,
+  "file": "inj_00007FFC8B885000_00001000_WC.bin",
+  "sha256": "ad7facb2586fc6e9"
+ },
+ {
+  "base": "0x00007FFC8B886000",
+  "size": 4096,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8B886000_00001000_RW.bin",
+  "sha256": "a00ffe9baae60ed8"
+ },
+ {
+  "base": "0x00007FFC8B887000",
+  "size": 327680,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8B887000_00050000_R.bin",
+  "sha256": "8b522bf5841fbd0c"
+ },
+ {
+  "base": "0x00007FFC8B8D7000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8B8D7000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC8BB30000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8BB30000_00001000_R.bin",
+  "sha256": "fa4d6c7ac9799d3a"
+ },
+ {
+  "base": "0x00007FFC8BB31000",
+  "size": 737280,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8BB31000_000B4000_RX.bin",
+  "sha256": "058840c77e2e9989"
+ },
+ {
+  "base": "0x00007FFC8BBE5000",
+  "size": 339968,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8BBE5000_00053000_R.bin",
+  "sha256": "f399cdecb21f0546"
+ },
+ {
+  "base": "0x00007FFC8BC38000",
+  "size": 20480,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8BC38000_00005000_RW.bin",
+  "sha256": "34b151176751b7f2"
+ },
+ {
+  "base": "0x00007FFC8BC3D000",
+  "size": 114688,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8BC3D000_0001C000_R.bin",
+  "sha256": "1e3cac7845edd341"
+ },
+ {
+  "base": "0x00007FFC8BC59000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8BC59000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC8BC60000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8BC60000_00001000_R.bin",
+  "sha256": "813ae92ac7d12b47"
+ },
+ {
+  "base": "0x00007FFC8BC61000",
+  "size": 532480,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8BC61000_00082000_RX.bin",
+  "sha256": "7a72df82c5c8bbe9"
+ },
+ {
+  "base": "0x00007FFC8BCE3000",
+  "size": 131072,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8BCE3000_00020000_R.bin",
+  "sha256": "327a740fa84e8761"
+ },
+ {
+  "base": "0x00007FFC8BD03000",
+  "size": 8192,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8BD03000_00002000_RW.bin",
+  "sha256": "912928ebf524f1b1"
+ },
+ {
+  "base": "0x00007FFC8BD05000",
+  "size": 28672,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8BD05000_00007000_R.bin",
+  "sha256": "9847e92891a1c574"
+ },
+ {
+  "base": "0x00007FFC8BD0C000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8BD0C000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC8BD10000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8BD10000_00001000_R.bin",
+  "sha256": "6716df3478b27fb0"
+ },
+ {
+  "base": "0x00007FFC8BD11000",
+  "size": 335872,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8BD11000_00052000_RX.bin",
+  "sha256": "a1e49dd862ae7029"
+ },
+ {
+  "base": "0x00007FFC8BD63000",
+  "size": 245760,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8BD63000_0003C000_R.bin",
+  "sha256": "0a31c16bf4ac714c"
+ },
+ {
+  "base": "0x00007FFC8BD9F000",
+  "size": 12288,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8BD9F000_00003000_RW.bin",
+  "sha256": "07100fe5a8ff0d19"
+ },
+ {
+  "base": "0x00007FFC8BDA2000",
+  "size": 28672,
+  "protect": "WC",
+  "type": 16777216,
+  "file": "inj_00007FFC8BDA2000_00007000_WC.bin",
+  "sha256": "18619b678a5c207a"
+ },
+ {
+  "base": "0x00007FFC8BDA9000",
+  "size": 8192,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8BDA9000_00002000_RW.bin",
+  "sha256": "5ec7b3e8d85b509d"
+ },
+ {
+  "base": "0x00007FFC8BDAB000",
+  "size": 32768,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8BDAB000_00008000_R.bin",
+  "sha256": "10b2f65e2056bbe0"
+ },
+ {
+  "base": "0x00007FFC8BDB3000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8BDB3000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC8BE30000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8BE30000_00001000_R.bin",
+  "sha256": "50f6c9332e6b56f5"
+ },
+ {
+  "base": "0x00007FFC8BE31000",
+  "size": 458752,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8BE31000_00070000_RX.bin",
+  "sha256": "87d263d54e6e2080"
+ },
+ {
+  "base": "0x00007FFC8BEA1000",
+  "size": 172032,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8BEA1000_0002A000_R.bin",
+  "sha256": "2ec7a8dff19d71d3"
+ },
+ {
+  "base": "0x00007FFC8BECB000",
+  "size": 16384,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8BECB000_00004000_RW.bin",
+  "sha256": "138932e6da1be405"
+ },
+ {
+  "base": "0x00007FFC8BECF000",
+  "size": 36864,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8BECF000_00009000_R.bin",
+  "sha256": "d5d138bca1581a30"
+ },
+ {
+  "base": "0x00007FFC8BED8000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8BED8000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC8C0E0000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8C0E0000_00001000_R.bin",
+  "sha256": "4f852760820cf920"
+ },
+ {
+  "base": "0x00007FFC8C0E1000",
+  "size": 901120,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8C0E1000_000DC000_RX.bin",
+  "sha256": "89c0b9d833aa708b"
+ },
+ {
+  "base": "0x00007FFC8C1BD000",
+  "size": 155648,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8C1BD000_00026000_R.bin",
+  "sha256": "ec0c61767cd06677"
+ },
+ {
+  "base": "0x00007FFC8C1E3000",
+  "size": 8192,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8C1E3000_00002000_RW.bin",
+  "sha256": "4e42a253fe58f126"
+ },
+ {
+  "base": "0x00007FFC8C1E5000",
+  "size": 77824,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8C1E5000_00013000_R.bin",
+  "sha256": "e84d91ca12e71a77"
+ },
+ {
+  "base": "0x00007FFC8C1F8000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8C1F8000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC8C560000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8C560000_00001000_R.bin",
+  "sha256": "c6c6c0a32028813e"
+ },
+ {
+  "base": "0x00007FFC8C561000",
+  "size": 516096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8C561000_0007E000_RX.bin",
+  "sha256": "9f32f9258f8b9337"
+ },
+ {
+  "base": "0x00007FFC8C5DF000",
+  "size": 122880,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8C5DF000_0001E000_R.bin",
+  "sha256": "abcdb31ad6a0dedc"
+ },
+ {
+  "base": "0x00007FFC8C5FD000",
+  "size": 20480,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8C5FD000_00005000_RW.bin",
+  "sha256": "e2edfee949bc43ff"
+ },
+ {
+  "base": "0x00007FFC8C602000",
+  "size": 28672,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8C602000_00007000_R.bin",
+  "sha256": "8fb47b648a030ab1"
+ },
+ {
+  "base": "0x00007FFC8C609000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8C609000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC8C720000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8C720000_00001000_R.bin",
+  "sha256": "12cc9198fd233bda"
+ },
+ {
+  "base": "0x00007FFC8C721000",
+  "size": 61440,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8C721000_0000F000_RX.bin",
+  "sha256": "4fbd4488fc1935a9"
+ },
+ {
+  "base": "0x00007FFC8C730000",
+  "size": 86016,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8C730000_00015000_R.bin",
+  "sha256": "054db721d7217eb9"
+ },
+ {
+  "base": "0x00007FFC8C745000",
+  "size": 4096,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8C745000_00001000_RW.bin",
+  "sha256": "d6e3c1bb8e34015c"
+ },
+ {
+  "base": "0x00007FFC8C746000",
+  "size": 20480,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8C746000_00005000_R.bin",
+  "sha256": "60c9bd03d09f8242"
+ },
+ {
+  "base": "0x00007FFC8C74B000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8C74B000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC8C7A0000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8C7A0000_00001000_R.bin",
+  "sha256": "013e330634ebbd74"
+ },
+ {
+  "base": "0x00007FFC8C7A1000",
+  "size": 552960,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8C7A1000_00087000_RX.bin",
+  "sha256": "7dd45c656aabdaf3"
+ },
+ {
+  "base": "0x00007FFC8C828000",
+  "size": 233472,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8C828000_00039000_R.bin",
+  "sha256": "c19d5fea154b8777"
+ },
+ {
+  "base": "0x00007FFC8C861000",
+  "size": 8192,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8C861000_00002000_RW.bin",
+  "sha256": "93ae326b9848e6d4"
+ },
+ {
+  "base": "0x00007FFC8C863000",
+  "size": 32768,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8C863000_00008000_R.bin",
+  "sha256": "67ec7f0b36b3a925"
+ },
+ {
+  "base": "0x00007FFC8C86B000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8C86B000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC8C870000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8C870000_00001000_R.bin",
+  "sha256": "3ebba962a6fbf630"
+ },
+ {
+  "base": "0x00007FFC8C871000",
+  "size": 1130496,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8C871000_00114000_RX.bin",
+  "sha256": "19e9c688a51e81d6"
+ },
+ {
+  "base": "0x00007FFC8C985000",
+  "size": 200704,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8C985000_00031000_R.bin",
+  "sha256": "1eb8d5a472d5b5d0"
+ },
+ {
+  "base": "0x00007FFC8C9B6000",
+  "size": 16384,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8C9B6000_00004000_RW.bin",
+  "sha256": "f75fc79da86e084f"
+ },
+ {
+  "base": "0x00007FFC8C9BA000",
+  "size": 77824,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8C9BA000_00013000_R.bin",
+  "sha256": "f5ac244b4e2fd1dc"
+ },
+ {
+  "base": "0x00007FFC8C9CD000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8C9CD000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC8CE60000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8CE60000_00001000_R.bin",
+  "sha256": "faad225473a55dbe"
+ },
+ {
+  "base": "0x00007FFC8CE61000",
+  "size": 126976,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8CE61000_0001F000_RX.bin",
+  "sha256": "509aeedb6e880627"
+ },
+ {
+  "base": "0x00007FFC8CE80000",
+  "size": 28672,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8CE80000_00007000_R.bin",
+  "sha256": "9ed628b247078823"
+ },
+ {
+  "base": "0x00007FFC8CE87000",
+  "size": 4096,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8CE87000_00001000_RW.bin",
+  "sha256": "bbe96314c5af2bc9"
+ },
+ {
+  "base": "0x00007FFC8CE88000",
+  "size": 36864,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8CE88000_00009000_R.bin",
+  "sha256": "e21d5737167a60be"
+ },
+ {
+  "base": "0x00007FFC8CE91000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8CE91000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC8CF30000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8CF30000_00001000_R.bin",
+  "sha256": "c94d5c456990d40b"
+ },
+ {
+  "base": "0x00007FFC8CF31000",
+  "size": 663552,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8CF31000_000A2000_RX.bin",
+  "sha256": "dee3daa6cab4904d"
+ },
+ {
+  "base": "0x00007FFC8CFD3000",
+  "size": 155648,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8CFD3000_00026000_R.bin",
+  "sha256": "cbd998dfc7916187"
+ },
+ {
+  "base": "0x00007FFC8CFF9000",
+  "size": 12288,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8CFF9000_00003000_RW.bin",
+  "sha256": "7defc736d995c97b"
+ },
+ {
+  "base": "0x00007FFC8CFFC000",
+  "size": 57344,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8CFFC000_0000E000_R.bin",
+  "sha256": "b2ad0f7c88cb7707"
+ },
+ {
+  "base": "0x00007FFC8D00A000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8D00A000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC8D010000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8D010000_00001000_R.bin",
+  "sha256": "0414e24114b4004d"
+ },
+ {
+  "base": "0x00007FFC8D011000",
+  "size": 475136,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8D011000_00074000_RX.bin",
+  "sha256": "b2cbc0ba0a6b3534"
+ },
+ {
+  "base": "0x00007FFC8D085000",
+  "size": 233472,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8D085000_00039000_R.bin",
+  "sha256": "65c840de9cfbeb20"
+ },
+ {
+  "base": "0x00007FFC8D0BE000",
+  "size": 4096,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8D0BE000_00001000_RW.bin",
+  "sha256": "06df58cdb06ecf79"
+ },
+ {
+  "base": "0x00007FFC8D0BF000",
+  "size": 8192,
+  "protect": "WC",
+  "type": 16777216,
+  "file": "inj_00007FFC8D0BF000_00002000_WC.bin",
+  "sha256": "8d89fd31b58cfc6c"
+ },
+ {
+  "base": "0x00007FFC8D0C1000",
+  "size": 8192,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8D0C1000_00002000_RW.bin",
+  "sha256": "7807a69ce7935893"
+ },
+ {
+  "base": "0x00007FFC8D0C3000",
+  "size": 36864,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8D0C3000_00009000_R.bin",
+  "sha256": "bca4182728f1bafa"
+ },
+ {
+  "base": "0x00007FFC8D0CC000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8D0CC000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC8DB00000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8DB00000_00001000_R.bin",
+  "sha256": "0c1cb32cda2fe766"
+ },
+ {
+  "base": "0x00007FFC8DB01000",
+  "size": 2674688,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8DB01000_0028D000_RX.bin",
+  "sha256": "8b7bc19105f983e9"
+ },
+ {
+  "base": "0x00007FFC8DD8E000",
+  "size": 802816,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8DD8E000_000C4000_R.bin",
+  "sha256": "10454c7d5536cdcf"
+ },
+ {
+  "base": "0x00007FFC8DE52000",
+  "size": 28672,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8DE52000_00007000_RW.bin",
+  "sha256": "6097f214d2d970ea"
+ },
+ {
+  "base": "0x00007FFC8DE59000",
+  "size": 311296,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8DE59000_0004C000_R.bin",
+  "sha256": "fe016e38483fa004"
+ },
+ {
+  "base": "0x00007FFC8DEA5000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8DEA5000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC8DEB0000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8DEB0000_00001000_R.bin",
+  "sha256": "0c18150cf950a8d6"
+ },
+ {
+  "base": "0x00007FFC8DEB1000",
+  "size": 790528,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8DEB1000_000C1000_RX.bin",
+  "sha256": "7df1deeb5a774b51"
+ },
+ {
+  "base": "0x00007FFC8DF72000",
+  "size": 155648,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8DF72000_00026000_R.bin",
+  "sha256": "cd54e76a284410ac"
+ },
+ {
+  "base": "0x00007FFC8DF98000",
+  "size": 12288,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8DF98000_00003000_RW.bin",
+  "sha256": "4eb536a2ac5e1e0b"
+ },
+ {
+  "base": "0x00007FFC8DF9B000",
+  "size": 999424,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8DF9B000_000F4000_R.bin",
+  "sha256": "894d082c311137e6"
+ },
+ {
+  "base": "0x00007FFC8E08F000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8E08F000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC8E0E0000",
+  "size": 4096,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8E0E0000_00001000_R.bin",
+  "sha256": "a7bea044fc42aecc"
+ },
+ {
+  "base": "0x00007FFC8E0E1000",
+  "size": 1536000,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8E0E1000_00177000_RX.bin",
+  "sha256": "4393cd6f5017e5b7"
+ },
+ {
+  "base": "0x00007FFC8E258000",
+  "size": 364544,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8E258000_00059000_R.bin",
+  "sha256": "ce1d6cdfa7503950"
+ },
+ {
+  "base": "0x00007FFC8E2B1000",
+  "size": 36864,
+  "protect": "RW",
+  "type": 16777216,
+  "file": "inj_00007FFC8E2B1000_00009000_RW.bin",
+  "sha256": "a1fea88d82db7b3d"
+ },
+ {
+  "base": "0x00007FFC8E2BA000",
+  "size": 598016,
+  "protect": "R",
+  "type": 16777216,
+  "file": "inj_00007FFC8E2BA000_00092000_R.bin",
+  "sha256": "58f7f42a3c37be21"
+ },
+ {
+  "base": "0x00007FFC8E34C000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 16777216,
+  "file": "inj_00007FFC8E34C000_00001000_RX.bin",
+  "sha256": "de542ebdf4419a57"
+ },
+ {
+  "base": "0x00007FFC8E350000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 131072,
+  "file": "inj_00007FFC8E350000_00001000_RX.bin",
+  "sha256": "0708a129749cb610"
+ },
+ {
+  "base": "0x00007FFC8E351000",
+  "size": 4096,
+  "protect": "RWX",
+  "type": 131072,
+  "file": "inj_00007FFC8E351000_00001000_RWX.bin",
+  "sha256": "ad7facb2586fc6e9"
+ },
+ {
+  "base": "0x00007FFC8E360000",
+  "size": 4096,
+  "protect": "RX",
+  "type": 131072,
+  "file": "inj_00007FFC8E360000_00001000_RX.bin",
+  "sha256": "80cfc47c107475d8"
+ },
+ {
+  "base": "0x00007FFC8E361000",
+  "size": 4096,
+  "protect": "RWX",
+  "type": 131072,
+  "file": "inj_00007FFC8E361000_00001000_RWX.bin",
+  "sha256": "ad7facb2586fc6e9"
+ }
+]

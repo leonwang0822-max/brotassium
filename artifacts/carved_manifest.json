@@ -1,0 +1,1578 @@
+[
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 6418456,
+  "len": 838059,
+  "score": 2,
+  "head": "--#METADATA#{\"CREATABLE_INSTANCES\": [\"AccessoryDescription\", \"Accoutrement\", \"Accessory\", \"Hat\", \"AdPortal\", \"AdvancedDr"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00000291CE09F000_000A3000_RW.bin",
+  "off": 338397,
+  "len": 182630,
+  "score": 8,
+  "head": "|`;for(let n=0;n<t.length;n++)at.set(t.charCodeAt(n),1);const e=\".,;:\";for(let n=0;n<e.length;n++)at.set(e.charCodeAt(n)"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00000291CDFC0000_00085000_RW.bin",
+  "off": 72765,
+  "len": 182620,
+  "score": 8,
+  "head": "|`;for(let n=0;n<t.length;n++)at.set(t.charCodeAt(n),1);const e=\".,;:\";for(let n=0;n<e.length;n++)at.set(e.charCodeAt(n)"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00000291CFE84000_000E9000_RW.bin",
+  "off": 168765,
+  "len": 182620,
+  "score": 8,
+  "head": "|`;for(let n=0;n<t.length;n++)at.set(t.charCodeAt(n),1);const e=\".,;:\";for(let n=0;n<e.length;n++)at.set(e.charCodeAt(n)"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_000007BC00EE4000_00097000_RW.bin",
+  "off": 12,
+  "len": 145859,
+  "score": 2,
+  "head": ".codicon-add:before { content: '\\ea60'; }\n.codicon-plus:before { content: '\\ea60'; }\n.codicon-gist-new:before { content:"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_000007BC00EE4000_00097000_RW.bin",
+  "off": 327692,
+  "len": 138254,
+  "score": 2,
+  "head": ".codicon-add:before { content: '\\ea60'; }\n.codicon-plus:before { content: '\\ea60'; }\n.codicon-gist-new:before { content:"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29050144,
+  "len": 132315,
+  "score": 2,
+  "head": "{\"nurturing_campaign_metadata\": [{\"campaign_id\": \"SitePinningPromo\",\"notification_id_int\": 920,\"notification_category\": "
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_000001CB01000000_01200000_RW.bin",
+  "off": 11120164,
+  "len": 101550,
+  "score": 2,
+  "head": ".codicon-add:before { content: '\\ea60'; }\n.codicon-plus:before { content: '\\ea60'; }\n.codicon-gist-new:before { content:"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_000001CB01000000_01200000_RW.bin",
+  "off": 12432552,
+  "len": 101550,
+  "score": 2,
+  "head": ".codicon-add:before { content: '\\ea60'; }\n.codicon-plus:before { content: '\\ea60'; }\n.codicon-gist-new:before { content:"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00000291CB747000_00028000_RW.bin",
+  "off": 75117,
+  "len": 68867,
+  "score": 8,
+  "head": "|`;for(let n=0;n<t.length;n++)at.set(t.charCodeAt(n),1);const e=\".,;:\";for(let n=0;n<e.length;n++)at.set(e.charCodeAt(n)"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_000001CB01000000_01200000_RW.bin",
+  "off": 11050952,
+  "len": 66319,
+  "score": 2,
+  "head": "--vscode-icon-add-content: '\\ea60'; --vscode-icon-add-font-family: 'codicon'; --vscode-icon-plus-content: '\\ea60'; --vsc"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29524592,
+  "len": 54243,
+  "score": 3,
+  "head": "{\"namespace\":\"networkingPrivate\",\"functions\":[{\"name\":\"getProperties\",\"type\":\"function\",\"parameters\":[{\"type\":\"string\",\""
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00000291CB747000_00028000_RW.bin",
+  "off": 21775,
+  "len": 53255,
+  "score": 7,
+  "head": "\"),n}function T(t,e,...n){return Fn(typeof t==\"number\"?oi(t,e):e,n)}function oi(t,e){var r;const n=(r=ai())==null?void 0"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00000291CDFC0000_00085000_RW.bin",
+  "off": 19423,
+  "len": 53255,
+  "score": 7,
+  "head": "\"),n}function T(t,e,...n){return Fn(typeof t==\"number\"?oi(t,e):e,n)}function oi(t,e){var r;const n=(r=ai())==null?void 0"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00000291CE09F000_000A3000_RW.bin",
+  "off": 285055,
+  "len": 53255,
+  "score": 7,
+  "head": "\"),n}function T(t,e,...n){return Fn(typeof t==\"number\"?oi(t,e):e,n)}function oi(t,e){var r;const n=(r=ai())==null?void 0"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00000291CFE84000_000E9000_RW.bin",
+  "off": 115423,
+  "len": 53255,
+  "score": 7,
+  "head": "\"),n}function T(t,e,...n){return Fn(typeof t==\"number\"?oi(t,e):e,n)}function oi(t,e){var r;const n=(r=ai())==null?void 0"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00000291CDF1D000_00019000_RW.bin",
+  "off": 39391,
+  "len": 52577,
+  "score": 7,
+  "head": "\"),n}function T(t,e,...n){return Fn(typeof t==\"number\"?oi(t,e):e,n)}function oi(t,e){var r;const n=(r=ai())==null?void 0"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 21501913,
+  "len": 47570,
+  "score": 2,
+  "head": "\n    # wildcardFilter = \"*.txt\") before any explicit -Filter.\n    if ($wildcardFilter) {\n        $results = @($results |"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 21403872,
+  "len": 43383,
+  "score": 3,
+  "head": "\n# Copyright (C) Microsoft Corporation. All rights reserved.\n#\n# Broker-mediated CIM/WMI proxy module for LPAC sandboxed"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29388448,
+  "len": 43117,
+  "score": 3,
+  "head": "{\"namespace\":\"automation\",\"functions\":[{\"name\":\"getDesktop\",\"type\":\"function\",\"parameters\":[],\"returns_async\":{\"paramete"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_000001CB01000000_01200000_RW.bin",
+  "off": 6048340,
+  "len": 30641,
+  "score": 6,
+  "head": "globalParams = {'sdkVersion': 7,'useNativeEvent': true,'usePostMessageWithAdditionalObjects': true};(()=>{if(window.Embe"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_000007BC00548000_00010000_RW.bin",
+  "off": 12,
+  "len": 30640,
+  "score": 6,
+  "head": "globalParams = {'sdkVersion': 7,'useNativeEvent': true,'usePostMessageWithAdditionalObjects': true};(()=>{if(window.Embe"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 24473648,
+  "len": 30518,
+  "score": 6,
+  "head": "(()=>{if(window.EmbeddedBrowserWebView){window.chrome||(window.chrome={});const e=window.EmbeddedBrowserWebView,t=global"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30216608,
+  "len": 29862,
+  "score": 4,
+  "head": "{\"namespace\":\"autofillPrivate\",\"types\":[{\"id\":\"autofillPrivate.AccountInfo\",\"properties\":{\"email\":{\"name\":\"email\",\"type\""
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30469184,
+  "len": 29358,
+  "score": 3,
+  "head": "{\"namespace\":\"developerPrivate\",\"functions\":[{\"name\":\"launchFeedback\",\"type\":\"function\",\"parameters\":[{\"type\":\"string\",\""
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 10382623,
+  "len": 28037,
+  "score": 2,
+  "head": "?$pure half4 sk_error(){return half4(1.,0.,0.,1.);}$pure half4 sk_passthrough(half4 a){return a;}$pure half4 sk_rgb_opaq"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 21550082,
+  "len": 25369,
+  "score": 2,
+  "head": "\n\n#region WinEvent Helpers\n\n$script:EventLogAuditSuccessKeyword = '9007199254740992' #0x0020000000000000\n$script:EventLo"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_000007BC003DC000_0001C000_RW.bin",
+  "off": 55244,
+  "len": 24919,
+  "score": 6,
+  "head": "st r of t){const t=this.getObjectByObjectId(r);if(t){const s=this._getProxyOptions(t);s&&s.remoteSequenceId<=e&&(delete "
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_000007BC003DC000_0001C000_RW.bin",
+  "off": 88284,
+  "len": 24543,
+  "score": 6,
+  "head": "nProperty(this._serializationOptionsPropertyName)&&(t=e.parameters.result[this._serializationOptionsPropertyName].cache_"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 22569472,
+  "len": 22624,
+  "score": 2,
+  "head": "Every day at 7:30am, build me a daily brief page using the whole following prompt.\n\n# Daily Brief\n\nGenerate a personaliz"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 6302826,
+  "len": 21929,
+  "score": 4,
+  "head": "local Transformer\r\nTransformer = require(\"moonscript.transform.transformer\").Transformer\r\nlocal NameProxy, LocalName, is"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 21447258,
+  "len": 21066,
+  "score": 2,
+  "head": " [PSCustomObject]@{} blocked in ConstrainedLanguage.\n        $config = @{\n            InterfaceAlias       = $adapter.Na"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 6224991,
+  "len": 20482,
+  "score": 4,
+  "head": "local util = require(\"moonscript.util\")\r\nlocal dump = require(\"moonscript.dump\")\r\nlocal transform = require(\"moonscript."
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30695024,
+  "len": 18242,
+  "score": 3,
+  "head": "{\"namespace\":\"passwordsPrivate\",\"functions\":[{\"name\":\"changeCredential\",\"type\":\"function\",\"parameters\":[{\"$ref\":\"passwor"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_000007BC018A8000_00147000_RW.bin",
+  "off": 16,
+  "len": 17013,
+  "score": 7,
+  "head": "ction(){\"use strict\";var Us,$s,Hs,Ws;class zs{constructor(){this.listeners=[],this.unexpectedErrorHandler=function(e){se"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00000291CB747000_00028000_RW.bin",
+  "off": 4736,
+  "len": 17001,
+  "score": 7,
+  "head": " strict\";var Us,$s,Hs,Ws;class zs{constructor(){this.listeners=[],this.unexpectedErrorHandler=function(e){setTimeout(()="
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00000291CDF1D000_00019000_RW.bin",
+  "off": 22352,
+  "len": 17001,
+  "score": 7,
+  "head": " strict\";var Us,$s,Hs,Ws;class zs{constructor(){this.listeners=[],this.unexpectedErrorHandler=function(e){setTimeout(()="
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00000291CDFC0000_00085000_RW.bin",
+  "off": 2384,
+  "len": 17001,
+  "score": 7,
+  "head": " strict\";var Us,$s,Hs,Ws;class zs{constructor(){this.listeners=[],this.unexpectedErrorHandler=function(e){setTimeout(()="
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00000291CE09F000_000A3000_RW.bin",
+  "off": 268016,
+  "len": 17001,
+  "score": 7,
+  "head": " strict\";var Us,$s,Hs,Ws;class zs{constructor(){this.listeners=[],this.unexpectedErrorHandler=function(e){setTimeout(()="
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00000291CFE84000_000E9000_RW.bin",
+  "off": 98384,
+  "len": 17001,
+  "score": 7,
+  "head": " strict\";var Us,$s,Hs,Ws;class zs{constructor(){this.listeners=[],this.unexpectedErrorHandler=function(e){setTimeout(()="
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29444512,
+  "len": 16704,
+  "score": 3,
+  "head": "{\"namespace\":\"declarativeNetRequest\",\"functions\":[{\"name\":\"updateDynamicRules\",\"type\":\"function\",\"parameters\":[{\"$ref\":\""
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30745984,
+  "len": 16447,
+  "score": 3,
+  "head": "{\"namespace\":\"tabs\",\"types\":[{\"id\":\"tabs.TabStatus\",\"type\":\"string\",\"enum\":[\"unloaded\",\"loading\",\"complete\"]},{\"id\":\"tab"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30527584,
+  "len": 16424,
+  "score": 3,
+  "head": "{\"namespace\":\"edgeCopilotToolActionsPrivate\",\"types\":[{\"id\":\"edgeCopilotToolActionsPrivate.ConsentKind\",\"type\":\"string\","
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 6245474,
+  "len": 14460,
+  "score": 4,
+  "head": "local debug_grammar = false\r\nlocal lpeg = require(\"lpeg\")\r\nlpeg.setmaxstack(10000)\r\nlocal err_msg = \"Failed to parse:%s\\"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30556960,
+  "len": 13979,
+  "score": 3,
+  "head": "{\"namespace\":\"edgeMarketingPagePrivate\",\"types\":[{\"id\":\"edgeMarketingPagePrivate.Url\",\"type\":\"string\",\"enum\":[{\"name\":\"E"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29666080,
+  "len": 12937,
+  "score": 3,
+  "head": "{\"namespace\":\"webRequest\",\"properties\":{\"MAX_HANDLER_BEHAVIOR_CHANGED_CALLS_PER_10_MINUTES\":{\"value\":20,\"type\":\"integer\""
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30314576,
+  "len": 12570,
+  "score": 3,
+  "head": "{\"namespace\":\"copilotBridgePrivate.chat\",\"functions\":[{\"name\":\"postMessageToBrowser\",\"type\":\"function\",\"parameters\":[{\"$"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30682608,
+  "len": 12414,
+  "score": 3,
+  "head": "{\"namespace\":\"pageInfoPrivate\",\"types\":[{\"id\":\"pageInfoPrivate.ButtonID\",\"type\":\"string\",\"enum\":[{\"name\":\"PAGE_INFO_CLOS"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 26711232,
+  "len": 12340,
+  "score": 2,
+  "head": "$pure $genType radians($genType);$pure $genHType radians($genHType);$pure $genType degrees($genType);$pure $genHType deg"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30595872,
+  "len": 12221,
+  "score": 3,
+  "head": "{\"namespace\":\"enterprise.reportingPrivate\",\"functions\":[{\"name\":\"getDeviceId\",\"type\":\"function\",\"platforms\":[\"win\",\"mac\""
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 21479610,
+  "len": 12149,
+  "score": 2,
+  "head": " wildcard expansion in the\n        # same parent (e.g. Copy-Item -Path \"dir\\*\" -Destination \"dir\\sub\")\n        # can inc"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 25092080,
+  "len": 11944,
+  "score": 3,
+  "head": "\n(function(root, forConsoleArg) {\n  const kMaxCollectionItems = 100;\n  const kMaxTextLength = 200;\n  const kMaxDepth = 3"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_000001CB01000000_01200000_RW.bin",
+  "off": 6191508,
+  "len": 11866,
+  "score": 2,
+  "head": "--[[Today, \n        I made FNF(Friday Night) script.\n\t\tIt still cannot handle combine nodes, like insane modes that have"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29588848,
+  "len": 11710,
+  "score": 3,
+  "head": "{\"namespace\":\"runtime\",\"types\":[{\"id\":\"runtime.Port\",\"type\":\"object\",\"properties\":{\"name\":{\"type\":\"string\"},\"disconnect\""
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30665872,
+  "len": 11696,
+  "score": 3,
+  "head": "{\"namespace\":\"ntpSettingsPrivate\",\"types\":[{\"id\":\"ntpSettingsPrivate.PrefType\",\"type\":\"string\",\"enum\":[{\"name\":\"BOOLEAN\""
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 6274764,
+  "len": 11654,
+  "score": 3,
+  "head": "local util = require(\"moonscript.util\")\r\nlocal data = require(\"moonscript.data\")\r\nlocal ntype\r\nntype = require(\"moonscri"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29472608,
+  "len": 11174,
+  "score": 4,
+  "head": "{\"namespace\":\"edgeFeedbackPrivate\",\"types\":[{\"id\":\"edgeFeedbackPrivate.DiagnosticDataType\",\"type\":\"string\",\"enum\":[{\"nam"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 6338176,
+  "len": 11019,
+  "score": 2,
+  "head": "local NameProxy, LocalName\r\ndo\r\n  local _obj_0 = require(\"moonscript.transform.names\")\r\n  NameProxy, LocalName = _obj_0."
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30501872,
+  "len": 10806,
+  "score": 3,
+  "head": "{\"namespace\":\"downloads\",\"functions\":[{\"name\":\"download\",\"type\":\"function\",\"parameters\":[{\"$ref\":\"downloads.DownloadOpti"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 8738072,
+  "len": 10753,
+  "score": 2,
+  "head": "sByTagName(.jpg\" alt=\"1px solid #.gif\" alt=\"transparentinformationapplication\" onclick=\"establishedadvertising.png\" alt="
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 38646240,
+  "len": 10753,
+  "score": 2,
+  "head": "sByTagName(.jpg\" alt=\"1px solid #.gif\" alt=\"transparentinformationapplication\" onclick=\"establishedadvertising.png\" alt="
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 38800352,
+  "len": 10753,
+  "score": 2,
+  "head": "sByTagName(.jpg\" alt=\"1px solid #.gif\" alt=\"transparentinformationapplication\" onclick=\"establishedadvertising.png\" alt="
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC882DA000_00099000_R.bin",
+  "off": 80448,
+  "len": 10753,
+  "score": 2,
+  "head": "sByTagName(.jpg\" alt=\"1px solid #.gif\" alt=\"transparentinformationapplication\" onclick=\"establishedadvertising.png\" alt="
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29650464,
+  "len": 10515,
+  "score": 3,
+  "head": "{\"namespace\":\"usb\",\"functions\":[{\"name\":\"getDevices\",\"type\":\"function\",\"parameters\":[{\"$ref\":\"usb.EnumerateDevicesOption"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 6324756,
+  "len": 10479,
+  "score": 3,
+  "head": "local Transformer\r\nTransformer = require(\"moonscript.transform.transformer\").Transformer\r\nlocal build, ntype, smart_node"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 41890032,
+  "len": 10244,
+  "score": 5,
+  "head": "!function(){\"use strict\";class e{static Create(t){const r=new e;return t&&(e.SetValue(\"pageRootQuery\",t,r),e.SetValue(\"c"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_000001CB01000000_01200000_RW.bin",
+  "off": 6093884,
+  "len": 10082,
+  "score": 6,
+  "head": "// Copyright 2019-2024 Tauri Programme within The Commons Conservancy\n// SPDX-License-Identifier: Apache-2.0\n// SPDX-Lic"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_000007BC00464000_00013000_RW.bin",
+  "off": 47116,
+  "len": 10082,
+  "score": 6,
+  "head": "// Copyright 2019-2024 Tauri Programme within The Commons Conservancy\n// SPDX-License-Identifier: Apache-2.0\n// SPDX-Lic"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29378784,
+  "len": 9661,
+  "score": 3,
+  "head": "{\"namespace\":\"app.window\",\"functions\":[{\"name\":\"create\",\"type\":\"function\",\"parameters\":[{\"type\":\"string\",\"name\":\"url\"},{"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30641024,
+  "len": 9580,
+  "score": 3,
+  "head": "{\"namespace\":\"input.ime\",\"platforms\":[\"chromeos\"],\"types\":[{\"id\":\"input.ime.KeyboardEventType\",\"type\":\"string\",\"enum\":[\""
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30383872,
+  "len": 9469,
+  "score": 3,
+  "head": "{\"namespace\":\"copilotBridgePrivate.nativeHost\",\"functions\":[{\"name\":\"getInlineSettingsCapabilities\",\"type\":\"function\",\"p"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30448688,
+  "len": 9432,
+  "score": 3,
+  "head": "{\"namespace\":\"copilotBridgePrivate.webAuth\",\"functions\":[{\"name\":\"findAccountProvider\",\"type\":\"function\",\"platforms\":[\"w"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 10964848,
+  "len": 9209,
+  "score": 2,
+  "head": "\n\nin vec4 pos;\nin vec3 normal;\nin mediump vec4 color;\nin float pointsize;\n#if kTexUnits >= 1u\nin mediump vec4 texcoord0;"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 6350561,
+  "len": 9046,
+  "score": 2,
+  "head": "local ntype, mtype, build, is_assignable\r\ndo\r\n  local _obj_0 = require(\"moonscript.types\")\r\n  ntype, mtype, build, is_as"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30327152,
+  "len": 8813,
+  "score": 3,
+  "head": "{\"namespace\":\"copilotBridgePrivate.ciq.interactions\",\"functions\":[{\"name\":\"setCiqEntityPayload\",\"type\":\"function\",\"param"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 8696088,
+  "len": 8655,
+  "score": 2,
+  "head": "profileservicedefaulthimselfdetailscontentsupportstartedmessagesuccessfashion<title>countryaccountcreatedstoriesresultsr"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 38604256,
+  "len": 8655,
+  "score": 2,
+  "head": "profileservicedefaulthimselfdetailscontentsupportstartedmessagesuccessfashion<title>countryaccountcreatedstoriesresultsr"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 38758368,
+  "len": 8655,
+  "score": 2,
+  "head": "profileservicedefaulthimselfdetailscontentsupportstartedmessagesuccessfashion<title>countryaccountcreatedstoriesresultsr"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC882DA000_00099000_R.bin",
+  "off": 38464,
+  "len": 8655,
+  "score": 2,
+  "head": "profileservicedefaulthimselfdetailscontentsupportstartedmessagesuccessfashion<title>countryaccountcreatedstoriesresultsr"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30440048,
+  "len": 8636,
+  "score": 3,
+  "head": "{\"namespace\":\"copilotBridgePrivate.vision\",\"functions\":[{\"name\":\"isVisionCapable\",\"type\":\"function\",\"parameters\":[{\"type"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30348640,
+  "len": 8308,
+  "score": 3,
+  "head": "{\"namespace\":\"copilotBridgePrivate.consent\",\"functions\":[{\"name\":\"getAgentConsentStatus\",\"type\":\"function\",\"platforms\":["
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_000001BAB21F0000_000F6000_R.bin",
+  "off": 388704,
+  "len": 8134,
+  "score": 2,
+  "head": "Checking for updatesPersonal infoWorkspaces and Tab GroupsFeature UsagePayments using Microsoft accountCards saved in Mi"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30293184,
+  "len": 8002,
+  "score": 3,
+  "head": "{\"namespace\":\"copilotBridgePrivate.appWindow\",\"functions\":[{\"name\":\"getCapabilities\",\"type\":\"function\",\"parameters\":[{\"t"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29680096,
+  "len": 7916,
+  "score": 3,
+  "head": "{\"namespace\":\"webViewInternal\",\"properties\":{\"MAX_CAPTURE_VISIBLE_REGION_CALLS_PER_SECOND\":{\"value\":2,\"type\":\"integer\"}}"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 8749324,
+  "len": 7764,
+  "score": 2,
+  "head": "nconformidadline-height:font-family:\" : \"http://applicationslink\" href=\"specifically//<![CDATA[\nOrganizationdistribution"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 38657492,
+  "len": 7764,
+  "score": 2,
+  "head": "nconformidadline-height:font-family:\" : \"http://applicationslink\" href=\"specifically//<![CDATA[\nOrganizationdistribution"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 38811604,
+  "len": 7764,
+  "score": 2,
+  "head": "nconformidadline-height:font-family:\" : \"http://applicationslink\" href=\"specifically//<![CDATA[\nOrganizationdistribution"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC882DA000_00099000_R.bin",
+  "off": 91700,
+  "len": 7764,
+  "score": 2,
+  "head": "nconformidadline-height:font-family:\" : \"http://applicationslink\" href=\"specifically//<![CDATA[\nOrganizationdistribution"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29631664,
+  "len": 7714,
+  "score": 3,
+  "head": "{\"namespace\":\"system.display\",\"functions\":[{\"name\":\"getInfo\",\"type\":\"function\",\"parameters\":[{\"$ref\":\"system.display.Get"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29606896,
+  "len": 7209,
+  "score": 3,
+  "head": "{\"namespace\":\"socket\",\"functions\":[{\"name\":\"create\",\"type\":\"function\",\"parameters\":[{\"$ref\":\"socket.SocketType\",\"name\":\""
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30304752,
+  "len": 7155,
+  "score": 3,
+  "head": "{\"namespace\":\"copilotBridgePrivate.auth\",\"functions\":[{\"name\":\"nestedAppAuth\",\"type\":\"function\",\"parameters\":[{\"$ref\":\"c"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30772048,
+  "len": 7074,
+  "score": 3,
+  "head": "{\"namespace\":\"webNavigation\",\"types\":[{\"id\":\"webNavigation.TransitionType\",\"type\":\"string\",\"enum\":[\"link\",\"typed\",\"auto_"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30399792,
+  "len": 6862,
+  "score": 3,
+  "head": "{\"namespace\":\"copilotBridgePrivate.pageContext\",\"functions\":[{\"name\":\"getDocumentMetaData\",\"type\":\"function\",\"parameters"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 21492022,
+  "len": 6818,
+  "score": 2,
+  "head": " use the conventional display name.\n            $props['(Default)'] = $vData\n        }\n    }\n    $props['PSPath']       "
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_000001CB01000000_01200000_RW.bin",
+  "off": 6184720,
+  "len": 6709,
+  "score": 3,
+  "head": "-- poop-attack.luau : \"[??] Poop Your Friends!\" attack surface\n-- place 114291629309430 / universe 9399845302\n-- built v"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 6261475,
+  "len": 6688,
+  "score": 3,
+  "head": "local util = require(\"moonscript.util\")\r\nlocal Set\r\nSet = require(\"moonscript.data\").Set\r\nlocal insert\r\ninsert = table.i"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 7340176,
+  "len": 6676,
+  "score": 4,
+  "head": "// Copyright 2019-2024 Tauri Programme within The Commons Conservancy\n// SPDX-License-Identifier: Apache-2.0\n// SPDX-Lic"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 6268164,
+  "len": 6599,
+  "score": 4,
+  "head": "local ntype\r\nntype = require(\"moonscript.types\").ntype\r\nlocal concat, insert\r\ndo\r\n  local _obj_0 = table\r\n  concat, inse"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 26726368,
+  "len": 6583,
+  "score": 2,
+  "head": "$pure $genIType mix($genIType,$genIType,$genBType);$pure $genBType mix($genBType,$genBType,$genBType);$pure $genType fma"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30409968,
+  "len": 6578,
+  "score": 3,
+  "head": "{\"namespace\":\"copilotBridgePrivate.qvMessaging\",\"functions\":[{\"name\":\"miniAppPromptConsumed\",\"type\":\"function\",\"paramete"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 8761624,
+  "len": 6575,
+  "score": 3,
+  "head": "entertainmentunderstanding = function().jpg\" width=\"configuration.png\" width=\"<body class=\"Math.random()contemporary Uni"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 38669792,
+  "len": 6575,
+  "score": 3,
+  "head": "entertainmentunderstanding = function().jpg\" width=\"configuration.png\" width=\"<body class=\"Math.random()contemporary Uni"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 38823904,
+  "len": 6575,
+  "score": 3,
+  "head": "entertainmentunderstanding = function().jpg\" width=\"configuration.png\" width=\"<body class=\"Math.random()contemporary Uni"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC882DA000_00099000_R.bin",
+  "off": 104000,
+  "len": 6575,
+  "score": 3,
+  "head": "entertainmentunderstanding = function().jpg\" width=\"configuration.png\" width=\"<body class=\"Math.random()contemporary Uni"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30246480,
+  "len": 6543,
+  "score": 4,
+  "head": "{\"namespace\":\"bookmarkManagerPrivate\",\"types\":[{\"id\":\"bookmarkManagerPrivate.BookmarkNodeDataElement\",\"type\":\"object\",\"p"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 24345552,
+  "len": 6541,
+  "score": 2,
+  "head": "function dnsDomainIs(host, domain) {\n    return (host.length >= domain.length &&\n            host.substring(host.length "
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29688048,
+  "len": 6401,
+  "score": 3,
+  "head": "{\"namespace\":\"webstorePrivate\",\"types\":[{\"id\":\"webstorePrivate.Result\",\"type\":\"string\",\"enum\":[{\"name\":\"\"},{\"name\":\"succ"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30210272,
+  "len": 6330,
+  "score": 3,
+  "head": "{\"namespace\":\"authPrivate\",\"types\":[{\"id\":\"authPrivate.AccountType\",\"type\":\"string\",\"enum\":[{\"name\":\"NO_ACCOUNT\"},{\"name"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 8719540,
+  "len": 6307,
+  "score": 2,
+  "head": "aisHollywoodexpansionstandards</style>\nreductionDecember preferredCambridgeopponentsBusiness confusion>\n<title>presented"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 38627708,
+  "len": 6307,
+  "score": 2,
+  "head": "aisHollywoodexpansionstandards</style>\nreductionDecember preferredCambridgeopponentsBusiness confusion>\n<title>presented"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 38781820,
+  "len": 6307,
+  "score": 2,
+  "head": "aisHollywoodexpansionstandards</style>\nreductionDecember preferredCambridgeopponentsBusiness confusion>\n<title>presented"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC882DA000_00099000_R.bin",
+  "off": 61916,
+  "len": 6307,
+  "score": 2,
+  "head": "aisHollywoodexpansionstandards</style>\nreductionDecember preferredCambridgeopponentsBusiness confusion>\n<title>presented"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29642016,
+  "len": 6273,
+  "score": 3,
+  "head": "{\"namespace\":\"test\",\"functions\":[{\"name\":\"getConfig\",\"type\":\"function\",\"parameters\":[],\"returns_async\":{\"name\":\"callback"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 11466544,
+  "len": 6123,
+  "score": 2,
+  "head": "const kWorkgroupSize = 64u; const kNumDrawIndirectParams = 4u; const kNumDrawIndexedIndirectParams = 5u; const kIndexCou"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30433792,
+  "len": 5967,
+  "score": 3,
+  "head": "{\"namespace\":\"copilotBridgePrivate.undocked\",\"functions\":[{\"name\":\"connect\",\"type\":\"function\",\"parameters\":[{\"type\":\"str"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30284992,
+  "len": 5856,
+  "score": 3,
+  "head": "{\"namespace\":\"copilotAuthPrivate\",\"types\":[{\"id\":\"copilotAuthPrivate.MsaAccountType\",\"type\":\"string\",\"enum\":[{\"name\":\"MI"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30371824,
+  "len": 5818,
+  "score": 3,
+  "head": "{\"namespace\":\"copilotBridgePrivate.journeys\",\"functions\":[{\"name\":\"getLatestJourneysData\",\"type\":\"function\",\"parameters\""
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 6219230,
+  "len": 5729,
+  "score": 3,
+  "head": "local concat\r\nconcat = table.concat\r\nlocal unpack = unpack or table.unpack\r\nlocal type = type\r\nlocal moon = {\r\n  is_clas"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30621264,
+  "len": 5689,
+  "score": 3,
+  "head": "{\"namespace\":\"fontSettings\",\"types\":[{\"id\":\"fontSettings.FontName\",\"type\":\"object\",\"properties\":{\"fontId\":{\"type\":\"strin"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 38158448,
+  "len": 5636,
+  "score": 2,
+  "head": "\nconst workgroup_size_x: u32 = 8;\nconst workgroup_size_y: u32 = 8;\nconst workgroup_size_z: u32 = 1;\n@group(0) @binding(0"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30631120,
+  "len": 5588,
+  "score": 3,
+  "head": "{\"namespace\":\"hubPrivate\",\"types\":[{\"id\":\"hubPrivate.HubData\",\"type\":\"object\",\"properties\":{\"hubEnabled\":{\"type\":\"boolea"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30253024,
+  "len": 5451,
+  "score": 3,
+  "head": "{\"namespace\":\"bookmarks\",\"properties\":{\"MAX_WRITE_OPERATIONS_PER_HOUR\":{\"value\":1000000,\"deprecated\":\"Bookmark write ope"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29492624,
+  "len": 5306,
+  "score": 3,
+  "head": "{\"namespace\":\"feedbackPrivate\",\"functions\":[{\"name\":\"getUserEmail\",\"type\":\"function\",\"parameters\":[],\"returns_async\":{\"p"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30580176,
+  "len": 5298,
+  "score": 3,
+  "head": "{\"namespace\":\"edgePinningWizardPrivate\",\"types\":[{\"id\":\"edgePinningWizardPrivate.BrowserType\",\"type\":\"string\",\"enum\":[{\""
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30263808,
+  "len": 5265,
+  "score": 3,
+  "head": "{\"namespace\":\"browsingData\",\"types\":[{\"id\":\"browsingData.RemovalOptions\",\"type\":\"object\",\"properties\":{\"since\":{\"type\":\""
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30273056,
+  "len": 5247,
+  "score": 3,
+  "head": "{\"namespace\":\"contentSettings\",\"types\":[{\"id\":\"contentSettings.ResourceIdentifier\",\"type\":\"object\",\"properties\":{\"id\":{\""
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30651824,
+  "len": 5227,
+  "score": 3,
+  "head": "{\"namespace\":\"languageSettingsPrivate\",\"functions\":[{\"name\":\"getLanguageList\",\"type\":\"function\",\"parameters\":[],\"returns"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29622240,
+  "len": 5199,
+  "score": 3,
+  "head": "{\"namespace\":\"sockets.udp\",\"functions\":[{\"name\":\"create\",\"type\":\"function\",\"parameters\":[{\"$ref\":\"sockets.udp.SocketProp"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30335968,
+  "len": 5186,
+  "score": 3,
+  "head": "{\"namespace\":\"copilotBridgePrivate.code\",\"functions\":[{\"name\":\"sendRequest\",\"type\":\"function\",\"parameters\":[{\"type\":\"str"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29431568,
+  "len": 5146,
+  "score": 3,
+  "head": "{\"namespace\":\"automationInternal\",\"functions\":[{\"name\":\"enableTree\",\"type\":\"function\",\"parameters\":[{\"type\":\"string\",\"na"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30550832,
+  "len": 5132,
+  "score": 3,
+  "head": "{\"namespace\":\"edgeEasyAuthPrivate\",\"types\":[{\"id\":\"edgeEasyAuthPrivate.AccountInfo\",\"properties\":{\"first_name\":{\"name\":\""
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 38153344,
+  "len": 5095,
+  "score": 2,
+  "head": "\nconst workgroup_size_x: u32 = 16;\nconst workgroup_size_y: u32 = 8;\nconst workgroup_size_z: u32 = 1;\n@group(0) @binding("
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29614112,
+  "len": 5059,
+  "score": 3,
+  "head": "{\"namespace\":\"sockets.tcp\",\"functions\":[{\"name\":\"create\",\"type\":\"function\",\"parameters\":[{\"$ref\":\"sockets.tcp.SocketProp"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30713280,
+  "len": 4977,
+  "score": 3,
+  "head": "{\"namespace\":\"pdfViewerPrivate\",\"types\":[{\"id\":\"pdfViewerPrivate.SaveRequestType\",\"type\":\"string\",\"enum\":[{\"name\":\"ANNOT"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_000001BAB21F0000_000F6000_R.bin",
+  "off": 569721,
+  "len": 4883,
+  "score": 2,
+  "head": "Hide Workspaces buttonShow Workspaces buttonInvite to workspaceOpen workspace chatLeave workspaceError: Unable to load w"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29510160,
+  "len": 4773,
+  "score": 3,
+  "head": "{\"namespace\":\"management\",\"types\":[{\"id\":\"management.IconInfo\",\"type\":\"object\",\"properties\":{\"size\":{\"type\":\"integer\"},\""
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30546080,
+  "len": 4737,
+  "score": 3,
+  "head": "{\"namespace\":\"edgeDimePrivate\",\"functions\":[{\"name\":\"showDimeOverlay\",\"type\":\"function\",\"parameters\":[{\"$ref\":\"edgeDimeP"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30363856,
+  "len": 4668,
+  "score": 3,
+  "head": "{\"namespace\":\"copilotBridgePrivate.files\",\"functions\":[{\"name\":\"searchLocalFiles\",\"type\":\"function\",\"parameters\":[{\"type"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30785536,
+  "len": 4621,
+  "score": 3,
+  "head": "{\"namespace\":\"windows\",\"types\":[{\"id\":\"windows.WindowType\",\"type\":\"string\",\"enum\":[{\"name\":\"normal\"},{\"name\":\"popup\"},{\""
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 8499384,
+  "len": 4614,
+  "score": 5,
+  "head": "// Copyright 2019-2024 Tauri Programme within The Commons Conservancy\n// SPDX-License-Identifier: Apache-2.0\n// SPDX-Lic"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00000291C6EC0000_000FF000_RW.bin",
+  "off": 235216,
+  "len": 4570,
+  "score": 4,
+  "head": "// Copyright 2019-2024 Tauri Programme within The Commons Conservancy\n// SPDX-License-Identifier: Apache-2.0\n// SPDX-Lic"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_000001CB01000000_01200000_RW.bin",
+  "off": 6088964,
+  "len": 4570,
+  "score": 4,
+  "head": "// Copyright 2019-2024 Tauri Programme within The Commons Conservancy\n// SPDX-License-Identifier: Apache-2.0\n// SPDX-Lic"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_000007BC00478000_0000E000_RW.bin",
+  "off": 15372,
+  "len": 4570,
+  "score": 4,
+  "head": "// Copyright 2019-2024 Tauri Programme within The Commons Conservancy\n// SPDX-License-Identifier: Apache-2.0\n// SPDX-Lic"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30341168,
+  "len": 4550,
+  "score": 3,
+  "head": "{\"namespace\":\"copilotBridgePrivate.codeTabRuntime\",\"functions\":[{\"name\":\"ensureReady\",\"type\":\"function\",\"parameters\":[{\""
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30780992,
+  "len": 4537,
+  "score": 3,
+  "head": "{\"namespace\":\"webrtcLoggingPrivate\",\"types\":[{\"id\":\"webrtcLoggingPrivate.MetaDataEntry\",\"properties\":{\"key\":{\"name\":\"key"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 6298293,
+  "len": 4532,
+  "score": 2,
+  "head": "\" .. tostring(right)\r\n      }\r\n      if context then\r\n        do\r\n          local before = lines[k - 1]\r\n          if be"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29514944,
+  "len": 4470,
+  "score": 3,
+  "head": "{\"namespace\":\"metricsPrivate\",\"types\":[{\"id\":\"metricsPrivate.FeatureStatus\",\"type\":\"string\",\"enum\":[\"Enabled\",\"Disabled\""
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30661392,
+  "len": 4468,
+  "score": 3,
+  "head": "{\"namespace\":\"notifications\",\"functions\":[{\"name\":\"create\",\"type\":\"function\",\"parameters\":[{\"type\":\"string\",\"name\":\"noti"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30200960,
+  "len": 4466,
+  "score": 3,
+  "head": "{\"namespace\":\"action\",\"types\":[{\"id\":\"action.TabDetails\",\"type\":\"object\",\"properties\":{\"tabId\":{\"type\":\"integer\",\"option"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 23326416,
+  "len": 4400,
+  "score": 5,
+  "head": "\n(async () => {\n  const out = {\n    connected: false, bridgeInfoAvailable: false, version: '',\n    coworkAllowedOrigins:"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 6359608,
+  "len": 4398,
+  "score": 3,
+  "head": "local types = require(\"moonscript.types\")\r\nlocal ntype, mtype, is_value, NOOP\r\nntype, mtype, is_value, NOOP = types.ntyp"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29498656,
+  "len": 4342,
+  "score": 3,
+  "head": "{\"namespace\":\"fileSystem\",\"functions\":[{\"name\":\"getDisplayPath\",\"type\":\"function\",\"parameters\":[{\"type\":\"object\",\"additi"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29660992,
+  "len": 4318,
+  "score": 3,
+  "head": "{\"namespace\":\"userScripts\",\"functions\":[{\"name\":\"register\",\"type\":\"function\",\"parameters\":[{\"type\":\"array\",\"items\":{\"$re"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29600560,
+  "len": 4299,
+  "score": 3,
+  "head": "{\"namespace\":\"scripting\",\"functions\":[{\"name\":\"executeScript\",\"type\":\"function\",\"parameters\":[{\"$ref\":\"scripting.ScriptI"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30575216,
+  "len": 4291,
+  "score": 3,
+  "head": "{\"namespace\":\"edgePdfPrivate\",\"types\":[{\"id\":\"edgePdfPrivate.UpsellAction\",\"type\":\"string\",\"enum\":[\"EDIT_TEXT_AND_IMAGES"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 8770169,
+  "len": 4161,
+  "score": 2,
+  "head": "tchanges in theborder-color:#0\" border=\"0\" </span></div><was discovered\" type=\"text\" );\n</script>\n\nDepartment of ecclesi"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 38678337,
+  "len": 4161,
+  "score": 2,
+  "head": "tchanges in theborder-color:#0\" border=\"0\" </span></div><was discovered\" type=\"text\" );\n</script>\n\nDepartment of ecclesi"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 38832449,
+  "len": 4161,
+  "score": 2,
+  "head": "tchanges in theborder-color:#0\" border=\"0\" </span></div><was discovered\" type=\"text\" );\n</script>\n\nDepartment of ecclesi"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC882DA000_00099000_R.bin",
+  "off": 112545,
+  "len": 4161,
+  "score": 2,
+  "head": "tchanges in theborder-color:#0\" border=\"0\" </span></div><was discovered\" type=\"text\" );\n</script>\n\nDepartment of ecclesi"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29440064,
+  "len": 4148,
+  "score": 3,
+  "head": "{\"namespace\":\"cookies\",\"types\":[{\"id\":\"cookies.SameSiteStatus\",\"type\":\"string\",\"enum\":[\"no_restriction\",\"lax\",\"strict\",\""
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 21469279,
+  "len": 4107,
+  "score": 2,
+  "head": "\n\n#region File Operation Helpers\n\nfunction Test-IsFileSystemPath {\n    param([string]$Path)\n    # Note: we do not suppor"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 6215128,
+  "len": 4101,
+  "score": 2,
+  "head": "local compile = require(\"moonscript.compile\")\r\nlocal parse = require(\"moonscript.parse\")\r\nlocal concat, insert, remove\r\n"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 35779728,
+  "len": 3999,
+  "score": 6,
+  "head": "\n\n  if (!window._onTranscriptResult) {\n    window._onTranscriptResult = function(message) {\n      return false;\n    };\n "
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30588432,
+  "len": 3910,
+  "score": 3,
+  "head": "{\"namespace\":\"edgeWalletPrivate\",\"types\":[{\"id\":\"edgeWalletPrivate.ExperimentType\",\"type\":\"string\",\"enum\":[{\"name\":\"TOKE"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30380016,
+  "len": 3842,
+  "score": 3,
+  "head": "{\"namespace\":\"copilotBridgePrivate.mcp\",\"functions\":[{\"name\":\"getSupportedMcpTools\",\"type\":\"function\",\"parameters\":[],\"r"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30512992,
+  "len": 3808,
+  "score": 3,
+  "head": "{\"namespace\":\"edgeAIModePrivate\",\"functions\":[{\"name\":\"getRecentTabs\",\"type\":\"function\",\"parameters\":[],\"returns_async\":"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30523792,
+  "len": 3786,
+  "score": 3,
+  "head": "{\"namespace\":\"edgeCopilotSkillRecordingPrivate\",\"types\":[{\"id\":\"edgeCopilotSkillRecordingPrivate.SkillRecordingStartStat"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30728400,
+  "len": 3728,
+  "score": 3,
+  "head": "{\"namespace\":\"safeBrowsingPrivate\",\"types\":[{\"id\":\"safeBrowsingPrivate.URLType\",\"type\":\"string\",\"enum\":[{\"name\":\"EVENT_U"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30278304,
+  "len": 3711,
+  "score": 3,
+  "head": "{\"namespace\":\"contextMenus\",\"properties\":{\"ACTION_MENU_TOP_LEVEL_LIMIT\":{\"value\":6,\"type\":\"integer\"}},\"types\":[{\"id\":\"co"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 21475918,
+  "len": 3689,
+  "score": 2,
+  "head": " file-to-file copy/rename.\n    return $false\n}\n\nfunction Get-BrokerResolvedFileSystemPath {\n    param(\n        [Paramete"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29504112,
+  "len": 3678,
+  "score": 3,
+  "head": "{\"namespace\":\"hid\",\"functions\":[{\"name\":\"getDevices\",\"type\":\"function\",\"parameters\":[{\"$ref\":\"hid.GetDevicesOptions\",\"na"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30951312,
+  "len": 3668,
+  "score": 3,
+  "head": "{\"namespace\":\"syncFileSystem\",\"types\":[{\"id\":\"syncFileSystem.SyncAction\",\"type\":\"string\",\"enum\":[{\"name\":\"added\"},{\"name"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30608096,
+  "len": 3637,
+  "score": 3,
+  "head": "{\"namespace\":\"enterprise.webrtc\",\"functions\":[{\"name\":\"startCapture\",\"type\":\"function\",\"parameters\":[{\"$ref\":\"enterprise"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 7336680,
+  "len": 3471,
+  "score": 6,
+  "head": "// Copyright 2019-2024 Tauri Programme within The Commons Conservancy\n// SPDX-License-Identifier: Apache-2.0\n// SPDX-Lic"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 26733120,
+  "len": 3391,
+  "score": 2,
+  "head": "layout(builtin=15)float4 sk_FragCoord;half4 sk_luma(half3 a){return half4(0.,0.,0.,saturate(dot(half3(.2126,.7152,.0722)"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30458720,
+  "len": 3346,
+  "score": 3,
+  "head": "{\"namespace\":\"copilotLabPrivate\",\"types\":[{\"id\":\"copilotLabPrivate.CopilotLabState\",\"type\":\"string\",\"enum\":[{\"name\":\"NOT"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 8710402,
+  "len": 3338,
+  "score": 2,
+  "head": "nsaludospodemosmejorarpositionbusinesshomepagesecuritylanguagestandardcampaignfeaturescategoryexternalchildrenreservedre"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 38618570,
+  "len": 3338,
+  "score": 2,
+  "head": "nsaludospodemosmejorarpositionbusinesshomepagesecuritylanguagestandardcampaignfeaturescategoryexternalchildrenreservedre"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 38772682,
+  "len": 3338,
+  "score": 2,
+  "head": "nsaludospodemosmejorarpositionbusinesshomepagesecuritylanguagestandardcampaignfeaturescategoryexternalchildrenreservedre"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC882DA000_00099000_R.bin",
+  "off": 52778,
+  "len": 3338,
+  "score": 2,
+  "head": "nsaludospodemosmejorarpositionbusinesshomepagesecuritylanguagestandardcampaignfeaturescategoryexternalchildrenreservedre"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30498544,
+  "len": 3316,
+  "score": 3,
+  "head": "{\"namespace\":\"dictationPrivate\",\"functions\":[{\"name\":\"updateTranscription\",\"type\":\"function\",\"parameters\":[{\"$ref\":\"dict"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00000291C8CB0000_00020000_RW.bin",
+  "off": 119154,
+  "len": 3273,
+  "score": 8,
+  "head": "import{i as s,l as y,o as _,e as g,a as v,P as l,b as d,S as w,c as b,T as r,W as f,g as D}from\"./index-DRZeOjJV.js\";fun"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_000007BC00E04000_000AB000_RW.bin",
+  "off": 671756,
+  "len": 3273,
+  "score": 8,
+  "head": "import{i as s,l as y,o as _,e as g,a as v,P as l,b as d,S as w,c as b,T as r,W as f,g as D}from\"./index-DRZeOjJV.js\";fun"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29483792,
+  "len": 3247,
+  "score": 3,
+  "head": "{\"namespace\":\"events\",\"types\":[{\"id\":\"events.Rule\",\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\",\"optional\":true},"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30636720,
+  "len": 3163,
+  "score": 3,
+  "head": "{\"namespace\":\"identity\",\"functions\":[{\"name\":\"getAccounts\",\"type\":\"function\",\"parameters\":[],\"returns_async\":{\"parameter"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30260640,
+  "len": 3152,
+  "score": 3,
+  "head": "{\"namespace\":\"browserAction\",\"types\":[{\"id\":\"browserAction.TabDetails\",\"type\":\"object\",\"properties\":{\"tabId\":{\"type\":\"in"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30269088,
+  "len": 3143,
+  "score": 3,
+  "head": "{\"namespace\":\"chromeWebViewInternal\",\"dependencies\":[\"contextMenus\"],\"types\":[{\"id\":\"chromeWebViewInternal.ContextMenuIt"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29627440,
+  "len": 3137,
+  "score": 3,
+  "head": "{\"namespace\":\"storage\",\"unprivileged\":true,\"types\":[{\"id\":\"storage.AccessLevel\",\"type\":\"string\",\"enum\":[{\"name\":\"TRUSTED"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30737312,
+  "len": 3094,
+  "score": 3,
+  "head": "{\"namespace\":\"sidePanel\",\"types\":[{\"id\":\"sidePanel.SidePanel\",\"properties\":{\"default_path\":{\"name\":\"default_path\",\"type\""
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 21400736,
+  "len": 3081,
+  "score": 2,
+  "head": "\n# CopilotCimProxy PowerShell Module Manifest\n# Copyright (C) Microsoft Corporation. All rights reserved.\n\n@{\n    RootMo"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30426080,
+  "len": 3081,
+  "score": 3,
+  "head": "{\"namespace\":\"copilotBridgePrivate.shellCommands\",\"functions\":[{\"name\":\"executeShellCommands\",\"type\":\"function\",\"paramet"
+ },
+ {
+  "tag": "shell",
+  "file": "shell_00007FF730CBD000_00B8E000_R.bin",
+  "off": 6290213,
+  "len": 3061,
+  "score": 2,
+  "head": "local util = require(\"moonscript.util\")\r\nlocal lpeg = require(\"lpeg\")\r\nlocal concat, insert\r\ndo\r\n  local _obj_0 = table\r"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29520864,
+  "len": 3061,
+  "score": 3,
+  "head": "{\"namespace\":\"mimeHandlerPrivate\",\"functions\":[{\"name\":\"getStreamInfo\",\"type\":\"function\",\"parameters\":[],\"returns_async\""
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 29619184,
+  "len": 3045,
+  "score": 3,
+  "head": "{\"namespace\":\"sockets.tcpServer\",\"functions\":[{\"name\":\"create\",\"type\":\"function\",\"parameters\":[{\"$ref\":\"sockets.tcpServe"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30721520,
+  "len": 3031,
+  "score": 3,
+  "head": "{\"namespace\":\"processes\",\"types\":[{\"id\":\"processes.ProcessType\",\"type\":\"string\",\"enum\":[{\"name\":\"browser\"},{\"name\":\"rend"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30769024,
+  "len": 3009,
+  "score": 3,
+  "head": "{\"namespace\":\"webAuthenticationProxy\",\"functions\":[{\"name\":\"completeCreateRequest\",\"type\":\"function\",\"parameters\":[{\"$re"
+ },
+ {
+  "tag": "renderer",
+  "file": "renderer_00007FFC3D9DC000_0390C000_R.bin",
+  "off": 30592352,
+  "len": 3005,
+  "score": 3,
+  "head": "{\"namespace\":\"edgeWebskillsPrivate\",\"types\":[{\"id\":\"edgeWebskillsPrivate.ListToolsRequest\",\"properties\":{\"requestId\":{\"n"
+ }
+]

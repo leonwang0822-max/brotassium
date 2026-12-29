@@ -1,0 +1,2004 @@
+function GetGamePointBalance(self, userId: number): number
+ButtonUp: EnumKeyCode
+fferedWithIncompatibleCipherSuiteSelectedDifferentCipherSuiteAfterRetrySelectedInvalidPskSelectedTls12UsingTls13VersionExtensionSelectedUnofferedApplicationProtocolSelectedUnofferedCertCompressionSelectedUnofferedCipherSuiteSelectedUnofferedCompressionSelectedUnofferedKxGroupSelectedUnofferedPskSelectedUnusableCipherSuiteForVersionServerEchoedCompatibilitySessionIdServerHelloMustOfferUncompressedE
+declare extern type EnumStudioStyleGuideColor extends EnumItem with end
+DisconnectNewSecurityKeyMismatch: EnumConnectionError
+function GetStudioUserId(self): number
+DisableUIDragDetectorDrags: boolean
+event [crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\streamable_http_server\session\local.rs:277event_id
+", "StudioSdkService", "StudioService", "StudioTestService", "StudioUserService", "StudioWidgetsService", "StylingService", "SystemThemeService", "TaskScheduler", "TeamCreateData", "TeamCreatePublishService", "TeamCreateService", "Teams", "TelemetryService", "TeleportService", "TemporaryCageMeshProvider", "TemporaryScriptService", "TestService", "TextBoxService", "TextChatService", "TextService", 
+Tokenizer
+F10: EnumKeyCode
+logoutsession_statusws_clientsrun_scriptmcp_statusmcp_replyintegrations_statusintegration_connectintegration_disconnectset_configset_multi_instancews_listeningdetachscripts_listscripts_readscripts_writescripts_create_filescripts_create_folderscripts_deletescripts_revealscripts_renamescripts_movesectionpathenabledfromtostatepidsourcemanagercontentsappcontentclientfromSectiontoSectionsnapshotidokval
+UserSelectedEditor: EnumExternalEditorMode
+function GetSubscriptionPurchaseInfoAsync(self, subscriptionId: string): { [string]: any }
+MouseButton1: EnumUserInputType
+<!--towardsRecordsPrivateForeignPremierchoicesVirtualreturnsCommentPoweredinline;povertychamberLiving volumesAnthonylogin" RelatedEconomyreachescuttinggravitylife inChapter-shadowNotable</td>
+InvalidUriinvalid uri characterinvalid schemeinvalid authorityinvalid portinvalid formatscheme missingauthority missingpath missingpath does not start with slashuri too longempty stringscheme too long
+KeypadOne: EnumKeyCode
+[crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\streamable_http_server\session\local.rs
+function FromValue(self, Value: number): EnumSubscriptionPeriod?
+Rotate: EnumUIDragDetectorDragStyle
+declare extern type EnumUserInputState_INTERNAL extends Enum with
+function LogSubscriptionWebRTCStats(self): boolean
+function PerformSubscriptionPurchaseV3Async(self, productType: string, productId: string, paymentProvider: string, paymentSessionId: string): nil
+function GetUserCFrameEnabled(self, type: EnumUserCFrame): boolean
+FilterButtonHover: EnumStudioStyleGuideColor
+function InsertKey(self, key: RotationCurveKey): { any }
+            "key_literal",
+event [crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\streamable_http_server\session\local.rs:385
+function GetEnumItems(self): { EnumSubscriptionExpirationReason }
+function FromName(self, Name: string): EnumUserInputType?
+declare extern type DataStoreKeyInfo extends Instance with
+Asterisk: EnumKeyCode
+function FromName(self, Name: string): EnumSubscriptionExpirationReason?
+Separator: EnumStudioStyleGuideColor
+declare extern type EnumSubscriptionPaymentStatus extends EnumItem with end
+function FromName(self, Name: string): EnumModifierKey?
+UIDragSpeedAxisMapping: EnumUIDragSpeedAxisMapping_INTERNAL,
+function GetRegisteredUserLayersToStatus(self): { [string]: any }
+function FromValue(self, Value: number): EnumTelemetryStandardizedField?
+function ReportUGCValidationTelemetry(self, assetType: string, data: { [string]: any }): nil
+function FromName(self, Name: string): EnumKeywordFilterType?
+function LogJourneyEvent(self, player: Player, journeyName: string, nodeName: string, journeySessionId: string?, customFields: { [string]: any }?): nil
+Escape: EnumKeyCode
+authority is valid
+function Fire(self, key: string, value: string?): nil
+function GetDeviceIntegrityToken(self, data: string): string
+QuotedDouble: EnumKeyCode
+World95: EnumKeyCode
+World65: EnumKeyCode
+InputFieldBackground: EnumStudioStyleGuideColor
+// SPDX-License-Identifier: MIT
+function CheckUserBadgesAsync(self, userId: (User | number), badgeIds: { any }): { any }
+  local KeyName = SelfName + Space * _Name / mark("key_literal")
+ScriptFindSelectionBackground: EnumStudioStyleGuideColor
+CurrentMarker: EnumStudioStyleGuideColor
+function HasUserCompletedTutorial(self): boolean
+function UpdateAsync(self, key: string, transformFunction: ((...any) -> ...any), expiration: number): any
+@[deprecated {use = "Players:GetHumanoidDescriptionFromUserIdAsync"}]
+event [crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\worker.rs:132
+new: ((time: number, color: Color3) -> ColorSequenceKeypoint),
+declare extern type KeyboardService extends Instance with
+Clear: EnumKeyCode
+World4: EnumKeyCode
+UserEmotesEnabled: boolean
+function PerformPurchase(self, infoType: EnumInfoType, productId: number, expectedPrice: number, requestId: string, isRobloxPurchase: boolean, collectibleItemId: string?, collectibleProductId: string?, idempotencyKey: string?, purchaseAuthToken: string?, timedOptionsDays: number?, purchasePayload: string?, purchaseOptions: { [string]: any }?): { [string]: any }
+declare extern type EnumUIDragDetectorResponseStyle extends EnumItem with end
+          key_exp
+InputMethod: EnumUserInputType
+function AwardPoints(self, userId: number, amount: number): ...any
+function LogDurationEventWithTimestamp(self, key: string, timestamp: number): any
+declare function gethwid(): string
+DiffTextAddition: EnumStudioStyleGuideColor
+Attachment0: Attachment?
+Idle: EnumVRSessionState
+UserChoice: EnumDevTouchCameraMovementMode
+TouchPinch: RBXScriptSignal<({ Vector2 }, number, number, EnumUserInputState, boolean)>
+function GetCharacterAppearanceInfoAsync(self, userId: (User | number)): { [string]: any }
+RightAlt: EnumKeyCode
+Points: EnumTelemetryBackend
+HomeOther: EnumUserAcquisitionSource
+declare extern type EnumKeyCodeStringFormat_INTERNAL extends Enum with
+      self:set("current_method", key)
+invalid map<K, T> key
+AddOsInfo: EnumTelemetryStandardizedField
+firstvideolightworldmediawhitecloseblackrightsmallbooksplacemusicfieldorderpointvalueleveltableboardhousegroupworksyearsstatetodaywaterstartstyledeathpowerphonenighterrorinputabouttermstitletoolseventlocaltimeslargewordsgamesshortspacefocusclearmodelblockguideradiosharewomenagainmoneyimagenamesyounglineslatercolorgreenfront&amp;watchforcepricerulesbeginaftervisitissueareasbelowindextotalhourslabel
+event [crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\streamable_http_server\session\local.rs:462
++SSL.com EV Root Certification Authority ECC0
+Curation: EnumUserAcquisitionSource
+function SetItem(self, key: string, value: string): nil
+function loadBoolean(self, key: string): boolean
+EphemeralStat: EnumTelemetryBackend
+World27: EnumKeyCode
+rt ofpeople in the20th century.and publishedloadChartbeatto understandmember statesenvironmentalfirst half ofcountries andarchitecturalbe consideredcharacterizedclearIntervalauthoritativeFederation ofwas succeededand there area consequencethe Presidentalso includedfree softwaresuccession ofdeveloped thewas destroyedaway from the;
+Attachment0: EnumActuatorRelativeTo
+function FromName(self, Name: string): EnumUserCFrame?
+function CreateAssetOrAssetVersionAndPollAssetWithTelemetryAsync(self, serializedInstance: string, creatorType: EnumAssetCreatorType, creatorId: number, assetType: string, assetId: number, name: string, description: string, token: string, contentType: string, expectedPrice: number?): { [string]: any }
+Two: EnumKeyCode
+    Interpolation: EnumKeyInterpolationMode
+function SetValue(self, key: string, value: any): nil
+AuthorColor3: Color3
+function GetEnumItems(self): { EnumWhenUserFirstPlayed }
+function Bind(self, key: string, callback: ((...any) -> ...any)): MemStorageConnection
+Pause: EnumKeyCode
+Keypoints: { NumberSequenceKeypoint }
+End: EnumKeyCode
+World81: EnumKeyCode
+function AddKey(self, key: string): nil
+AddCurrentContextName: EnumTelemetryStandardizedField
+Light: EnumStudioStyleGuideColor
+function CloseGameIfUserDoesntHavePerms(self): nil
+/[crates]\index.crates.io-1949cf8c6b5b557f\tao-0.35.3\src\platform_impl\windows\keyboard_layout.rs
+function StopTestSession(self): nil
+[crates]\index.crates.io-1949cf8c6b5b557f\http-1.4.1\src\uri\authority.rs
+World88: EnumKeyCode
+TLS 1.2 connections do not support traffic secret updatesTLS 1.2 session tickets may not be sent once the handshake has completed
+function StartVideoGenSessionAsync(self, sessionId: string, prompt: string, imageData: string, imageS3Reference: string, triggers: { [string]: any }): boolean
+function FromName(self, Name: string): EnumUIDragSpeedAxisMapping?
+ButtonBack: EnumKeyCode
+ConnectionUpgradewebsocketSec-WebSocket-Version13Sec-WebSocket-KeySec-WebSocket-Accept
+function SetNavigationGamepad(self, gamepadEnum: EnumUserInputType, enabled: boolean): nil
+Help: EnumKeyCode
+KeypadEight: EnumKeyCode
+FailureGuidNotFound: EnumLiveEditingAtomicUpdateResponse
+event [crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\streamable_http_server\session\local.rs:404resource
+event [crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\streamable_http_server\session\local.rs:391
+function RemoveKeyframe(self, keyframe: Keyframe): nil
+BrightText: EnumStudioStyleGuideColor
+    Value = pos(SimpleValue + Ct(KeyValueList) / mark("table") + ChainValue + String),
+function FromValue(self, Value: number): EnumKeyCodeStringFormat?
+Menu: EnumKeyCode
+ removing expired connection for 
+EntireObject: EnumUIDragDetectorBoundingBehavior
+GuiService", "GuidRegistryService", "HapticService", "HarmonyService", "HeapProfilerService", "HeatmapQueryService", "HeatmapService", "HeightmapImporterService", "Hopper", "HttpRbxApiService", "HttpService", "ILegacyStudioBridge", "LegacyStudioBridge", "IXPService", "ImageScreenCaptureService", "IncrementalPatchBuilder", "InsertService", "InstanceExtensionsService", "InstanceFileSyncService", "In
+LastInputTypeChanged: RBXScriptSignal<EnumUserInputType>
+ScriptProperty: EnumStudioStyleGuideColor
+Some 'click'chargeskeywordit willcity of(this);Andrew unique checkedor more300px; return;rsion="pluginswithin herselfStationFederalventurepublishsent totensionactresscome tofingersDuke ofpeople,exploitwhat isharmonya major":"httpin his menu">
+World14: EnumKeyCode
+SubscriptionPeriod: EnumSubscriptionPeriod_INTERNAL,
+    writeproperty: (self: type, key: type) -> type?,
+KeypadZero: EnumKeyCode
+  return key_table
+function FromName(self, Name: string): EnumDebuggerPauseReason?
+function GetItem(self, key: string, defaultValue: string?): string
+__TAURI_INVOKE_KEY__ expected 
+Other: EnumUserAcquisitionSource
+F13: EnumKeyCode
+None: EnumUserInputType
+;Hellenic Academic and Research Institutions Cert. Authority1D0B
+function OnInvokeSuspendOverride(self, key: string, callback: ((...any) -> ...any)): Instance
+function GetNonChatStringForUserAsync(self, toUserId: number): string
+LessThan: EnumKeyCode
+ChatHotkey: EnumSpecialKey
+UnsupportedCrlSignatureAlgorithmContextUnsupportedSignatureAlgorithmUnsupportedSignatureAlgorithmContextUnsupportedCrlSignatureAlgorithmForPublicKey
+function FromName(self, Name: string): EnumSubscriptionPaymentStatus?
+user-defined type function reference cannot be found in the registry
+HpkeKeyConfigconfig_idkem_idpublic_keysymmetric_cipher_suites
+Percent: EnumKeyCode
+function GetEnumItems(self): { EnumUIDragDetectorDragStyle }
+function FromName(self, Name: string): EnumSubscriptionPeriod?
+Thumbstick1Left: EnumKeyCode
+AICOOverlayButtonBackgroundPressed: EnumStudioStyleGuideColor
+World92: EnumKeyCode
+declare extern type EnumUserInputType extends EnumItem with end
+function GetSessionID(self, structuralId: string): string
+                ContentKey: string
+        if index[key] then
+Failed to close session 
+InvalidEncodingPublicKeyIsMissingVersionNotSupportedWrongAlgorithm[crates]\index.crates.io-1949cf8c6b5b557f\ring-0.17.14\src\pkcs8.rs
+function SessionExists(self, sid: string): boolean
+AttachmentUp: Vector3
+CheckedFieldBackground: EnumStudioStyleGuideColor
+TouchPosition: EnumKeyCode
+Unknown: EnumWhenUserFirstPlayed
+TextInput: EnumUserInputType
+function OnSetItem(self, key: string, callback: ((...any) -> ...any)): Instance
+MagicLoginEvent: RBXScriptSignal<string>
+;Hellenic Academic and Research Institutions Cert. Authority1@0>
+function RegisterActiveUser(self, gamepadId: EnumUserInputType): number
+SubText: EnumStudioStyleGuideColor
+Slash: EnumKeyCode
+declare extern type EnumUIDragDetectorDragSpace extends EnumItem with end
+Nothing to run, the script is empty.No client attached, attach before running a script.
+ReturnKeyType: EnumReturnKeyType_INTERNAL,
+ImportSessionFinished: RBXScriptSignal<()>
+function CreateAssetOrAssetVersionAndPollAssetWithTelemetryAsyncWithAddParamErrorJson(self, serializedInstance: string, publishInfo: { [string]: any }): { [string]: any }
+declare extern type EnumUIDragDetectorDragRelativity_INTERNAL extends Enum with
+World60: EnumKeyCode
+iptProfilerService", "ScriptRegistrationService", "ScriptService", "Selection", "SelectionHighlightManager", "SerializationService", "ServerScriptService", "ServerStorage", "ServiceVisibilityService", "SessionCheckService", "SessionService", "SharedTableRegistry", "SlimAnimationReplicationService", "SlimDebugSettings", "SlimReplicationService", "SlimService", "SmoothVoxelsUpgraderService", "Snippe
+World78: EnumKeyCode
+function GetEnumItems(self): { EnumVRSessionState }
+declare extern type EnumTelemetryBackend_INTERNAL extends Enum with
+FollowUserId: number
+Head: EnumUserCFrame
+function LogUserLayerExposure(self, layerName: string): nil
+function ClearSessionId(self): nil
+event [crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\streamable_http_server\session\local.rs:698
+function SetAsync(self, key: string, value: any, expiration: number, sortKey: any): boolean
+function PublishProtocolMethodRequest(self, protocolName: string, methodName: string, message: any, customTelemetryData: any): nil
+UserMessageIntentSent: RBXScriptSignal<TextChatMessage>
+enabledporturltokenTabActionTabsInput
+declare extern type EnumUIDragDetectorDragStyle extends EnumItem with end
+function FromName(self, Name: string): EnumTelemetryStandardizedField?
+function GetMetadata(self, sid: string, key: string): any
+acceptaccept-charsetaccept-encodingaccept-languageaccept-rangesaccess-control-allow-credentialsaccess-control-allow-headersaccess-control-allow-methodsaccess-control-allow-originaccess-control-expose-headersaccess-control-max-ageaccess-control-request-headersaccess-control-request-methodageallowalt-svcauthorizationcache-controlcache-statuscdn-cache-controlconnectioncontent-dispositioncontent-encod
+      if "user-error" == _exp_0 or "compile-error" == _exp_0 then
+      __index = function(node, key)
+declare extern type EnumFluidForces extends EnumItem with end
+encesGeneralQuickLookRefreshFreestandingRefreshRemoveRevealFreestandingRightFacingTriangleShareSlideshowSmartBadgeStatusAvailableStatusNoneStatusPartiallyAvailableStatusUnavailableStopProgressFreestandingStopProgressTrashEmptyTrashFullUserUserAccountsUserGroupUserGuest
+Authoritative: EnumPredictionStatus
+algorithmAlertLevelEchVersionNamedGroupCompressionECCurveTypeEcdsaSigningKeyFailResolveClientCertExtensionTypeEd25519SigningKeyKeyUpdateRequestCertificateStatusType
+AddCpuInfo: EnumTelemetryStandardizedField
+function getInternalSessionId(self): string
+<div id="incorporate;</script><attachEventbecame the " target="_carried outSome of thescience andthe time ofContainer">maintainingChristopherMuch of thewritings of" height="2size of theversion of mixture of between theExamples ofeducationalcompetitive onsubmit="director ofdistinctive/DTD XHTML relating totendency toprovince ofwhich woulddespite thescientific legislature.innerHTML allegationsAgricu
+GreaterThan: EnumKeyCode
+        local key = tuple[1]
+F5: EnumKeyCode
+SpecialKeyPressed: RBXScriptSignal<(EnumSpecialKey, string)>
+ChatIncomingTextColor: EnumStudioStyleGuideColor
+function FromValue(self, Value: number): EnumUIDragSpeedAxisMapping?
+Attachment1: Attachment?
+function FromValue(self, Value: number): EnumSubscriptionState?
+progress_tokenReadResourceRequestMethodrequest_idCreateMessageRequestMethod
+function SetItem(self, key: string, value: any): nil
+zoomHotkeysEnabled
+Interpolation: EnumKeyInterpolationMode
+function GetService(self, service: "UserGameSettings"): UserGameSettings
+    SwitchElse = key("else") * Body / mark("else"),
+UserIncompleteMessageUnexpectedMessageCanceledChannelClosedIoHeaderTimeoutBodyBodyWriteShutdownBodyWriteAbortedServiceUnexpectedHeaderUnsupportedStatusCodeNoUpgradeManualUpgradeDispatchGonehyper::Error
+Exception: EnumDebuggerPauseReason
+ScriptOperator: EnumStudioStyleGuideColor
+ScriptFunctionName: EnumStudioStyleGuideColor
+function OpenWeChatAuthWindow(self): nil
+RightControl: EnumKeyCode
+World75: EnumKeyCode
+declare extern type ImportSession extends Instance with
+function LoadInstance(self, key: string): Instance
+    local key_exp, value_exp = unpack(explist)
+create new session
+declare extern type StudioAttachment extends Instance with
+function OnUserChatSettingUpdateAsync(self, featureName: string, featureValue: string): boolean
+Injector not found. Turn off your antivirus and restart Potassium.
+SubscribedRenewalPaymentPending: EnumSubscriptionState
+TerrainLiquidMergeOperation: EnumTerrainLiquidMergeOperation_INTERNAL,
+function getTestSessionProviderStats(self, providerName: string): { [string]: any }
+Offset: EnumUIDragDetectorResponseStyle
+Eight: EnumKeyCode
+function RegisterActiveKeyframeSequence(self, keyframeSequence: Instance): ContentId
+function LoadNumber(self, key: string): number
+class keyword is illegal here
+World68: EnumKeyCode
+LeftAlt: EnumKeyCode
+ type="text" name=">Privacy Policy</a>administered by theenableSingleRequeststyle=&quot;margin:</div></div></div><><img src="http://i style=&quot;float:referred to as the total population ofin Washington, D.C. style="background-among other things,organization of theparticipated in thethe introduction ofidentified with thefictional character Oxford University misunderstanding ofThere are, however,s
+S: EnumKeyCode
+AuthoredHipHeight: number
+function GetCharacterAppearanceAsync(self, userId: (User | number)): Model
+function CreateSessionAsync(self, assetId: string): MLSession
+declare extern type EnumDebuggerPauseReason_INTERNAL extends Enum with
+TokenInvalid: EnumPromptCreateAvatarResult
+UIDragDetectorDragSpace: EnumUIDragDetectorDragSpace_INTERNAL,
+function GetEnumItems(self): { EnumFluidFidelity }
+function FromName(self, Name: string): EnumSubscriptionState?
+Expected `type` keyword after `extern`, but got %s instead
+UserVerifiedForVoice: EnumAvatarChatServiceFeature
+AllUsers: EnumChatPrivacyMode
+keys may not be consistent: 
+CERTIFICATEPUBLIC KEYRSA PRIVATE KEYPRIVATE KEYEC PRIVATE KEYX509 CRLCERTIFICATE REQUESTECHCONFIG[crates]\index.crates.io-1949cf8c6b5b557f\rustls-pki-types-1.15.0\src\pem.rs
+Undefined: EnumVRSessionState
+      user_error("continue must be inside of a loop", node[-1])
+World13: EnumKeyCode
+@[deprecated {use = "Players:CreateHumanoidModelFromUserIdAsync"}]
+Ctrl: EnumModifierKey
+function ClearTestingValue(self, key: string): nil
+KeyboardMouse: EnumDevComputerMovementMode
+Proxy-Authorization: [crates]\index.crates.io-1949cf8c6b5b557f\hyper-util-0.1.20\src\client\legacy\connect\proxy\tunnel.rs
+lectionMetadataYieldFunctions", "RemoteFunction", "RenderingTest", "RotationCurve", "AtmosphereSensor", "BuoyancySensor", "ControllerPartSensor", "FluidForceSensor", "Sky", "Smoke", "Sound", "ChorusSoundEffect", "CompressorSoundEffect", "DistortionSoundEffect", "EchoSoundEffect", "EqualizerSoundEffect", "FlangeSoundEffect", "PitchShiftSoundEffect", "ReverbSoundEffect", "TremoloSoundEffect", "Sound
+function GetAsync(self, key: string): ...any
+super_scope = function(value, t, key)
+Session service terminatedInvalid event id
+KeypadPlus: EnumKeyCode
+user-defined type function module has expired
+new: ((time: number, value: CFrame, Interpolation: EnumKeyInterpolationMode) -> RotationCurveKey),
+res binderc e trafficc hs traffics hs trafficc ap traffics ap trafficexp masterres masterderivedech accept confirmationhrr ech accept confirmationkeyivtraffic updfinishedresumptionexporterexporting too muchtls13 
+function RemoveAsync(self, key: string): (number?, DataStoreKeyInfo)
+event [crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\streamable_http_server\tower.rs:756session_iderror
+World32: EnumKeyCode
+PromptSubscriptionPurchaseRequested: RBXScriptSignal<string>
+function GetAnimations(self, userId: (User | number)): Instance
+/assets/editor.worker-DyuDvpVp.js[X
+rawkeyof type function: encountered a type function instance without the required argument structure
+DialogMainButtonText: EnumStudioStyleGuideColor
+declare extern type EnumTerrainLiquidMergeOperation extends EnumItem with end
+authorizationcontent-typeapplication/json
+    SimpleValue = If + Unless + Switch + With + ClassDecl + ForEach + For + While + Cmt(Do, check_do) + sym("-") * -SomeSpace * Exp / mark("minus") + sym("#") * Exp / mark("length") + sym("~") * Exp / mark("bitnot") + key("not") * Exp / mark("not") + TblComprehension + TableLit + Comprehension + FunLit + Num,
+Period: EnumKeyCode
+[crates]\index.crates.io-1949cf8c6b5b557f\uuid-1.23.2\src\rng.rs
+DottedKeyExtendWrongTypeactualOutOfRangeRecursionLimitExceededTOML parse error]][crates]\index.crates.io-1949cf8c6b5b557f\toml_edit-0.22.24\src\parser\table.rs
+UserVideo: EnumAvatarChatServiceFeature
+CertNotValidForNameCertNotValidYetnot_beforeCertRevokedCrlExpirednext_updateEmptyEkuExtensionEndEntityUsedAsCaExtensionValueInvalidInvalidCertValidityInvalidCrlNumberInvalidNetworkMaskConstraintInvalidSerialNumberInvalidCrlSignatureForPublicKeyInvalidSignatureForPublicKeyIssuerNotCrlSignerMalformedDnsIdentifierMalformedExtensionsMalformedNameConstraintMaximumNameConstraintComparisonsExceededMaximu
+function GetEnumItems(self): { EnumUIDragDetectorResponseStyle }
+printpressbuiltlinksspeedstudytradefoundsenseundershownformsrangeaddedstillmovedtakenaboveflashfixedoftenotherviewschecklegalriveritemsquickshapehumanexistgoingmoviethirdbasicpeacestagewidthloginideaswrotepagesusersdrivestorebreaksouthvoicesitesmonthwherebuildwhichearthforumthreesportpartyClicklowerlivesclasslayerentrystoryusagesoundcourtyour birthpopuptypesapplyImagebeinguppernoteseveryshowsmeans
+UnexpectedToken: EnumFilterErrorType
+function GetPlacePreferenceAsync(self, userId: number, placeId: number): EnumAnnotationPlaceContentPreference
+declare extern type EnumSpecialKey extends EnumItem with end
+TranslatePlane: EnumUIDragDetectorDragStyle
+RingAlgorithmpublic_key_alg_idsignature_alg_idverification_alginternal error: entered unreachable code: only called if `hybrid_component()` implemented[crates]\index.crates.io-1949cf8c6b5b557f\rustls-0.23.41\src\crypto\mod.rs
+countvalidstoneStyleLoginhappyoccurleft:freshquitefilmsgradeneedsurbanfightbasishoverauto;route.htmlmixedfinalYour slidetopicbrownalonedrawnsplitreachRightdatesmarchquotegoodsLinksdoubtasyncthumballowchiefyouthnovel10px;serveuntilhandsCheckSpacequeryjamesequaltwice0,000Startpanelsongsroundeightshiftworthpostsleadsweeksavoidthesemilesplanesmartalphaplantmarksratesplaysclaimsalestextsstarswrong</h3>
+function GetSecret(self, key: string): Secret
+function PerformCancelSubscription(self, subscriptionId: string): nil
+World53: EnumKeyCode
+PromptCancelSubscriptionRequested: RBXScriptSignal<string>
+&lt;!-- increasingdecorationh3 class="origins ofobligationregulationclassified(function(advantagesbeing the historians<base hrefrepeatedlywilling tocomparabledesignatednominationfunctionalinside therevelationend of thes for the authorizedrefused totake placeautonomouscompromisepolitical restauranttwo of theFebruary 2quality ofswfobject.understandnearly allwritten byinterviews" width="1withdrawalfl
+Keyword: EnumCompletionItemKind
+key expansion
+attorneyemphasissponsorsfancyboxworld's wildlifechecked=sessionsprogrammpx;font- Projectjournalsbelievedvacationthompsonlightingand the special border=0checking</tbody><button Completeclearfix
+ReturnKeyType: EnumReturnKeyType
+Subscription: EnumInfoType
+local user_error
+function BindAction(self, actionName: string, functionToBind: (actionName: string, inputState: EnumUserInputState, inputObject: InputObject) -> EnumContextActionResult?, createTouchButton: boolean, ...: EnumUserInputType | EnumKeyCode): ()
+[indexer key]
+has_authority means set_password shouldn't fail
+<&nbsp;&nbsp;&nbsp;"><a href="http://style="float:left;concerned with the=http%3A%2F%2Fwww.in popular culturetype="text/css" />it is possible to Harvard Universitytylesheet" href="/the main characterOxford University  name="keywords" cstyle="text-align:the United Kingdomfederal government<div style="margin depending on the description of the<div class="header.min.js"></script>destruction of thesli
+GetCurrentProcessExplicitAppUserModelID
+function GetConnectedGamepads(self): { EnumUserInputType }
+ReturnPressedFromOnScreenKeyboard: RBXScriptSignal<()>
+NoUserInput: EnumPromptCreateOutfitResult
+MouseDelta: EnumKeyCode
+encrypt: (data: string, key: string, iv: string?, mode: string?) -> (string, string),
+AICOOverlayButtonBackground: EnumStudioStyleGuideColor
+worker quitError[crates]\index.crates.io-1949cf8c6b5b557f\tauri-2.11.2\src\app\plugin.rs
+Using '%s' on a table with string keys is likely a bug
+Stat: EnumTelemetryBackend
+GamepadConnected: RBXScriptSignal<EnumUserInputType>
+declare extern type EnumUserIdMode_INTERNAL extends Enum with
+worker quit with fatal: 
+MainButton: EnumStudioStyleGuideColor
+Done: EnumReturnKeyType
+function FromName(self, Name: string): EnumUIDragDetectorBoundingBehavior?
+function GetBatchTokenDetailsAsync(self, tokenIds: { any }): { any }
+        return rawset(node, key, value)
+CustomScale: EnumUIDragDetectorResponseStyle
+function SendKeyEvent(self, isPressed: boolean, keyCode: EnumKeyCode, isRepeatedKey: boolean, layerCollector: Instance): nil
+Expected `with` keyword before listing properties of the external type, but got %s instead
+  key = function(chars)
+World64: EnumKeyCode
+function ResolveStateForUser(self, userId: number): number
+TouchPinch: EnumKeyCode
+UserId: number
+function ClearVoxelsAsync_beta(self, region: Region3, channelIds: { any }): nil
+ataInfoCertificateAuthoritiesOIDFiltersPostHandshakeAuthSignatureAlgorithmsCertKeyShareTransportParametersNextProtocolNegotiationChannelIdRenegotiationInfoTransportParametersDraftEncryptedClientHelloEncryptedClientHelloOuterExtensions
+function InsertKey(self, key: ValueCurveKey): { any }
+declare extern type EnumUserInputType_INTERNAL extends Enum with
+    Unless = key("unless") * IfCond * key("then") ^ -1 * Body * IfElseIf ^ 0 * IfElse ^ -1 / mark("unless"),
+function RequestNavigation(self, cframe: CFrame, inputUserCFrame: EnumUserCFrame): nil
+ButtonLeft: EnumKeyCode
+DocViewCodeBackground: EnumStudioStyleGuideColor
+DiffLineNumSeparatorBackgroundHover: EnumStudioStyleGuideColor
+function FromValue(self, Value: number): EnumTelemetryBackend?
+During tdevelopersartificialequivalentoriginatedCommissionattachment<span id="there wereNederlandsbeyond theregisteredjournalistfrequentlyall of thelang="en" </style>
+, 2certificate does not allow extended key usage for 
+Absolute: EnumUIDragDetectorDragRelativity
+declare extern type EnumTelemetryBackend extends EnumItem with end
+TrackpadPinch: EnumKeyCode
+Keypoints: { ColorSequenceKeypoint }
+declare extern type KeyframeSequence extends AnimationClip with
+called `Result::unwrap()` on an `Err` value[crates]\index.crates.io-1949cf8c6b5b557f\ring-0.17.14\src\ec\suite_b\private_key.rs
+function SubscribePause(self, userId: number, paused: boolean): boolean
+thing.org/multiheardPowerstandtokensolid(thisbringshipsstafftriedcallsfullyfactsagentThis //-->adminegyptEvent15px;Emailtrue"crossspentblogsbox">notedleavechinasizesguest</h4>robotheavytrue,sevengrandcrimesignsawaredancephase><!--en_US&#39;200px_namelatinenjoyajax.ationsmithU.S. holdspeterindianav">chainscorecomesdoingpriorShare1990sromanlistsjapanfallstrialowneragree</h2>abusealertopera"-//Wcards
+CsprngInvokeKeyIllegalEventName
+DuplicateKeykeytable
+declare extern type UserSettings extends GenericSettings with
+TokenInvalid: EnumPromptCreateAssetResult
+AddPlaceId: EnumTelemetryStandardizedField
+Scriptable: EnumUIDragDetectorDragStyle
+World1: EnumKeyCode
+ResponseStyle: EnumUIDragDetectorResponseStyle
+Five: EnumKeyCode
+        keys.length > 0
+function GetUserPlatformName(self): string
+Requested: EnumDebuggerPauseReason
+function RemoveItem(self, key: string): nil
+MouseLeftButton: EnumKeyCode
+function ScopeCheckUIComplete(self, guid: string, scopes: { any }, result: EnumScopeCheckResult, metadata: { [string]: any }): nil
+User: EnumCreatorTypeFilter
+MainBackground: EnumStudioStyleGuideColor
+[crates]\index.crates.io-1949cf8c6b5b557f\ring-0.17.14\src\rsa\public_key.rs
+function UserEligibleForRealWorldCommerceAsync(self): boolean
+DialogMainButton: EnumStudioStyleGuideColor
+HelloRequestClientHelloServerHelloHelloVerifyRequestNewSessionTicketEndOfEarlyDataHelloRetryRequestEncryptedExtensionsCertificateServerKeyExchangeCertificateRequestServerHelloDoneCertificateVerifyClientKeyExchangeFinishedCertificateURLCertificateStatusKeyUpdateCompressedCertificateMessageHash
+Unauthorized: EnumTeleportResult
+World83: EnumKeyCode
+declare extern type LoginService extends Instance with
+function FilterStringAsync(self, stringToFilter: string, fromUserId: number, textContext: EnumTextFilterContext?): TextFilterResult
+function SetInputDevice(self, nameOrInstance: any, guidOrPin: string): nil
+Gamepad5: EnumUserInputType
+function IsFriendsWith(self, userId: (User | number)): boolean
+OISTE WISeKey Global Root GB CA0
+AddUniverseId: EnumTelemetryStandardizedField
+function SetAsync(self, key: string, value: number, userIds: { number }?, options: DataStoreSetOptions?): string
+declare extern type EnumUIDragDetectorResponseStyle_INTERNAL extends Enum with
+Username: string
+LayerCollector: EnumUIDragDetectorDragSpace
+loat key must be finite (got NaN or +/-inf)lone leading surrogate in hex escapetrailing commatrailing charactersunexpected end of hex escaperecursion limit exceeded
+End: EnumUserInputState
+function SetItem(self, key: string, value: string, options: { [string]: any }?): nil
+function CanUserChatAsync(self, userId: (User | number)): boolean
+ { .. }, .. }} }{[attempted to format a map value before its key/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\core\src\fmt\builders.rs
+ScriptSelf: EnumStudioStyleGuideColor
+AddMemoryInfo: EnumTelemetryStandardizedField
+CertificatePayloadTooLargeHandshakePayloadTooLargeInvalidCcsInvalidContentTypeInvalidCertificateStatusTypeInvalidCertRequestInvalidDhParamsInvalidEmptyPayloadInvalidKeyUpdateInvalidServerNameMessageTooLargeMessageTooShort
+RibbonTabTopBar: EnumStudioStyleGuideColor
+      "key_literal",
+  backends: { EnumTelemetryBackend | string },
+declare extern type GuidRegistryService extends Instance with
+function GetKeyframeSequences(self): { Instance }
+cmdcallbackpayloadoptions__TAURI_INVOKE_KEY__struct Message with 6 elements
+AddSessionInfo: EnumTelemetryStandardizedField
+function GetPlaySessionId(self): string
+User: User
+Authors: 
+'China Financial Certification Authority1
+FocusedDataModelSession: DataModelSession
+One: EnumKeyCode
+function FromValue(self, Value: number): EnumStudioStyleGuideModifier?
+Potassium.exeAttachErrorkindchannelMismatchpidinstallDirmessage#could not close the Roblox client: 
+ expected a value for key 
+srcmimeTypesizesthemeuserassistant
+function GetUserCategories(self, userId: (User | number)): { any }
+function RemoveEntry(self, key: string, source: string, context: string): nil
+function GetSetting(self, key: string): any
+background-<li><em><a href="/the Atlantic Oceanstrictly speaking,shortly before thedifferent types ofthe Ottoman Empire><img src="http://An Introduction toconsequence of thedeparture from theConfederate Statesindigenous peoplesProceedings of theinformation on thetheories have beeninvolvement in thedivided into threeadjacent countriesis responsible fordissolution of thecollaboration withwidely rega
+function UpdateAsync(self, key: string, transformFunction: ((any, DataStoreKeyInfo) -> (any, { number }?, {}?))): (any, DataStoreKeyInfo)
+<edited byare knowncities inaccesskeycondemnedalso haveservices,family ofSchool ofconvertednature of languageministers</object>there is a popularsequencesadvocatedThey wereany otherlocation=enter themuch morereflectedwas namedoriginal a typicalwhen theyengineerscould notresidentswednesdaythe third productsJanuary 2what theya certainreactionsprocessorafter histhe last contained"></div>
+declare extern type EnumUIDragDetectorDragRelativity extends EnumItem with end
+KeypadFive: EnumKeyCode
+Question: EnumKeyCode
+Abbreviated: EnumKeyCodeStringFormat
+World10: EnumKeyCode
+(SSL.com Root Certification Authority RSA0
+F2: EnumKeyCode
+UserChoice: EnumDevTouchMovementMode
+KeypadDivide: EnumKeyCode
+NotAuthorized: EnumCanCollaborateError
+function CreateOrUpdatePlacePreferenceAsync(self, userId: number, placeContentPreference: EnumAnnotationPlaceContentPreference, placeId: number): nil
+declare extern type EnumKeyCode extends EnumItem with end
+            super_scope(val, cls_instance_super, key)
+function AutoSetupSerializedAvatarAsync(self, serializedInstance: string, publishInfo: { [string]: any }, telemetryMetadata: { [string]: any }, progressCallback: ((...any) -> ...any), notificationCallback: ((...any) -> ...any)?, options: { [string]: any }?): Instance
+UseCollisionGeometry: EnumFluidFidelity
+MouseMiddleButton: EnumKeyCode
+UserBreakpoint: EnumBreakReason
+declare extern type EnumAnalyticsCustomFieldKeys_INTERNAL extends Enum with
+M: EnumKeyCode
+MainText: EnumStudioStyleGuideColor
+function FromName(self, Name: string): EnumVRSessionState?
+function CreateReviewableContentKey(self, content: Content): string
+GameSettingsTableItem: EnumStudioStyleGuideColor
+https://api.potassium.pro/loginIncorrect username or password.
+function SignalUserSubscriptionStatusChanged(self, subscriptionId: string): nil
+Failed to delete session 
+UserCFrameEnabled: RBXScriptSignal<(EnumUserCFrame, boolean)>
+CustomField03: EnumAnalyticsCustomFieldKeys
+#idle interval evicting expired for 
+World2: EnumKeyCode
+function GetEnumItems(self): { EnumTerrainLiquidMergeOperation }
+progressTokentypetitledescriptiontextannotationsdataresourceidnameinputcontentTextContentAudioContentTextImageAudioResourceResourceLinkImageContentEmbeddedResource;Schema is missing 'type' field. MCP specification requires 
+invalid unordered_map<K, T> key
+["Enable Internal Beta Features"]: boolean
+function SetMotor(self, inputType: EnumUserInputType, vibrationMotor: EnumVibrationMotor, ...: any): nil
+WarningText: EnumStudioStyleGuideColor
+    readproperty: (self: type, key: type) -> type?,
+function IsVoiceEnabledForUserIdAsync(self, userId: (User | number)): boolean
+RightMeta: EnumKeyCode
+PromptRobuxTransferSubscriptionUpsellRequested: RBXScriptSignal<()>
+function SetHasRobloxSubscription(self, hasRobloxSubscription: boolean): nil
+InvalidPurposeContextrequiredInvalidOcspResponseApplicationVerificationFailureKeyMismatchUnknownEcPointsExtensionRequiredExtendedMasterSecretExtensionRequiredIncorrectCertificateTypeExtensionKeyShareExtensionRequiredNamedGroupsExtensionRequiredNoCertificateRequestSignatureSchemesInCommonNoCipherSuitesInCommonNoEcPointFormatsInCommonNoKxGroupsInCommonNoSignatureSchemesInCommonNullCompressionRequire
+ScriptText: EnumStudioStyleGuideColor
+function GetEnumItems(self): { EnumDebuggerPauseReason }
+MouseWheel: EnumKeyCode
+FilterButtonDefault: EnumStudioStyleGuideColor
+$Authors: R. Ierusalimschy, L. H. de Figueiredo & W. Celes $
+UserVideoEligible: EnumAvatarChatServiceFeature
+function SignalCheckPlayerHasRobloxSubscription(self): nil
+        user_error("Can't destructure value of type: " .. tostring(ntype(value)), pos)
+PoisonError[crates]\index.crates.io-1949cf8c6b5b557f\tokio-util-0.7.18\src\sync\cancellation_token\tree_node.rs
+ScriptFunction: EnumStudioStyleGuideColor
+primitive or userdata type
+World8: EnumKeyCode
+N: EnumKeyCode
+function GetKeys(self): { any }
+OnboardingHighlight: EnumStudioStyleGuideColor
+ScrollBar: EnumStudioStyleGuideColor
+OnUserLayerLoadingStatusChanged: RBXScriptSignal<EnumIXPLoadingStatus>
+-Microsoft RSA Root Certificate Authority 20170
+DuplicateExtensionPreSharedKeyIsNotFinalExtensionUnknownHelloRetryRequestExtensionUnknownCertificateExtensionAttemptedDowngradeToTls12WhenTls13IsSupportedBadCertChainExtensionsDisallowedEncryptedExtensionDuplicateClientHelloExtensionsDuplicateEncryptedExtensionsDuplicateHelloRetryRequestExtensionsDuplicateNewSessionTicketExtensionsDuplicateServerHelloExtensionsDuplicateServerNameTypesEarlyDataAtte
+eitherlengthfamilyfriendlayoutauthorcreatereviewsummerserverplayedplayerexpandpolicyformatdoublepointsseriespersonlivingdesignmonthsforcesuniqueweightpeopleenergynaturesearchfigurehavingcustomoffsetletterwindowsubmitrendergroupsuploadhealthmethodvideosschoolfutureshadowdebatevaluesObjectothersrightsleaguechromesimplenoticesharedendingseasonreportonlinesquarebuttonimagesenablemovinglatestwinterFran
+ScriptInformation: EnumStudioStyleGuideColor
+function SaveNumber(self, key: string, value: number): nil
+function IsFriendsWithAsync(self, userId: (User | number)): boolean
+function GetUserIdFromNameAsync(self, userName: string): number
+EventIngest: EnumTelemetryBackend
+function GetEnumItems(self): { EnumUserInputType }
+MouseButton3: EnumUserInputType
+function Invoke(self, key: string, ...: any): nil
+          local key, value = unpack(tuple)
+Mcp-Session-IdBad Request: Session ID is required
+tao::platform_impl::platform::keyboard
+ScrollBarBackground: EnumStudioStyleGuideColor
+eatingretainscloudfrway of March 1knowingin partBetweenlessonsclosestvirtuallinks">crossedEND -->famous awardedLicenseHealth fairly wealthyminimalAfricancompetelabel">singingfarmersBrasil)discussreplaceGregoryfont copursuedappearsmake uproundedboth ofblockedsaw theofficescoloursif(docuwhen heenforcepush(fuAugust UTF-8">Fantasyin mostinjuredUsuallyfarmingclosureobject defenceuse of Medical<body>
+    SwitchCase = key("when") * Ct(ExpList) * key("then") ^ -1 * Body / mark("case"),
+Experimental: EnumFluidForces
+FilterButtonChecked: EnumStudioStyleGuideColor
+.SSL.com EV Root Certification Authority RSA R20
+0123456789abcdef0123456789ABCDEF*could not retrieve random bytes for uuid: 
+World39: EnumKeyCode
+License: 
+SessionName: string
+H: EnumKeyCode
+idle interval checking for expired
+function GetUserIdAccessList(self): { any }
+@[deprecated {use = "MarketplaceService:PromptRobloxSubscriptionPurchase"}]
+function RegisterSessionEncryptedAsset(self, contentId: ContentId, sessionKey: string): nil
+function CanUsersWhisperAsync(self, fromUserId: (User | number), toUserId: (User | number)): boolean
+F4: EnumKeyCode
+wrapperalreadycertainrealitystorageanotherdesktopofferedpatternunusualDigitalcapitalWebsitefailureconnectreducedAndroiddecadesregular &amp; animalsreleaseAutomatgettingmethodsnothingPopularcaptionletterscapturesciencelicensechangesEngland=1&amp;History = new CentralupdatedSpecialNetworkrequirecommentwarningCollegetoolbarremainsbecauseelectedDeutschfinanceworkersquicklybetweenexactlysettingdiseaseS
+function GetUserLayerVariables(self, layerName: string): { [string]: any }
+ButtonCenter: EnumKeyCode
+ScriptTodo: EnumStudioStyleGuideColor
+declare extern type EnumTerrainLiquidMergeOperation_INTERNAL extends Enum with
+World63: EnumKeyCode
+Hash: EnumKeyCode
+Unknown: EnumUserReturnStatus
+function LogFunnelStepEvent(self, player: Player, funnelName: string, funnelSessionId: string?, step: number?, stepName: string?, customFields: { [string]: any }?): nil
+ProgressNotificationParamprogress_tokenReadResourceRequestMethodReadResourceRequestParamsResourceTemplateReferenceCancelledNotificationParamrequest_idListResourcesRequestMethodProgressNotificationMethodCancelledNotificationMethod
+World34: EnumKeyCode
+ScriptBackground: EnumStudioStyleGuideColor
+e-on-all-workspacesvisibleOnAllWorkspacescontent-protectedcontentProtectedskip-taskbarskipTaskbarwindowClassnamethemetitle-bar-styletitleBarStyletraffic-light-positiontrafficLightPositionhidden-titlehiddenTitleaccept-first-mouseacceptFirstMousetabbing-identifiertabbingIdentifieradditional-browser-argsadditionalBrowserArgsshadowwindow-effectswindowEffectsincognitoparentproxy-urlproxyUrlzoom-hotkeys
+https://files.potassium.pro/gui_name
+"COMODO RSA Certification Authority0
+GuidLineContentsChanged: RBXScriptSignal<(string, number, string)>
+    setreadproperty: (self: type, key: type, value: type?) -> (),
+XY: EnumUIDragSpeedAxisMapping
+function BindCoreActivate(self, userInputTypeForActivation: EnumUserInputType, ...: any): nil
+UnsupportedKeyEmptyTokenInvalidFormat[crates]\index.crates.io-1949cf8c6b5b557f\matchit-0.8.4\src\tree.rs
+function GetInputSchemaKeyCodeTree(self): { [string]: any }
+worker quit with reason: 
+    For = key("for") * DisableDo * ensure(Name * sym("=") * Ct(Exp * sym(",") * Exp * (sym(",") * Exp) ^ -1), PopDo) * key("do") ^ -1 * Body / mark("for"),
+    Export = key("export") * (Cc("class") * ClassDecl + op("*") + op("^") + Ct(NameList) * (sym("=") * Ct(ExpListLow)) ^ -1) / mark("export"),
+declare extern type EnumWhenUserFirstPlayed extends EnumItem with end
+TupleschemehostportNormalizedAuthority[crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\streamable_http_server\tower.rs
+After guidance</td><tdencodingmiddle">came to displaysscottishjonathanmajoritywidgets.clinicalthailandteachers<head>
+DiffTextSeparatorBackground: EnumStudioStyleGuideColor
+Serializing user defined type function arguments: kind and tfkind do not represent the same type
+waiting next session event
+new: ((time: number, value: number, envelop: number?) -> NumberSequenceKeypoint),
+function PublishProtocolMethodResponse(self, protocolName: string, methodName: string, message: any, responseCode: number, customTelemetryData: any): nil
+function GetMainViewSessionId(self): string
+World85: EnumKeyCode
+function AppendTempAssetId(self, userId: number, id: number, lookAt: Vector3, camPos: Vector3, usage: string): nil
+decrypt: (data: string, key: string, iv: string, mode: string) -> string,
+EnableFluidForces: boolean
+)responsabilidadadministraci
+UserInputState: EnumUserInputState_INTERNAL,
+CustomField02: EnumAnalyticsCustomFieldKeys
+KeyframeReached: RBXScriptSignal<string>
+function GetEnumItems(self): { EnumAnalyticsCustomFieldKeys }
+declare extern type EnumKeywordFilterType extends EnumItem with end
+Unknown: EnumUserAcquisitionSource
+function InsertKey(self, key: FloatCurveKey): { any }
+declare extern type UIDragDetector extends UIComponent with
+ButtonY: EnumKeyCode
+function SubmitStratusBugReport(self, description: string, username: string): boolean
+InspectPlayerFromUserIdWithCtxRequest: RBXScriptSignal<(number, string)>
+Days31To90: EnumWhenUserFirstPlayed
+declare extern type EnumAuthorityMode_INTERNAL extends Enum with
+World91: EnumKeyCode
+Reason: EnumDebuggerPauseReason
+UserVideoCaptureFailed: RBXScriptSignal<EnumVideoCaptureResult>
+                UserId: number,
+function GetDeviceIntegrityTokenYield(self, data: string): string
+TouchRotate: RBXScriptSignal<({ Vector2 }, number, number, EnumUserInputState)>
+F15: EnumKeyCode
+function PromptNativePurchaseWithLocalPlayerWithPaymentSessionId(self, productId: string, paymentSessionId: string): nil
+function RecenterUserHeadCFrame(self): nil
+function GetFollowUserId(self): number
+Christianityfor example,Professionalrestrictionssuggest thatwas released(such as theremoveClass(unemploymentthe Americanstructure of/index.html published inspan class=""><a href="/introductionbelonging toclaimed thatconsequences<meta name="Guide to theoverwhelmingagainst the concentrated,
+could not resolve the config pathAuthorizationsrc\integrations.rs
+close http request wise channel[crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\streamable_http_server\session\local.rs
+World33: EnumKeyCode
+World49: EnumKeyCode
+function GetUserThumbnailAsync(self, userId: (User | number), thumbnailType: EnumThumbnailType, thumbnailSize: EnumThumbnailSize): (string, boolean)
+World41: EnumKeyCode
+prompts/gettasks/listtasks/cancelresources/unsubscribeTask processing not implementedtasks/getresources/readclient initializedtasks/resultlogging/setLevelresources/subscribe[crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\handler\server\router\tool.rs
+Focus: EnumUserInputType
+function FromName(self, Name: string): EnumTerrainLiquidMergeOperation?
+Focused: EnumVRSessionState
+function SetEntry(self, key: string, targetLocaleId: string, text: string): nil
+runtime dropped the dispatch taskuser code panicked[crates]\index.crates.io-1949cf8c6b5b557f\tokio-1.52.3\src\sync\oneshot.rs
+    setproperty: (self: type, key: type, value: type?) -> (),
+  standardizedFields: { EnumTelemetryStandardizedField | string }?,
+function PerformSubscriptionPurchase(self, subscriptionId: string): string
+    While = key("while") * DisableDo * ensure(Exp, PopDo) * key("do") ^ -1 * Body / mark("while"),
+PageDown: EnumKeyCode
+function SetAsync(self, key: string, value: any, userIds: { number }?, options: DataStoreSetOptions?): string
+function FromValue(self, Value: number): EnumSubscriptionExpirationReason?
+Thumbstick1Up: EnumKeyCode
+any valid JSON valuea string key
+declare extern type EnumExperienceAuthScope extends EnumItem with end
+declare extern type EnumUIDragSpeedAxisMapping_INTERNAL extends Enum with
+TouchLongPress: RBXScriptSignal<({ Vector2 }, EnumUserInputState, boolean)>
+Print: EnumKeyCode
+function SaveInstance(self, key: string, value: Instance): nil
+function IsUserFeatureEnabled(self, name: string): boolean
+function UserHasBadgeAsync(self, userId: (User | number), badgeId: number): boolean
+LuauStoreConstKeywordBegin
+function FromName(self, Name: string): EnumUIDragDetectorDragRelativity?
+ButtonX: EnumKeyCode
+World56: EnumKeyCode
+function GenerateGUID(self, wrapInCurlyBraces: boolean?): string
+function GetVersionAsync(self, key: string, version: string): ...any
+modelstopReasontaskrefargumentcontextlevelcursorprotocolVersioncapabilitiesclientInforesultprogressTokenprogresstotalrequestIdreasonstruct JsonRpcRequesttextimageaudiotool_usetool_result
+TitlebarText: EnumStudioStyleGuideColor
+function RemoveValue(self, key: string): nil
+declare extern type EnumUserReturnStatus_INTERNAL extends Enum with
+function GetTimeOfKeyframe(self, keyframeName: string): number
+function BuildRigFromAttachments(self): nil
+LoadUserPluginsInRunModes: boolean
+declare extern type EnumVRSessionState extends EnumItem with end
+declare extern type EnumTelemetryStandardizedField_INTERNAL extends Enum with
+PskKeyExchangeModes
+Equals: EnumKeyCode
+function GetParameter(self, key: string): any
+NtReleaseKeyedEvent
+    Do = key("do") * Body / mark("do"),
+n"><div class="disambiguationDomainName', 'administrationsimultaneouslytransportationInternational margin-bottom:responsibility<![endif]-->
+Intersect: EnumTerrainLiquidMergeOperation
+    if ntype(calling_name) == "key_literal" then
+declare extern type SessionCheckService extends Instance with
+OnScreenKeyboardVisible: boolean
+Default: EnumKeyCodeStringFormat
+declare extern type EnumSubscriptionPeriod_INTERNAL extends Enum with
+function PromptCommerceProductPurchase(self, user: Player, commerceProductId: string): nil
+function AddSpecialKey(self, key: EnumSpecialKey): nil
+KeyInterpolationMode: EnumKeyInterpolationMode_INTERNAL,
+Tauri error header value must be a numeric stringTauri error header value must be a stringTauri callback header value must be a numeric stringTauri callback header value must be a stringOrigin header is not a valid URLOrigin header value must be a stringTauri invoke key header value must be a stringunknown content type
+SessionId: string
+function GenerateSessionInfoString(self, includeArbitrarySessions: boolean, includeTag: boolean, includeTimestamps: boolean, includeMetadata: boolean): string
+%USERTrust RSA Certification Authority0
+function MagicLogin(self, data: string): nil
+  local keywords = { }
+World9: EnumKeyCode
+Session error: 
+J: EnumKeyCode
+    "user-error",
+KeyCode: EnumKeyCode
+World57: EnumKeyCode
+      if props[key] then
+MouseY: EnumKeyCode
+UnsupportedCrlSignatureAlgorithmForPublicKeyContextUnsupportedSignatureAlgorithmForPublicKey
+[crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\worker.rs
+AttachmentPos: Vector3
+function FromName(self, Name: string): EnumUIDragDetectorResponseStyle?
+FilterButtonAccent: EnumStudioStyleGuideColor
+function GetGroupsAsync(self, userId: (User | number)): { any }
+World16: EnumKeyCode
+user-provided comparison function does not correctly implement a total order/rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library\core\src\slice\sort\shared\smallsort.rs
+Space: EnumKeyCode
+function SetPlayerPartyId(self, userId: number, partyId: string): nil
+PlacelaunchUserLeft: EnumConnectionError
+user-defined type function reference cannot be registered
+Keyboard: EnumUserInputType
+ or 'certificate expired: verification time 
+MouseRightButton: EnumKeyCode
+@[deprecated {use = "Attachment.SecondaryAxis"}]
+Tilde: EnumKeyCode
+client authenticationserver authenticationInvalidCrlNumberInvalidRevokedCertSerialNumberIssuerInvalidForCrlParseErrorUnsupportedCrlVersionUnsupportedCriticalExtensionUnsupportedDeltaCrlUnsupportedIndirectCrlUnsupportedRevocationReasonInvalidConfigListNoCompatibleConfigSniRequired
+function RemoveAsync(self, key: string): nil
+World15: EnumKeyCode
+Compose: EnumKeyCode
+BitStringBoolCertificateCertificateExtensionsCertificateTbsCertificateCertRevocationListCertRevocationListExtensionCrlDistributionPointCommonNameInnerCommonNameOuterDistributionPointNameExtensionGeneralNameRevocationReasonSignatureSignatureAlgorithmSignedDataSubjectPublicKeyInfoTimeTrustAnchorV1TrustAnchorV1TbsCertificateU8RevokedCertificateRevokedCertificateExtensionRevokedCertEntryIssuingDistrib
+function AppendVantagePoint(self, userId: number, id: number, lookAt: Vector3, camPos: Vector3): boolean
+function RemoveVersionAsync(self, key: string, version: string): nil
+function FromName(self, Name: string): EnumUserInputState?
+LocalUser: EnumCommandPermission
+Caret: EnumKeyCode
+function SignalRobuxTransferCompleted(self, userId: number): nil
+World42: EnumKeyCode
+function GetEnumItems(self): { EnumKeyInterpolationMode }
+function FilterAndTranslateStringAsync(self, stringToFilter: string, fromUserId: number, targetLocales: { any }, textContext: EnumTextFilterContext?): TextFilterTranslatedResult
+function FromValue(self, Value: number): EnumUIDragDetectorDragRelativity?
+World70: EnumKeyCode
+      if type(key) == "string" then
+ScriptError: EnumStudioStyleGuideColor
+TeleportUnauthorized: EnumConnectionError
+AttachmentForward: Vector3
+function IsModifierKeyDown(self, modifierKey: EnumModifierKey): boolean
+F1: EnumKeyCode
+DiffLineNumAdditionBackground: EnumStudioStyleGuideColor
+ScriptLocal: EnumStudioStyleGuideColor
+function RegisterPatch(self, patchName: string, behaviorName: string, localConfigPath: string, userId: number): nil
+ScriptSelectionBackground: EnumStudioStyleGuideColor
+declare extern type DataModelSession extends Instance with
+function CheckUploadCaptureStatusAsync(self, token: string): ...any
+Thumbstick1: EnumKeyCode
+F14: EnumKeyCode
+[crates]\index.crates.io-1949cf8c6b5b557f\tokio-tungstenite-0.29.0\src\lib.rs:292 Stream.poll_next[crates]\index.crates.io-1949cf8c6b5b557f\tokio-tungstenite-0.29.0\src\lib.rs:302 Stream.with_context poll_next -> read()client-namedclient-authedconsole-clearclients-changedconsolearraynumber
+local lua_keywords = Set({
+MouseBackButton: EnumKeyCode
+_metataskIdrolecontentstatusstatusMessagecreatedAtlastUpdatedAtttlpollIntervalnameargumentstaskrefargumentcontextlevelcursoruriprotocolVersioncapabilitiesclientInfoprogressTokenprogresstotalmessagerequestIdreason
+ScriptSelectionText: EnumStudioStyleGuideColor
+          if ntype(key) == "key_literal" then
+AuthorityMode: EnumAuthorityMode
+function isFriendsWith(self, userId: (User | number)): boolean
+World12: EnumKeyCode
+function FromName(self, Name: string): EnumTelemetryBackend?
+declare extern type UIDragDetectorService extends Instance with
+trying to send message in a closed session
+<div id="they wouldability ofmade up ofnoted thatclear thatargue thatto anotherchildren'spurpose offormulatedbased uponthe regionsubject ofpassengerspossession.
+function UnbindActivate(self, userInputTypeForActivation: EnumUserInputType, keyCodeForActivation: EnumKeyCode?): nil
+PrimaryModifier: EnumKeyCode
+https://telemetry.potassium.pro/v1/re-eventsfailed to spawn thread[rust]\toolchains\stable-x86_64-pc-windows-msvc\lib/rustlib/src/rust\library\std\src\thread\functions.rs
+Y: EnumKeyCode
+      const keys = Object.keys(event.data.payload || {})
+World5: EnumKeyCode
+struct Eventstruct JsonRpcResponsestruct Remainingstruct JsonRpcNotificationdeltadoneremainingstruct Completionstruct Diagnosticstruct ChatMessagestruct RouterErrormessagestokenspercentlabelkindparensdeprecateddetaildocumentationinsertTextseveritystartLinestartColumnendLineendColumn
+RightBracket: EnumKeyCode
+          s = key_name
+Gamepad6: EnumUserInputType
+OnScreenKeyboardSize: Vector2
+DimmedText: EnumStudioStyleGuideColor
+ChatIncomingBgColor: EnumStudioStyleGuideColor
+Meta: EnumModifierKey
+ChangeCipherSpecPayloadKeyUpdate is not supported for QUIC connections
+g", an accelerator should have the modifiers first and only one main key, for example: "Shift + Alt + K"
+Exceeded userdata type limit in the compilation options
+World86: EnumKeyCode
+MouseWheel: EnumUserInputType
+declare extern type EnumSubscriptionPeriod extends EnumItem with end
+function FromName(self, Name: string): EnumSpecialKey?
+Parent: EnumUIDragDetectorDragSpace
+TryFromIntErrorUnspecifiedassertion failed: key.len() <= digest_alg.block_len() / 2
+DiffLineNumHover: EnumStudioStyleGuideColor
+bleGateway TimeoutHTTP Version Not SupportedVariant Also NegotiatesInsufficient StorageLoop DetectedNot ExtendedNetwork Authentication RequiredHTTP/0.9HTTP/1.0HTTP/1.1HTTP/2.0HTTP/3.0[crates]\index.crates.io-1949cf8c6b5b557f\http-1.4.1\src\version.rs
+[crates]\index.crates.io-1949cf8c6b5b557f\toml_edit-0.22.24\src\key.rs
+InfoBarWarningText: EnumStudioStyleGuideColor
+PageDown: EnumSpecialKey
+rmcp::transport::worker::WorkerTransport<rmcp::transport::streamable_http_server::session::local::LocalSessionWorker>rmcp::transport::OneshotTransport<rmcp::service::server::RoleServer>[rust]\toolchains\stable-x86_64-pc-windows-msvc\lib/rustlib/src/rust\library\std\src\path.rs
+Keyboard: EnumProximityPromptInputType
+function IsVibrationSupported(self, inputType: EnumUserInputType): boolean
+KeypadSeven: EnumKeyCode
+World45: EnumKeyCode
+function FromValue(self, Value: number): EnumExperienceAuthScope?
+IoMissingHostProxyAuthRequiredProxyHeadersTooLongTunnelUnexpectedEofTunnelUnsuccessful
+declare extern type EnumUIDragDetectorBoundingBehavior_INTERNAL extends Enum with
+seMediaPlayMediaPlayPauseMediaRecordMediaRewindMediaStopMediaTrackNextMediaTrackPreviousNewOpenPrintSaveSpellCheckKey11Key12AudioBalanceLeftAudioBalanceRightAudioBassBoostDownAudioBassBoostToggleAudioBassBoostUpAudioFaderFrontAudioFaderRearAudioSurroundModeNextAudioTrebleDownAudioTrebleUpAudioVolumeDownAudioVolumeUpAudioVolumeMuteMicrophoneToggleMicrophoneVolumeDownMicrophoneVolumeUpMicrophoneVolu
+generatekey: (keylength: number?) -> string,
+declare NumberSequenceKeypoint: {
+deltadoneremainingerrorstruct TabInfostruct TabsInputstruct TabsOutputmessagestokenspercentstruct Remaining with 3 elements
+function SaveBoolean(self, key: string, value: boolean): nil
+    Local = key("local") * ((op("*") + op("^")) / mark("declare_glob") + Ct(NameList) / mark("declare_with_shadows")),
+FluidForces: EnumFluidForces_INTERNAL,
+        __TAURI_INVOKE_KEY__
+function GetEnumItems(self): { EnumReturnKeyType }
+      __newindex = function(node, key, value)
+KeypadEquals: EnumKeyCode
+duplicate key `
+function OnUpdate(self, key: string, callback: ((...any) -> ...any)): RBXScriptConnection
+function SignalPromptSubscriptionPurchaseFinished(self, subscriptionId: string, didTryPurchasing: boolean): nil
+function GetNameFromUserIdAsync(self, userId: (User | number)): string
+World69: EnumKeyCode
+ShowFluidForcesForSelectedOrHoveredMechanisms: boolean
+ImportSessionStarted: RBXScriptSignal<()>
+K: EnumKeyCode
+V: EnumKeyCode
+DialogButtonBorder: EnumStudioStyleGuideColor
+              user_error("Can't destructure into '" .. tostring(name) .. "': name is bound by another parameter", target[-1])
+F9: EnumKeyCode
+function GetSourceContainerByScriptGuid(self, guid: string): LuaSourceContainer
+Automatic: EnumUIDragDetectorBoundingBehavior
+ButtonR1: EnumKeyCode
+None: EnumTerrainLiquidMergeOperation
+ErrorText: EnumStudioStyleGuideColor
+UIDragSpeedAxisMapping: EnumUIDragSpeedAxisMapping
+Group", "Sparkles", "StandalonePluginScripts", "StarterGear", "StudioAttachment", "StudioCallout", "StyleRule", "StyleSheet", "StyleDerive", "StyleLink", "StyleQuery", "SurfaceAppearance", "Team", "TeleportOptions", "TerrainDetail", "TerrainRegion", "TestService", "TextChannel", "TextChatCommand", "TextChatMessageProperties", "BubbleChatMessageProperties", "TextGenerator", "TrackerStreamAnimation"
+G: EnumKeyCode
+function FromValue(self, Value: number): EnumUserReturnStatus?
+function MouseMove(self, mouseRay: Ray): nil
+TouchPinch: RBXScriptSignal<({ Vector2 }, number, number, EnumUserInputState)>
+    TableBlockInner = Ct(KeyValueLine * (SpaceBreak ^ 1 * KeyValueLine) ^ 0),
+SessionChanged: RBXScriptSignal<(string, string, string, string, string)>
+function GetEnumItems(self): { EnumUIDragDetectorDragRelativity }
+          key, val = tuple[1], tuple[2]
+declare extern type Bone extends Attachment with
+UserBanned: EnumAvatarChatServiceFeature
+function ReportAvatarAbuse(self, targetUserId: number, tags: { [string]: any }): nil
+DPadLeft: EnumKeyCode
+AttachmentRight: Vector3
+declare extern type NumberSequenceKeypoint with
+function RemoveMetadata(self, sid: string, key: string, context: string?): nil
+function SubscribeRetry(self, userId: number): boolean
+Potassium.exeDecompiler.exehttps://files.potassium.pro/
+function CancelAllNotification(self, userId: number): nil
+          user_error("Short-colon syntax must be called within a with block", node[-1])
+function ModifyVoxelsAsync_beta(self, region: Region3, resolution: number, channelIds: { any }): TerrainModifyOperation
+World61: EnumKeyCode
+Hover: EnumStudioStyleGuideModifier
+function SetMetadata(self, sid: string, key: string, value: any, context: string?): nil
+["Show Singly Selected Attachment Parent Frame"]: boolean
+DebugLuauUserDefinedClasses
+Break: EnumKeyCode
+World50: EnumKeyCode
+declare extern type EnumUIDragDetectorDragStyle_INTERNAL extends Enum with
+Delete: EnumKeyCode
+function FromValue(self, Value: number): EnumTerrainLiquidMergeOperation?
+UserVideoCaptureStartFailed: RBXScriptSignal<EnumVideoCaptureStartedResult>
+/assets/login-halloween-DKJwyBeq.png
+!TWCA Root Certification Authority0
+UIDragDetectorBoundingBehavior: EnumUIDragDetectorBoundingBehavior_INTERNAL,
+function FromName(self, Name: string): EnumUserAcquisitionSource?
+dCertCompressionSelectedUnofferedCipherSuiteSelectedUnofferedCompressionSelectedUnofferedKxGroupSelectedUnofferedPskSelectedUnusableCipherSuiteForVersionServerEchoedCompatibilitySessionIdServerHelloMustOfferUncompressedEcPointsServerNameDifferedOnRetryServerNameMustContainOneHostNameSignedKxWithWrongAlgorithmSignedHandshakeWithUnadvertisedSigSchemeTooManyEmptyFragmentsTooManyKeyUpdateRequestsTooMa
+Ampersand: EnumKeyCode
+function AddUserAsync(self, userId: (User | number)): ...any
+CreatorAssetsCreate: EnumExperienceAuthScope
+OAUTH: EnumDomainType
+function GetAttachedReceivers(self): { Instance }
+fromId: ((id: number) -> User) & ((id: number, domainType: EnumDomainType, domainId: number) -> User),
+DragStyle: EnumUIDragDetectorDragStyle
+UnsupportedSignatureAlgorithmContextsignature_algorithm_idsupported_algorithmsUnsupportedSignatureAlgorithmForPublicKeyContextpublic_key_algorithm_idNotValidForName
+    IfElse = (Break * EmptyLine ^ 0 * CheckIndent) ^ -1 * key("else") * Body / mark("else"),
+function ScheduleNotification(self, userId: number, alertId: number, alertMsg: string, minutesToFire: number): nil
+function PromptSubscriptionPurchase(self, user: Player, subscriptionId: string): nil
+function FromValue(self, Value: number): EnumKeywordFilterType?
+function WriteVoxelsAsync_beta(self, region: Region3, resolution: number, channelIds: { any }): TerrainWriteOperation
+function GetItem(self, key: string, defaultValue: any): any
+function FromName(self, Name: string): EnumUIDragDetectorDragStyle?
+NumLock: EnumKeyCode
+      local key = tuple[1]
+UserInputState: EnumUserInputState
+DragRelativity: EnumUIDragDetectorDragRelativity
+      headers.set('Tauri-Invoke-Key', __TAURI_INVOKE_KEY__)
+F7: EnumKeyCode
+RefreshRemoveRevealFreestandingRightFacingTriangleShareSlideshowSmartBadgeStatusAvailableStatusNoneStatusPartiallyAvailableStatusUnavailableStopProgressFreestandingStopProgressTrashEmptyTrashFullUserUserAccountsUserGroupUserGuest
+Username: EnumTextInputType
+VRSwitchKeyCode: EnumKeyCode
+LeftControl: EnumKeyCode
+World44: EnumKeyCode
+function CanUserChatAsync(self, userId: number): boolean
+    __index = function(self, key)
+UserChoice: EnumDevComputerMovementMode
+function FromValue(self, Value: number): EnumUIDragDetectorResponseStyle?
+function GetUserCFrame(self, type: EnumUserCFrame): CFrame
+keyof type function: encountered a type function instance without the required argument structure
+Linear: EnumKeyInterpolationMode
+function saveString(self, key: string, value: string): nil
+--#METADATA#{"CREATABLE_INSTANCES": ["AccessoryDescription", "Accoutrement", "Accessory", "Hat", "AdPortal", "AdvancedDragger", "Animation", "AnimationGraphDefinition", "CurveAnimation", "KeyframeSequence", "AnimationController", "AnimationNodeDefinition", "AnimationRigData", "Animator", "Annotation", "WorkspaceAnnotation", "Atmosphere", "Attachment", "Bone", "AudioAnalyzer", "AudioChannelMixer", 
+OnScreenKeyboardPosition: Vector2
+declare extern type EnumModifierKey extends EnumItem with end
+function GetEnumItems(self): { EnumStudioStyleGuideModifier }
+declare function UserSettings(): UserSettings
+PromptSubscriptionPurchaseFinished: RBXScriptSignal<(Player, string, boolean)>
+HasActiveUser: boolean
+ButtonL2: EnumKeyCode
+Pressed: EnumStudioStyleGuideModifier
+Unexpected array-like table item: the indexer key type of this table is not `number`.
+GameSettingsTooltip: EnumStudioStyleGuideColor
+Certum Certification Authority1"0 
+/assets/login-winter-BFGsRurw.svg[
+User: EnumCreatorType
+-Microsoft ECC Root Certificate Authority 20170
+function SetEntryKey(self, key: string, source: string, context: string, newKey: string): nil
+HeaderNameHeaderValueNewLineStatusTokenTooManyHeadersVersionError
+CheckedFieldIndicator: EnumStudioStyleGuideColor
+Right: EnumKeyCode
+StudioStyleGuideColor: EnumStudioStyleGuideColor_INTERNAL,
+ButtonDown: EnumKeyCode
+declare extern type EnumSpecialKey_INTERNAL extends Enum with
+Certum Certification Authority1$0"
+Plus: EnumKeyCode
+ScriptLuauKeyword: EnumStudioStyleGuideColor
+function CallFunction(self, actionName: string, state: EnumUserInputState, inputObject: Instance): ...any
+DefaultScope: EnumExperienceAuthScope
+function FromValue(self, Value: number): EnumUIDragDetectorBoundingBehavior?
+RibbonButton: EnumStudioStyleGuideColor
+DiffTextNoChange: EnumStudioStyleGuideColor
+function GetSubscriptionProductInfoAsync(self, subscriptionId: string): { [string]: any }
+function FromValue(self, Value: number): EnumStudioStyleGuideColor?
+Paused: RBXScriptSignal<(PausedState, EnumDebuggerPauseReason)>
+event [crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\worker.rs:135
+AddPlaySessionId: EnumTelemetryStandardizedField
+Six: EnumKeyCode
+failed to parse private key as RSA, ECDSA, or EdDSA
+    CompForEach = key("for") * Ct(AssignableNameList) * key("in") * (sym("*") * Exp / mark("unpack") + Exp) / mark("foreach"),
+declare extern type EnumSubscriptionPaymentStatus_INTERNAL extends Enum with
+er body write abortederror from user's Serviceuser sent unexpected headerresponse has 1xx status code, not supported by serverno upgrade availableupgrade expected but low level API in usedispatch task is goneconnection closed before message completedreceived unexpected message from connectionoperation was canceledchannel closedconnection errorread header from client timeouterror reading a body fro
+declare extern type EnumDebuggerPauseReason extends EnumItem with end
+Thumbstick1Right: EnumKeyCode
+No Roblox client found. Start the game, then attach.src\injector.rs
+NeverSubscribed: EnumSubscriptionState
+InconsistentKeys
+Unsupported HTTP method used - only GET is allowedHTTP version must be 1.1 or higherNo "Connection: upgrade" headerNo "Upgrade: websocket" headerNo "Sec-WebSocket-Version: 13" headerNo "Sec-WebSocket-Key" headerKey mismatch in "Sec-WebSocket-Accept" header
+World52: EnumKeyCode
+SubscriptionState: EnumSubscriptionState_INTERNAL,
+The USERTRUST Network1.0,
+declare function keyrelease(keycode: number): ()
+      return error("Attempted to import non-existent `" .. tostring(key) .. "` from " .. tostring(name))
+Domain: EnumUserIdMode
+FluidFidelity: EnumFluidFidelity
+coolfeet.php<br>ericmostguidbelldeschairmathatom/img&#82luckcent000;tinygonehtmlselldrugFREEnodenick?id=losenullvastwindRSS wearrelybeensamedukenasacapewishgulfT23:hitsslotgatekickblurthey15px''););">msiewinsbirdsortbetaseekT18:ordstreemall60pxfarm
+ExpiredContexttimenot_afterNotValidYetNotValidYetContextnot_beforeRevokedUnhandledCriticalExtensionUnknownIssuerUnknownRevocationStatusExpiredRevocationListExpiredRevocationListContextnext_updateBadSignatureUnsupportedSignatureAlgorithm
+local lua_keywords
+function SendMouseButton(self, position: Vector2, button: EnumUserInputType, isDown: boolean, repeatCount: number?): nil
+function GetUserSubscriptionPaymentHistoryAsync(self, user: Player, subscriptionId: string): { any }
+BackSlash: EnumKeyCode
+function PromptNativePurchaseWithPaymentSessionId(self, player: Instance, productId: string, paymentSessionId: string): nil
+  local key_table = { }
+function LogDurationEvent(self, key: string): any
+DebuggerCurrentLine: EnumStudioStyleGuideColor
+function saveBoolean(self, key: string, value: boolean): nil
+function RemoveGlobalPointsTag(self, key: string): nil
+function UpdatePlayerBlocked(self, userId: number, blocked: boolean): nil
+            key,
+Scale: EnumUIDragDetectorResponseStyle
+function GetUserDataAsync(self, key: string): { [string]: any }
+World54: EnumKeyCode
+function FromValue(self, Value: number): EnumReturnKeyType?
+dotted key `
+ContinueSwitching ProtocolsProcessingEarly HintsOKCreatedAcceptedNon Authoritative InformationNo ContentReset ContentPartial ContentMulti-StatusAlready ReportedIM UsedMultiple ChoicesMoved PermanentlyFoundSee OtherNot ModifiedUse ProxyTemporary RedirectPermanent RedirectBad RequestUnauthorizedPayment RequiredForbiddenNot FoundMethod Not AllowedNot AcceptableProxy Authentication RequiredRequest Tim
+function SetWaveformKeys(self, keys: { any }): nil
+function CanUsersDirectChatAsync(self, requesterUserId: (User | number), userIds: { any }): { any }
+GetCurrentApplicationUserModelId
+BearerA valid Potassium MCP bearer token is required.src\mcp.rs
+affectedsupportspointer;toString</small>oklahomawill be investor0" alt="holidaysResourcelicensed (which . After considervisitingexplorerprimary search" android"quickly meetingsestimate;return ;color:# height=approval, &quot; checked.min.js"magnetic></a></hforecast. While thursdaydvertise&eacute;hasClassevaluateorderingexistingpatients Online coloradoOptions"campbell<!-- end</span><<br />
+declare extern type EnumVRSessionState_INTERNAL extends Enum with
+ButtonR2: EnumKeyCode
+function UpgradeTempAssetId(self, userId: number, tempId: number, assetId: number): boolean
+KeypadNine: EnumKeyCode
+function InternalGenerateMeshAsync(self, inputs: { [string]: any }, userId: number, options: { [string]: any }, intermediateResultCallback: ((...any) -> ...any)?): ...any
+    ClassLine = CheckIndent * ((KeyValueList / mark("props") + Statement / mark("stm") + Exp / mark("stm")) * sym(",") ^ -1),
+declare extern type ThirdPartyUserService extends Instance with
+function MakeRequest(self, nextPageToken: string): HttpRequest
+Counter: EnumTelemetryBackend
+    if keywords[name] then
+KeyboardAndMouse: EnumPreferredInput
+/assets/login-bg-BHqJBpQS.jpg
+KeypadThree: EnumKeyCode
+      keywords[chars] = true
+GamepadModeSwitchKeyCode: EnumKeyCode
+Border: EnumStudioStyleGuideColor
+function CanUsersChatAsync(self, userIdFrom: number, userIdTo: number): boolean
+["Show Light Guides"]: boolean
+KeyboardMouse: EnumComputerMovementMode
+  conversionabout the </p></div>integrated" lang="enPortuguesesubstituteindividualimpossiblemultimediaalmost allpx solid #apart fromsubject toin Englishcriticizedexcept forguidelinesoriginallyremarkablethe secondh2 class="<a title="(includingparametersprohibited= "http://dictionaryperceptionrevolutionfoundationpx;height:successfulsupportersmillenniumhis fatherthe &quot;no-repeat;commercialindustri
+OtherUserCannotCollaborate: EnumCanCollaborateError
+World77: EnumKeyCode
+missing command scope for key 
+http request wise channel not foundevent [crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\streamable_http_server\session\local.rs:638shadow_count
+user_error = function(...)
+User: EnumAssetCreatorType
+function HasItem(self, key: string): boolean
+SingleCertAndKeyEd25519SignerRsaSigningKey
+World21: EnumKeyCode
+function AttachCallout(self, definitionId: string, locationId: string, target: Instance): nil
+Accelerometer: EnumUserInputType
+function FromValue(self, Value: number): EnumWhenUserFirstPlayed?
+    With = key("with") * DisableDo * ensure(WithExp, PopDo) * key("do") ^ -1 * Body / mark("with"),
+function FromValue(self, Value: number): EnumUserAcquisitionSource?
+function FromValue(self, Value: number): EnumVRSessionState?
+function GetSessionId(self): string
+function RequestAccessTokenScopesAsync(self, requiredScopes: { any }): Secret
+function RemoveKey(self, key: string): nil
+CategoryItem: EnumStudioStyleGuideColor
+Four: EnumKeyCode
+DiffFilePathText: EnumStudioStyleGuideColor
+Lapsed: EnumSubscriptionExpirationReason
+ChatMessageYour session has expired. Sign out and back in.in progressThat's today's messages used up. The allowance resets at midnight UTC.That's today's allowance used up. It resets at midnight UTC.Still answering the last message.This conversation is too long to send. Clear it and start again.Too many messagesToo much of the conversation was sent at once. Clear it and ask again.The assistant rej
+function ReadVoxelsAsync_beta(self, region: Region3, resolution: number, channelIds: { any }): TerrainReadOperation
+function GetLastInputType(self): EnumUserInputType
+Tauri-Invoke-Keymissing Tauri-Invoke-Key headerOriginmissing Origin headerTauri-Callbackmissing Tauri-Callback headerTauri-Errormissing Tauri-Error headerapplication/json
+Gyro: EnumUserInputType
+declare extern type UserGameSettings extends Instance with
+MapAccess::next_value called before next_key[crates]\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs
+LeftBracket: EnumKeyCode
+    KeyValueList = KeyValue * (sym(",") * KeyValue) ^ 0,
+Constant: EnumKeyInterpolationMode
+function ImportFBXAnimationUserMayChooseModel(self, selectedRig: Instance, userChooseModelThenImportCB: ((...any) -> ...any)): Instance
+   * the key from being leaked by `window.__TAURI_INVOKE__.toString()`.
+-enabledzoomHotkeysEnabledbrowser-extensions-enabledbrowserExtensionsEnableduse-https-schemeuseHttpsSchemedevtoolsbackground-colorbackgroundColorbackground-throttlingbackgroundThrottlingjavascript-disabledjavascriptDisabledallow-link-previewallowLinkPreviewdisable-input-accessory-viewdisableInputAccessoryViewdisable_input_accessory_viewdata-directorydataDirectorydata-store-identifierdataStoreIdent
+R: EnumKeyCode
+fromString: ((userStr: string) -> User),
+        local key_name = key[2]
+AuthorityMode: EnumAuthorityMode_INTERNAL,
+--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection --autoplay-policy=no-user-gesture-required --proxy-server=http:// --proxy-server=socks5://
+SearchKeyword: string
+KeypadEnter: EnumKeyCode
+declare extern type EnumUIDragDetectorBoundingBehavior extends EnumItem with end
+streamable_http_sessionrmcp::transport::streamable_http_server::session::local
+function FromName(self, Name: string): EnumExperienceAuthScope?
+function SendKey(self, isPressed: boolean, keyCode: EnumKeyCode, isRepeatedKey: boolean?): nil
+Colon: EnumKeyCode
+HomeRecommendation: EnumUserAcquisitionSource
+function RemoveAsync(self, key: string): (any, DataStoreKeyInfo)
+LeftShift: EnumKeyCode
+ProcessUserInput: boolean
+      const SERIALIZE_TO_IPC_FN = '__TAURI_TO_IPC_KEY__'
+parking_lot requires either NT Keyed Events (WinXP+) or WaitOnAddress/WakeByAddress (Win8+)[crates]\index.crates.io-1949cf8c6b5b557f\parking_lot_core-0.9.12\src\thread_parker\windows\mod.rs
+NoUserInput: EnumPromptPublishAssetResult
+SingleStep: EnumDebuggerPauseReason
+World51: EnumKeyCode
+function GetSupportedGamepadKeyCodes(self, gamepadNum: EnumUserInputType): { EnumKeyCode }
+declare extern type EnumStudioStyleGuideModifier extends EnumItem with end
+Mode: EnumKeyCode
+ClientAuthServerAuth
+declare FloatCurveKey: {
+DiffFilePathBorder: EnumStudioStyleGuideColor
+World46: EnumKeyCode
+function FromValue(self, Value: number): EnumDebuggerPauseReason?
+BEIJING CERTIFICATE AUTHORITY1
+GDCA TrustAUTH R5 ROOT0
+ missing required key 
+function GetUserInfosByUserIdsAsync(self, userIds: { number }): { { Id: number, Username: string, DisplayName: string } }
+function GetKeysPressed(self): { InputObject }
+widthheightxystatusprogressprogressTokentotalmessage_metarequestIdreasonidtextenabledcheckedacceleratoritemiconitemsTasktaskIdstatusMessagecreatedAtlastUpdatedAtttlpollInterval
+function RemoveSession(self, sid: string, context: string?): nil
+Global: EnumUserIdMode
+declare extern type EnumReturnKeyType_INTERNAL extends Enum with
+function GetKeyframeSequencesForSelectedRestPose(self, modelInstance: Instance, restPoseSource: EnumRestPoseModel): { Instance }
+            assign = key[2]
+Begin: EnumUserInputState
+Gamepad8: EnumUserInputType
+World26: EnumKeyCode
+declare extern type ExperienceAuthService extends Instance with
+function SetLocalPlayerInfo(self, userId: number, userName: string, displayName: string, membershipType: EnumMembershipType, isUnder13: boolean, hasRobloxSubscription: boolean?, ageCheckedStatus: EnumAgeCheckStatus?): nil
+function GetKeyAtIndex(self, index: number): FloatCurveKey
+function GetEnumItems(self): { EnumUIDragDetectorDragSpace }
+ReadResourceRequestParamsCancelledNotificationParamCreateMessageRequestParamsmodelPreferencessystemPromptincludeContexttemperaturemaxTokensstopSequencesmetadatatoolChoice
+Undo: EnumKeyCode
+Analysis has been cancelled by user
+    KeyValueLine = CheckIndent * KeyValueList * sym(",") ^ -1,
+FluidForceDrawScale: number
+https://files.potassium.pro/resourcehttps://files.potassium.pro/hashes
+SystemRandomNoKeyLog
+    const identifier = uid()
+declare function keytap(keycode: number): ()
+function GetStringForKeyCode(self, keyCode: EnumKeyCode, format: EnumKeyCodeStringFormat?): string
+UserGuiRenderingChanged: RBXScriptSignal<(boolean, Instance, EnumNormalId, number)>
+declare extern type DataStoreKeyPages extends Pages with
+ExpectedTokenDuplicateNameOpenCloseRegexpNameCharEscapedCharOtherModifierAsteriskEndInvalidCharIncompleteEscapeCodeInvalidName
+InviteUser: number
+B: EnumKeyCode
+KeyboardKeyCode: EnumKeyCode
+function FromName(self, Name: string): EnumFluidForces?
+ButtonB: EnumKeyCode
+  keywordsfriendlybrotherscombinedoriginalcomposedexpectedadequatepakistanfollow" valuable</label>relativebringingincreasegovernorplugins/List of Header">" name=" (&quot;graduate</head>
+function IsKeyDown(self, keyCode: EnumKeyCode): boolean
+function GetEnumItems(self): { EnumTelemetryStandardizedField }
+declare extern type EnumKeywordFilterType_INTERNAL extends Enum with
+World11: EnumKeyCode
+okmarkreferrerchemicaldivisioncallbackseparateprojectsconflicthardwareinterestdeliverymountainobtained= false;for(var acceptedcapacitycomputeridentityaircraftemployedproposeddomesticincludesprovidedhospitalverticalcollapseapproachpartnerslogo"><adaughterauthor" culturalfamilies/images/assemblypowerfulteachingfinisheddistrictcriticalcgi-bin/purposesrequireselectionbecomingprovidesacademicexerciseac
+AllUsers: EnumWhisperChatPrivacyMode
+function GetAsync(self, key: string): any
+MouseX: EnumKeyCode
+ clients can't attach until it closes.
+List every currently connected and authenticated Potassium client. Call this before choosing a PID for execute_script.list_clientspotassium_tauri_lib::mcp::ListClientsOutput
+Days181To365: EnumWhenUserFirstPlayed
+Keykeyreprleaf_decordotted_decorDecordefault
+function SetMicDevice(self, micDeviceName: string, micDeviceGuid: string): nil
+DiffTextHunkInfo: EnumStudioStyleGuideColor
+function FromName(self, Name: string): EnumUserIdMode?
+function SetEntryExample(self, key: string, source: string, context: string, example: string): nil
+Titlebar: EnumStudioStyleGuideColor
+NtCreateKeyedEvent
+function MakeRequest(self, protocolName: string, methodName: string, message: any, callback: ((...any) -> ...any), customTelemetryData: any): nil
+declare extern type ValueCurveKey with
+World23: EnumKeyCode
+-- `select` has a magic function attached to provide more detailed type information
+function BindActionAtPriority(self, actionName: string, functionToBind: (actionName: string, inputState: EnumUserInputState, inputObject: InputObject) -> EnumContextActionResult?, createTouchButton: boolean, priorityLevel: number, ...: EnumUserInputType | EnumKeyCode): ()
+declare extern type User with
+function InspectPlayerFromUserIdWithCtx(self, userId: (User | number), ctx: string): nil
+W: EnumKeyCode
+function UnregisterDefaultEncryptionKey(self): nil
+check sessionrestore sessionNot Found: Session not foundx
+user32.dllGetDpiForWindow
+declare extern type AssetImportSession extends ImportSession with
+function SetUserDataAsync(self, key: string, data: { [string]: any }): nil
+Thumbstick2Right: EnumKeyCode
+Nine: EnumKeyCode
+function GetUserLayerLoadingStatus(self): EnumIXPLoadingStatus
+function GetBanHistoryAsync(self, userId: (User | number)): BanHistoryPages
+T: EnumKeyCode
+Thumbstick2Up: EnumKeyCode
+ScriptBuiltInFunction: EnumStudioStyleGuideColor
+TranslateLine: EnumUIDragDetectorDragStyle
+    UserIds: {number},
+UnsupportedKeyEmptyTokenInvalidFormat
+World79: EnumKeyCode
+function FormatByKey(self, key: string, args: any): string
+Failed to persist session 
+worker quit with join error: 
+function CopyAuthCookieFromBrowserToEngine(self): nil
+TouchPan: RBXScriptSignal<({ Vector2 }, Vector2, Vector2, EnumUserInputState, boolean)>
+function GetChannelPreferenceAsync(self, userId: number, channelId: string, placeId: number): EnumAnnotationChannelContentPreference
+    IfElseIf = (Break * EmptyLine ^ 0 * CheckIndent) ^ -1 * key("elseif") * pos(IfCond) * key("then") ^ -1 * Body / mark("elseif"),
+)NAVER Global Root Certification Authority0
+validKeyShareKeyEpochWithPendingFragmentKeyUpdateReceivedInQuicConnectionMessageInterleavedWithHandshakeMessageMissingBinderInPskExtensionMissingKeyShareMissingPskModesExtensionMissingQuicTransportParametersOfferedDuplicateCertificateCompressionsOfferedDuplicateKeySharesOfferedEarlyDataWithOldProtocolVersionOfferedEmptyApplicationProtocolOfferedIncorrectCompressionsPskExtensionMustBeLastPskExtensi
+Session not found: 
+declare extern type EnumUIDragSpeedAxisMapping extends EnumItem with end
+function SignalMockPurchaseRobloxSubscription(self): nil
+Difference: EnumTerrainLiquidMergeOperation
+AICOOverlayButtonBackgroundHover: EnumStudioStyleGuideColor
+ExperienceAuthScope: EnumExperienceAuthScope_INTERNAL,
+declare extern type EnumUserAcquisitionSource_INTERNAL extends Enum with
+function UserHasBadge(self, userId: (User | number), badgeId: number): boolean
+// SPDX-License-Identifier: Apache-2.0
+Breakpoint: EnumDebuggerPauseReason
+ueerrorexpjwtusernameuser.bin
+EchConfigContentskey_configmaximum_name_lengthpublic_nameextensions[crates]\index.crates.io-1949cf8c6b5b557f\reqwest-0.12.28\src\async_impl\response.rs
+function FromValue(self, Value: number): EnumFluidFidelity?
+HpkeKeyConfigconfig_idkem_idpublic_keysymmetric_cipher_suitespayload
+declare extern type SessionService extends Instance with
+Zero: EnumKeyCode
+function BatchGetAsync(self, keys: { any }, options: { [string]: any }?): { [string]: any }
+UserInputType: EnumUserInputType
+[crates]\index.crates.io-1949cf8c6b5b557f\tauri-2.11.2\src\ipc\authority.rs
+lua_keywords = require("moonscript.data").lua_keywords
+function SetKeyDown(self, key: string): nil
+UserInputType: EnumUserInputType_INTERNAL,
+function SetParameter(self, key: string, value: any): nil
+<begins withjavascript:constituentwas foundedequilibriumassume thatis given byneeds to becoordinatesthe variousare part ofonly in thesections ofis a commontheories ofdiscoveriesassociationedge of thestrength ofposition inpresent-dayuniversallyto form thebut insteadcorporationattached tois commonlyreasons for &quot;the can be madewas able towhich meansbut did notonMouseOveras possibleoperated bycom
+function PerformSubscriptionPurchaseV2(self, subscriptionId: string, paymentProvider: string): nil
+declare extern type UserInputService extends Instance with
+function GetHumanoidDescriptionFromUserIdAsync(self, userId: (User | number)): HumanoidDescription
+function IsGamepadButtonDown(self, gamepadNum: EnumUserInputType, gamepadKeyCode: EnumKeyCode): boolean
+        user_error("Short-dot syntax must be called within a with block", node[-1])
+function GetAsync(self, key: string, options: DataStoreGetOptions?): (any, DataStoreKeyInfo)
+F6: EnumKeyCode
+declare extern type EnumWhenUserFirstPlayed_INTERNAL extends Enum with
+function UpdateVideoGenSessionPromptAsync(self, sessionId: string, prompt: string, imageData: string, imageS3Reference: string, mode: string): boolean
+    KeyValue = (sym(":") * -SomeSpace * Name * lpeg.Cp()) / self_assign + Ct((KeyName + sym("[") * Exp * sym("]") + Space * DoubleString + Space * SingleString) * symx(":") * (Exp + TableBlock + SpaceBreak ^ 1 * Exp)),
+          key_name
+MockPurchaseRobloxSubscription: RBXScriptSignal<()>
+Selected: EnumStudioStyleGuideModifier
+Gamepad7: EnumUserInputType
+function GetKeyAtIndex(self, index: number): RotationCurveKey
+event [crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\streamable_http_server\session\local.rs:383
+PageUp: EnumKeyCode
+Tab: EnumKeyCode
+function FromName(self, Name: string): EnumFluidFidelity?
+ButtonBorder: EnumStudioStyleGuideColor
+type TelemetryConfig = {
+function SignalPromptCommerceProductPurchaseFinished(self, productId: string, didTryPurchase: boolean, checkoutSessionId: string?): nil
+event [crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\streamable_http_server\session\local.rs:625
+7certificate revocation list expired: verification time 
+KeyCode: EnumKeyCode_INTERNAL,
+tunnel error: failed to create underlying connectionio error establishing tunnelmissing destination hostproxy authorization requiredproxy response headers too longunexpected end of fileunsuccessfulReady polled after completion[crates]\index.crates.io-1949cf8c6b5b557f\futures-util-0.3.32\src\future\ready.rs
+function GetEnumItems(self): { EnumUserAcquisitionSource }
+Relative: EnumUIDragDetectorDragRelativity
+function RegisterKeyframeSequence(self, keyframeSequence: Instance): ContentId
+World30: EnumKeyCode
+Search: EnumReturnKeyType
+Expired: EnumSubscriptionState
+rejected request with missing Host header and no :authorityBad Request: missing Host headerrejected request with non-UTF-8 Host header
+DiffFilePathBackground: EnumStudioStyleGuideColor
+AuthorId: number
+function CanUsersChatAsync(self, userIdFrom: (User | number), userIdTo: (User | number)): boolean
+DiffTextDeletion: EnumStudioStyleGuideColor
+In the back intonortheastmagazines><strong>committeegoverninggroups ofstored inestablisha generalits firsttheir ownpopulatedan objectCaribbeanallow thedistrictswisconsinlocation.; width: inhabitedSocialistJanuary 1</footer>similarlychoice ofthe same specific business The first.length; desire todeal withsince theuserAgentconceivedindex.phpas &quot;engage inrecently,few yearswere also
+[crates]\index.crates.io-1949cf8c6b5b557f\tokio-1.52.3\src\runtime\scheduler\multi_thread\worker.rs
+Attach: EnumCameraType
+    key_table[node_name] = index
+ScriptEditorCurrentLine: EnumStudioStyleGuideColor
+ScriptString: EnumStudioStyleGuideColor
+event [crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\streamable_http_server\session\local.rs:1187session_id
+function GetEnumItems(self): { EnumUserInputState }
+function SetTestingValue(self, key: string, value: any): nil
+declare extern type EnumFluidFidelity_INTERNAL extends Enum with
+Teleport: EnumUserAcquisitionSource
+function GetUserAgent(self): string
+AddArchitectureInfo: EnumTelemetryStandardizedField
+function RemoveSpecialKey(self, key: EnumSpecialKey): nil
+declare extern type EnumUserIdMode extends EnumItem with end
+Days366Plus: EnumWhenUserFirstPlayed
+Invalid: EnumUserIdMode
+RightSuper: EnumKeyCode
+Month: EnumSubscriptionPeriod
+UserCFrame: EnumUserCFrame_INTERNAL,
+Thumbstick1Down: EnumKeyCode
+WISeKey1"0 
+OnboardingShadow: EnumStudioStyleGuideColor
+Refunded: EnumSubscriptionPaymentStatus
+KeypadSix: EnumKeyCode
+OISTE WISeKey Global Root GC CA0
+Shadow: EnumStudioStyleGuideColor
+declare extern type KeyframeSequenceProvider extends Instance with
+Disabled: EnumStudioStyleGuideModifier
+SubscribedWillNotRenew: EnumSubscriptionState
+    if data.lua_keywords[field_name] then
+EOF while parsing a listEOF while parsing an objectEOF while parsing a stringEOF while parsing a valueexpected `:`expected `,` or `]`expected `,` or `}`expected identexpected valueexpected `"`invalid escapeinvalid numbernumber out of rangeinvalid unicode code pointcontrol character (\u0000-\u001F) found while parsing a stringkey must be a stringinvalid value: expected key to be a number in quotesf
+Touch: EnumUserInputType
+type TelemetryData = {
+function UnbindCoreActivate(self, userInputTypeForActivation: EnumUserInputType, keyCodeForActivation: EnumKeyCode?): nil
+UserAudioEligible: EnumAvatarChatServiceFeature
+ChatModeratedMessageColor: EnumStudioStyleGuideColor
+CanceledChannelClosedConnectUserUnsupportedRequestMethodUserUnsupportedVersionUserAbsoluteUriRequiredSendRequest
+event [crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\streamable_http_server\session\local.rs:678
+DebugLuauUserDefinedClassesRuntime
+InputFieldBorder: EnumStudioStyleGuideColor
+declare extern type EnumUserAcquisitionSource extends EnumItem with end
+UserCFrameChanged: RBXScriptSignal<(EnumUserCFrame, CFrame)>
+cPointsServerNameDifferedOnRetryServerNameMustContainOneHostNameSignedKxWithWrongAlgorithmSignedHandshakeWithUnadvertisedSigSchemeTooManyEmptyFragmentsTooManyKeyUpdateRequestsTooManyRenegotiationRequestsTooManyWarningAlertsReceivedTooMuchEarlyDataReceivedUnexpectedCleartextExtensionUnsolicitedCertExtensionUnsolicitedEncryptedExtensionUnsolicitedSctListUnsolicitedServerHelloExtensionWrongGroupForKe
+-- `assert` has a magic function attached that will give more detailed type information
+ViewPortBackground: EnumStudioStyleGuideColor
+function loadNumber(self, key: string): number
+World59: EnumKeyCode
+function GetPlacePreference(self, placeId: number, userId: number): EnumPlaceContentPreference
+KeywordFilterType: EnumKeywordFilterType_INTERNAL,
+function GetGamepadConnected(self, gamepadNum: EnumUserInputType): boolean
+' does not have keys, so '
+World47: EnumKeyCode
+Login succeeded but no session token was returned.preferred_usernamenamesub
+AddPlaceInstanceId: EnumTelemetryStandardizedField
+None: EnumUserInputState
+UIDragDetectorResponseStyle: EnumUIDragDetectorResponseStyle_INTERNAL,
+End: EnumSpecialKey
+nyRenegotiationRequestsTooManyWarningAlertsReceivedTooMuchEarlyDataReceivedUnexpectedCleartextExtensionUnsolicitedCertExtensionUnsolicitedEncryptedExtensionUnsolicitedSctListUnsolicitedServerHelloExtensionWrongGroupForKeyShareUnsolicitedEchExtensionBadEncodingExpired
+LeftCurly: EnumKeyCode
+F11: EnumKeyCode
+function FromName(self, Name: string): EnumUIDragDetectorDragSpace?
+World80: EnumKeyCode
+InfoBarWarningBackground: EnumStudioStyleGuideColor
+OS can't spawn worker thread: 
+evidentbe usedkeyCodesixteenIslamic#000000entire widely active (typeofone cancolor =speakerextendsPhysicsterrain<tbody>funeralviewingmiddle cricketprophetshifteddoctorsRussell targetcompactalgebrasocial-bulk ofman and</td>
+declare extern type EnumReturnKeyType extends EnumItem with end
+LeftHand: EnumUserCFrame
+set_dock_visibilityvisibleremove_data_storeuuidset_app_themetheme[crates]\index.crates.io-1949cf8c6b5b557f\tauri-2.11.2\src\ipc\mod.rs
+function CreateUserNotificationAsync(self, user: string, userNotification: OpenCloudModel): OpenCloudModel
+          (key) => key === 'contentType' || key === 'nonce' || key === 'payload'
+              key[2]
+function ReportMultipleLogs(self, fingerprint: string, uuid: string, desc: string, attributes: { [string]: any }, annotations: { [string]: any }, numLogs: number): boolean
+function InitializeUserLayers(self, userId: number): nil
+<div id="illustratedengineeringterritoriesauthoritiesdistributed6" height="sans-serif;capable of disappearedinteractivelooking forit would beAfghanistanwas createdMath.floor(surroundingcan also beobservationmaintenanceencountered<h2 class="more recentit has beeninvasion of).getTime()fundamentalDespite the"><div id="inspirationexaminationpreparationexplanation<input id="</a></span>versions ofinstru
+function AddToBlockList(self, userIds: { any }): nil
+Software\Vector 35\Binary Ninja\uirecentFilesbinaryninjapotassiumvcollectedAtoshostTagkeywordtoolstruncatedencodingbytestoolrankpresentscannedmatcheswindows
+ternalMessagingService", "InternalMessagingServiceVerifier", "InternalSyncService", "JointsService", "KeyboardService", "KeyframeSequenceProvider", "LanguageService", "Lighting", "LinkingService", "LiveScriptingService", "LiveSyncService", "LocalStorageService", "AppStorageService", "UserStorageService", "LocalizationService", "LodDataService", "LogReporterService", "LogService", "LoginService", "
+DebuggerPauseReason: EnumDebuggerPauseReason_INTERNAL,
+Visible: EnumVRSessionState
+DialogButton: EnumStudioStyleGuideColor
+Down: EnumKeyCode
+ScriptHint: EnumStudioStyleGuideColor
+function GetNavigationGamepads(self): { EnumUserInputType }
+function FromName(self, Name: string): EnumAuthorityMode?
+function GetGamepadState(self, gamepadNum: EnumUserInputType): { InputObject }
+function GetValueChangedSignal(self, key: string): RBXScriptSignal
+[crates]\index.crates.io-1949cf8c6b5b557f\tokio-1.52.3\src\runtime\metrics\worker.rs
+World29: EnumKeyCode
+yShareUnsolicitedEchExtensionAbortBadEncodingExpired
+Forward: EnumKeyCode
+Thumbstick2Left: EnumKeyCode
+Certum Certification Authority1
+Floor: EnumUserCFrame
+CheckedFieldBorder: EnumStudioStyleGuideColor
+F8: EnumKeyCode
+      if ntype(key) == "key_literal" then
+function FromValue(self, Value: number): EnumAuthorityMode?
+NtWaitForKeyedEvent
+function UpdateAsync(self, key: string, transformFunction: ((...any) -> ...any), expiration: number): ...any
+@[deprecated {use = "KeyframeSequenceProvider:GetKeyframeSequenceAsync"}]
+EventIdParseErrorSessionServiceTerminatedInvalidEventId
+function FromValue(self, Value: number): EnumModifierKey?
+function FromValue(self, Value: number): EnumFluidForces?
+MousePosition: EnumKeyCode
+function ClearTokens(self): nil
+        elseif type(key) == "string" then
+CustomOffset: EnumUIDragDetectorResponseStyle
+streamable-http-session-
+function LoadString(self, key: string): string
+InvalidUriCharInvalidSchemeInvalidAuthorityInvalidPortInvalidFormatSchemeMissingAuthorityMissingPathAndQueryMissingPathDoesNotStartWithSlashTooLongEmptySchemeTooLong
+generatdecidedare not/searchbeliefs-image:locatedstatic.login">convertviolententeredfirst">circuitFinlandchemistshe was10px;">as suchdivided</span>will beline ofa greatmystery/index.fallingdue to railwaycollegemonsterdescentit withnuclearJewish protestBritishflowerspredictreformsbutton who waslectureinstantsuicidegenericperiodsmarketsSocial fishingcombinegraphicwinners<br /><by the NaturalPrivacyc
+declare extern type MLSession extends Object with
+function UserOwnsGamePassAsync(self, userId: (User | number), gamePassId: number): boolean
+VRSessionState: EnumVRSessionState
+function ReplaceSession(self, sid: string, tag: string): nil
+F: EnumKeyCode
+function SetTokens(self, payload: { [string]: any }): nil
+declare extern type EnumModifierKey_INTERNAL extends Enum with
+Next: EnumReturnKeyType
+VRSessionState: EnumVRSessionState_INTERNAL,
+declare extern type EnumUIDragDetectorDragSpace_INTERNAL extends Enum with
+UNSPECIFIED: EnumTelemetryBackend
+map with a single key
+function InsertKeyValue(self, time: number, value: any, keyInterpolationMode: EnumKeyInterpolationMode?): { any }
+declare extern type EnumKeyInterpolationMode extends EnumItem with end
+KeyName: string
+new: ((time: number, value: number, Interpolation: EnumKeyInterpolationMode) -> FloatCurveKey),
+function PromptRobuxTransferAsync(self, sender: Player, receiverUserId: number, amount: number): string
+function GetHumanoidDescriptionFromUserId(self, userId: (User | number)): HumanoidDescription
+function GetKeyframes(self): { Instance }
+declare extern type EnumStudioStyleGuideModifier_INTERNAL extends Enum with
+["Show Animation Skeleton Attachments"]: boolean
+[], KeyPurposeId().
+DataModelSessionEnded: RBXScriptSignal<Instance>
+function GetDefaultValue(self, key: string): any
+CurDocGUID: string
+VersionControlService", "VideoCaptureService", "VideoScreenCaptureService", "VideoService", "VirtualInputManager", "VirtualUser", "VisibilityCheckDispatcher", "Visit", "VisualizationModeService", "VoiceChatInternal", "VoiceChatService", "WebSocketService", "WebViewService", "WindowProtocolService", "WrapDeformMeshProvider"]}
+function EditAnnotation(self, uniqueId: string, contents: string, taggedUsers: string): nil
+function PromptCreateAvatarAsync(self, tokenId: string, player: Player, humanoidDescription: HumanoidDescription): ...any
+LocalUser: EnumSecurityCapability
+UsePreciseGeometry: EnumFluidFidelity
+declare extern type Keyframe extends Instance with
+repair_clientapppidinstallDirluau_diagnosticsanalyzersourcecompile_moonscriptengineluau_completelinecolumnloginusernamepasswordset_always_on_topwindowoncheck_for_updatedownload_binarieschat_sendmessagesexplore_fetchurlkill_clientspidsattachautoPotassiumhttps://chat.potassium.pro/chatsrc\chat.rs
+    Switch = key("switch") * DisableDo * ensure(Exp, PopDo) * key("do") ^ -1 * Space ^ -1 * Break * SwitchBlock / mark("switch"),
+function RemoveGlobalPointsField(self, key: string): nil
+Union: EnumTerrainLiquidMergeOperation
+I: EnumKeyCode
+          return error("unknown key: `" .. key .. "` on node type: `" .. ntype(node) .. "`")
+transport_workerrmcp::transport::workername
+msboughtfamousgooglelongeri++) {israelsayingdecidehome">headerensurebranchpiecesblock;statedtop"><racingresize--&gt;pacitysexualbureau.jpg" 10,000obtaintitlesamount, Inc.comedymenu" lyricstoday.indeedcounty_logo.FamilylookedMarketlse ifPlayerturkey);var forestgivingerrorsDomain}else{insertBlog</footerlogin.fasteragents<body 10px 0pragmafridayjuniordollarplacedcoversplugin5,000 page">boston.test(av
+GameSettings: UserGameSettings
+function loadString(self, key: string): string
+declare extern type EnumSubscriptionExpirationReason_INTERNAL extends Enum with
+function GetKeyframeSequenceAsync(self, assetId: ContentId): Instance
+TelemetryStandardizedField: EnumTelemetryStandardizedField_INTERNAL,
+P: EnumKeyCode
+declare extern type EnumAuthorityMode extends EnumItem with end
+gzip+base64POTASSIUM_TELEMETRY_ENDPOINT
+[crates]\index.crates.io-1949cf8c6b5b557f\ring-0.17.14\src\ec\suite_b\private_key.rs
+AuthCookieCopiedToEngine: RBXScriptSignal<()>
+function PromptRobloxSubscriptionPurchase(self, user: Player): nil
+-Sectigo Public Server Authentication Root E460
+failed to parse RSA private key as either PKCS#1 or PKCS#8!failed to parse RSA private key: 
+NoUserInput: EnumPromptCreateAssetResult
+function HaveActiveUser(self): boolean
+TrackpadPan: EnumKeyCode
+        if ntype(key_name) == "colon" then
+OwnedRevokedCertserial_numberrevocation_datereason_codeinvalidity_dateUnspecifiedKeyCompromiseCaCompromiseAffiliationChangedSupersededCessationOfOperationCertificateHoldRemoveFromCrlPrivilegeWithdrawnAaCompromiseOwnedSignedDataInvalidCrlNumberInvalidRevokedCertSerialNumberIssuerInvalidForCrlParseErrorUnsupportedCrlVersionUnsupportedCriticalExtensionUnsupportedDeltaCrlUnsupportedIndirectCrlUnsuppor
+Guid: string
+ScrollLock: EnumKeyCode
+Pipe: EnumKeyCode
+labelcreateurluserAgentdragDropEnabledcenterminWidthminHeightmaxWidthmaxHeightpreventOverflowresizablemaximizableminimizableclosabletitlefullscreenfocusfocusabletransparentmaximizedvisibledecorationsalwaysOnBottomalwaysOnTopvisibleOnAllWorkspacescontentProtectedskipTaskbarwindowClassnamethemetitleBarStyletrafficLightPositionhiddenTitleacceptFirstMousetabbingIdentifieradditionalBrowserArgsshadowwin
+ProductInactive: EnumSubscriptionExpirationReason
+ScriptWarning: EnumStudioStyleGuideColor
+ProgressToken
+function CreateHumanoidModelFromUserId(self, userId: (User | number)): Model
+function FromValue(self, Value: number): EnumUserInputType?
+declare extern type ColorSequenceKeypoint with
+KeyboardEnabled: boolean
+    index = function(self, key)
+Item: EnumStudioStyleGuideColor
+shortVersionauthorscommentscopyrightlicensewebsitewebsiteLabelcreditsiconstruct AboutMetadata with 11 elements
+        "key_literal",
+          key
+ChatOutgoingTextColor: EnumStudioStyleGuideColor
+Tab: EnumStudioStyleGuideColor
+      local key, default_value = unpack(arg)
+administrative </body>
+event [crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\worker.rs:139
+function SetEntryValue(self, key: string, source: string, context: string, localeId: string, text: string): nil
+function GetEnumItems(self): { EnumFluidForces }
+Teletune: EnumTelemetryBackend
+        key = {
+ScriptSideWidget: EnumStudioStyleGuideColor
+ChatOutgoingBgColor: EnumStudioStyleGuideColor
+Dark: EnumStudioStyleGuideColor
+PendingAttribution: EnumUserAcquisitionSource
+resourcescountriesquestionsequipmentcommunityavailablehighlightDTD/xhtmlmarketingknowledgesomethingcontainerdirectionsubscribeadvertisecharacter" value="</select>Australia" class="situationauthorityfollowingprimarilyoperationchallengedevelopedanonymousfunction functionscompaniesstructureagreement" title="potentialeducationargumentssecondarycopyrightlanguagesexclusivecondition</form>
+TabBar: EnumStudioStyleGuideColor
+    update: (st: SharedTable, key: string | number, f: (any) -> any) -> (),
+function FromValue(self, Value: number): EnumSpecialKey?
+zoom-hotkeys-enaling
+Insert: EnumKeyCode
+function ConnectAsync(self, sessionId: string, sdp: string, type: string, relay: string): ...any
+, "Trail", "Tween", "UIAspectRatioConstraint", "UISizeConstraint", "UITextSizeConstraint", "UICorner", "UIDragDetector", "UIFlexItem", "UIGradient", "UIGridLayout", "UIListLayout", "UIPageLayout", "UITableLayout", "UIPadding", "UIScale", "UIShadow", "UIStroke", "BinaryStringValue", "BoolValue", "BrickColorValue", "CFrameValue", "Color3Value", "DoubleConstrainedValue", "IntConstrainedValue", "IntVa
+internal error: entered unreachable code: authority_form with relative uri
+            key_name
+declare extern type EnumSubscriptionExpirationReason extends EnumItem with end
+NoUserInput: EnumPromptCreateAvatarResult
+Gamepad3: EnumUserInputType
+function RequestAvatarGenerationSessionAsync(self, player: Player, callback: ((...any) -> ...any)): ...any
+          key = index[key]
+function GetEnumItems(self): { EnumSubscriptionState }
+Home: EnumKeyCode
+World24: EnumKeyCode
+function saveInstance(self, key: string, value: Instance): nil
+World55: EnumKeyCode
+function SaveString(self, key: string, value: string): nil
+HasRobloxSubscription: boolean
+function BindAndFire(self, key: string, callback: ((...any) -> ...any)): MemStorageConnection
+World20: EnumKeyCode
+DiffTextAdditionBackground: EnumStudioStyleGuideColor
+function IncrementAsync(self, key: string, delta: number?, userIds: { number }?, options: DataStoreIncrementOptions?): (number, DataStoreKeyInfo)
+keywords" content="w3.org/1999/xhtml"><a target="_blank" text/html; charset=" target="_blank"><table cellpadding="autocomplete="off" text-align: center;to last version by background-color: #" href="http://www./div></div><div id=<a href="#" class=""><img src="http://cript" src="http://
+r-positiondeny-primary-monitordeny-request-user-attentiondeny-scale-factordeny-scene-identifierdeny-set-always-on-bottomdeny-set-always-on-topdeny-set-background-colordeny-set-badge-countdeny-set-badge-labeldeny-set-closabledeny-set-content-protecteddeny-set-cursor-grabdeny-set-cursor-icondeny-set-cursor-positiondeny-set-cursor-visibledeny-set-decorationsdeny-set-effectsdeny-set-focusabledeny-set-
+World3: EnumKeyCode
+' does not have key '
+            key = {
+KeyCodeStringFormat: EnumKeyCodeStringFormat_INTERNAL,
+(Go Daddy Root Certificate Authority - G20
+TouchPan: RBXScriptSignal<({ Vector2 }, Vector2, Vector2, EnumUserInputState)>
+F3: EnumKeyCode
+function OnInvoke(self, key: string, callback: ((...any) -> ...any)): Instance
+UIDragDetectorDragStyle: EnumUIDragDetectorDragStyle_INTERNAL,
+function IsMouseButtonPressed(self, mouseButton: EnumUserInputType): boolean
+ScriptBracket: EnumStudioStyleGuideColor
+MissingDataMissingKeyExchangeNoSignatureSchemesTrailingDataUnexpectedMessageUnknownProtocolVersionUnsupportedCompressionUnsupportedCurveTypeUnsupportedKeyExchangeAlgorithmEmptyTicketValueIllegalEmptyListIllegalEmptyValueDuplicateExtensionPreSharedKeyIsNotFinalExtensionUnknownHelloRetryRequestExtensionUnknownCertificateExtensionAttemptedDowngradeToTls12WhenTls13IsSupportedBadCertChainExtensionsDisa
+UnsupportedSignatureAlgorithmForPublicKeyContextsignature_algorithm_idpublic_key_algorithm_id
+function UpdateVideoGenSessionTriggersAsync(self, sessionId: string, triggers: { [string]: any }): boolean
+ScriptRuler: EnumStudioStyleGuideColor
+  const __TAURI_INVOKE_KEY__ = __TEMPLATE_invoke_key__
+DebuggerErrorLine: EnumStudioStyleGuideColor
+function IsVoiceEnabledForUserIdAsync(self, userId: number): boolean
+Deserializing user defined type function arguments: tfkind and kind do not represent the same type
+function RemoveSessionsWithMetadataKey(self, key: string): nil
+presumablyhis familyuserAgent.unexpectedincluding challengeda minorityundefined"belongs totaken fromin Octoberposition: said to bereligious Federation rowspan="only a fewmeant thatled to the-->
+write keyword is illegal here
+UserSubscriptionStatusChanged: RBXScriptSignal<(Player, string)>
+UnsupportedKeyExchangeAlgorithmEmptyTicketValueIllegalEmptyListIllegalEmptyValue
+function FromName(self, Name: string): EnumReturnKeyType?
+function GetRolesInGroupAsync(self, userId: (User | number), groupId: number): any
+World48: EnumKeyCode
+function getDaysSinceFirstUserLogin(self): number
+World19: EnumKeyCode
+You may have it installed on another user account, but it is not available for this one.
+function DeviceAccessTokenAvailable(self): boolean
+function CancelGenerationRequest(self, jobUuid: string): nil
+    Return = key("return") * (ExpListLow / mark("explist") + C("")) / mark("return"),
+CustomField01: EnumAnalyticsCustomFieldKeys
+Return: EnumKeyCode
+HeaderTooLargeStatusInternalTokenContentLengthInvalidTransferEncodingInvalidTransferEncodingUnexpected
+function AddMarker(self, marker: KeyframeMarker): nil
+E: EnumKeyCode
+    BreakLoop = Ct(key("break") / trim) + Ct(key("continue") / trim),
+2Starfield Services Root Certificate Authority - G20
+CLIENT_EARLY_TRAFFIC_SECRETCLIENT_HANDSHAKE_TRAFFIC_SECRETSERVER_HANDSHAKE_TRAFFIC_SECRETCLIENT_TRAFFIC_SECRET_0SERVER_TRAFFIC_SECRET_0EXPORTER_SECRET[crates]\index.crates.io-1949cf8c6b5b557f\rustls-0.23.41\src\tls13\key_schedule.rs
+DottedKeyExtendWrongTypeactualOutOfRangeRecursionLimitExceededTOML parse errorindex not foundalways at least one key[crates]\index.crates.io-1949cf8c6b5b557f\toml_edit-0.22.24\src\parser\key.rs
+function HandleGamepadButtonInput(self, deviceId: number, keyCode: EnumKeyCode, buttonState: number): nil
+yRequestWithNoChangesIllegalHelloRetryRequestWithOfferedGroupIllegalHelloRetryRequestWithUnofferedCipherSuiteIllegalHelloRetryRequestWithUnofferedNamedGroupIllegalHelloRetryRequestWithUnsupportedVersionIllegalHelloRetryRequestWithWrongSessionIdIllegalHelloRetryRequestWithInvalidEchIllegalMiddleboxChangeCipherSpecIllegalTlsInnerPlaintextIncorrectBinderInvalidCertCompressionInvalidMaxEarlyDataSizeIn
+function LoadBoolean(self, key: string): boolean
+World31: EnumKeyCode
+World93: EnumKeyCode
+DropShadow: EnumStudioStyleGuideColor
+function GetScheduledNotifications(self, userId: number): { any }
+read keyword is illegal here
+StatusBar: EnumStudioStyleGuideColor
+World25: EnumKeyCode
+Gamepad4: EnumUserInputType
+function PerformSubscriptionPurchaseWithRobuxAsync(self, subscriptionId: string, priceInRobux: number): nil
+World6: EnumKeyCode
+function ListKeysAsync(self, prefix: string?, pageSize: number?, cursor: string?, excludeDeleted: boolean?): DataStoreKeyPages
+OnScreenKeyboardAnimationDuration: number
+padding-top:experimentalgetAttributeinstructionstechnologiespart of the =function(){subscriptionl.dtd">
+DottedKeyExtendWrongTypeactualOutOfRangeRecursionLimitExceededTOML parse error
+function GetProfileConfigurationFromUserIdAsync(self, userId: (User | number)): { [string]: any }
+TouchLongPress: RBXScriptSignal<({ Vector2 }, EnumUserInputState)>
+AnalyticsCustomFieldKeys: EnumAnalyticsCustomFieldKeys_INTERNAL,
+function AwardBadgeAsync(self, userId: (User | number), badgeId: number): boolean
+function FromName(self, Name: string): EnumStudioStyleGuideModifier?
+ScriptComment: EnumStudioStyleGuideColor
+)Starfield Root Certificate Authority - G20
+Returning: EnumUserReturnStatus
+Actalis Authentication Root CA0
+ErrorInvalidUser: EnumIXPLoadingStatus
+None: EnumKeyCode
+function RegisterUserLayers(self, userLayers: any): nil
+SubscriberRefunded: EnumSubscriptionExpirationReason
+function RegisterDefaultEncryptionKey(self, encryptionKey: string): nil
+FindUserTypeFunctionBlockers
+function IsUserDataAvailable(self): boolean
+function StartSessionWithPath(self, filePath: string): AssetImportSession
+CertExpiredtimenot_after
+y" as a valid key for accelerator, if you feel like it should be, please report this to https://github.com/tauri-apps/muda
+EmulatorDropDown: EnumStudioStyleGuideColor
+Thumbstick2: EnumKeyCode
+SubscriptionPaymentStatus: EnumSubscriptionPaymentStatus_INTERNAL,
+World66: EnumKeyCode
+AddDatacenterId: EnumTelemetryStandardizedField
+TryFromIntErrorUnspecified[crates]\index.crates.io-1949cf8c6b5b557f\ring-0.17.14\src\ec\keys.rs
+UserReturnStatus: EnumUserReturnStatus_INTERNAL,
+SubscriptionExpirationReason: EnumSubscriptionExpirationReason_INTERNAL,
+ndpathdirtyactivepinnedactioncontenteffectsstateradiuscolortabstabrequireLiteralLeadingDotroleafter_cursorpidlimitwait_mssourceUSERPROFILE.localbinclaude.exeAPPDATAnpmclaude.cmdPATHthe Claude Code CLI isn't on this machineclaude exited with an error
+ateCertificateCompressionsOfferedDuplicateKeySharesOfferedEarlyDataWithOldProtocolVersionOfferedEmptyApplicationProtocolOfferedIncorrectCompressionsPskExtensionMustBeLastPskExtensionWithMismatchedIdsAndBindersRefusedToFollowHelloRetryRequestRejectedEarlyDataInterleavedWithHandshakeMessageResumptionAttemptedWithVariedEmsResumptionOfferedWithVariedCipherSuiteResumptionOfferedWithVariedEmsResumptionO
+declare extern type EnumKeyCodeStringFormat extends EnumItem with end
+declare extern type FluidForceSensor extends SensorBase with
+UserSubscriptionStatusChanged: RBXScriptSignal<string>
+declare extern type EnumStudioStyleGuideColor_INTERNAL extends Enum with
+KeypadMinus: EnumKeyCode
+Tooltip: EnumStudioStyleGuideColor
+Dropdown: EnumStudioStyleGuideColor
+    LiquidOp : EnumTerrainLiquidMergeOperation,
+function GetEnumItems(self): { EnumUIDragSpeedAxisMapping }
+MouseMovement: EnumUserInputType
+Underscore: EnumKeyCode
+declare extern type Attachment extends Instance with
+function UpdatePatch(self, userId: number, patchName: string, callbackFunction: ((...any) -> ...any)): nil
+DPadUp: EnumKeyCode
+<table class="accompanied byaccount of the<script src="/nature of the the people in in addition tos); js.id = id" width="100%"regarding the Roman Catholican independentfollowing the .gif" width="1the following discriminationarchaeologicalprime minister.js"></script>combination of marginwidth="createElement(w.attachEvent(</a></td></tr>src="https://aIn particular, align="left" Czech RepublicUnited K
+function GetValue(self, key: string): any
+function GetKeyAtIndex(self, index: number): ValueCurveKey
+HeaderNameHeaderValueNewLineStatusTokenTooManyHeadersVersioninvalid header nameinvalid header valueinvalid new lineinvalid response statusinvalid tokentoo many headersinvalid HTTP version
+declare extern type RotationCurveKey with
+SubscribedWillRenew: EnumSubscriptionState
+)GUANG DONG CERTIFICATE AUTHORITY CO.,LTD.1
+TouchRotate: RBXScriptSignal<({ Vector2 }, number, number, EnumUserInputState, boolean)>
+function GetKeyIndicesAtTime(self, time: number): { any }
+local key_table = build_table()
+function SetDefaultValue(self, key: string, value: any): nil
+MouseNoButton: EnumKeyCode
+ow-scene-identifierallow-internal-toggle-maximizeavailable_monitorsinternal_toggle_maximizeis_always_on_topmonitor_from_pointallow-request-user-attentionrequest_user_attentionscene_identifierallow-set-always-on-bottomset_always_on_bottomallow-set-always-on-topset_always_on_topallow-set-background-colorset_background_colorallow-set-badge-countallow-set-badge-labelallow-set-closableallow-set-content
+AvailableBetaProgram: EnumAppUpdateStatus
+function JoinByGroupIdToken(self, groupId: string, isMicMuted: boolean, isRetry: boolean?): boolean
+World62: EnumKeyCode
+World40: EnumKeyCode
+function FromValue(self, Value: number): EnumAnalyticsCustomFieldKeys?
+    TableValue = KeyValue + Ct(Exp),
+EchConfigContentskey_configmaximum_name_lengthpublic_nameextensions
+function GetItem(self, key: string): string
+declare extern type VirtualUser extends Instance with
+MissingDataMissingKeyExchangeNoSignatureSchemesTrailingDataUnexpectedMessageUnknownProtocolVersionUnsupportedCompressionUnsupportedCurveType
+Institute of into a singlerespectively.and thereforeproperties ofis located insome of whichThere is alsocontinued to appearance of &amp;ndash; describes theconsiderationauthor of theindependentlyequipped withdoes not have</a><a href="confused with<link href="/at the age ofappear in theThese includeregardless ofcould be used style=&quot;several timesrepresent thebody>
+      return not keyword_refs[node[2]]
+function GetChatForUserAsync(self, toUserId: number): string
+declare User: {
+new: ((c: Color3) -> ColorSequence) & ((c0: Color3, c1: Color3) -> ColorSequence) & ((keypoints: { ColorSequenceKeypoint }) -> ColorSequence),
+Alt: EnumModifierKey
+    Import = key("import") * Ct(ImportNameList) * SpaceBreak ^ 0 * key("from") * Exp / mark("import"),
+zeouter_sizescale_factordestroyis_closableset_content_protectedstart_resize_draggingrequest_user_attentionshowset_size_constraintsset_focusset_closabletitleset_title_bar_styleinternal_toggle_maximizehideset_progress_barprimary_monitoris_enabledset_cursor_visiblestart_draggingis_minimizableset_overlay_iconunminimizecursor_positionset_cursor_grabcenteris_resizableis_maximizableset_badge_countset_vis
+DiffLineNumNoChangeBackground: EnumStudioStyleGuideColor
+function DisconnectAsync(self, sessionId: string): boolean
+Automatic: EnumAuthorityMode
+Change: EnumUserInputState
+function CreateOrUpdatePlacePreference(self, placeId: number, userId: number, placeContentPreference: EnumPlaceContentPreference): nil
+function GetUsersPriceLevelsAsync(self, userIds: { any }): { any }
+invalid key to 'next'
+__TEMPLATE_os_name____TEMPLATE_protocol_scheme____TEMPLATE_invoke_key____RAW_pattern_script____RAW_ipc_script____RAW_core_script____RAW_event_initialization_script____RAW_freeze_prototype__struct variant JsImage::Rgbafield identifier[rust]\toolchains\stable-x86_64-pc-windows-msvc\lib/rustlib/src/rust\library\core\src\str\pattern.rs
+function PromptCreateAvatarAssetAsync(self, tokenId: string, player: Player, assetInstance: Instance, assetType: EnumAvatarAssetType): ...any
+function GetUserSubscriptionDetailsInternalAsync(self, subscriptionId: string): { [string]: any }
+GuiInputUserCFrame: EnumUserCFrame
+Ads: EnumUserAcquisitionSource
+Home: EnumSpecialKey
+function GizmoRaycast(self, origin: Vector3, direction: Vector3, raycastParams: RaycastParams?): RaycastResult<Attachment | Constraint | NoCollisionConstraint | WeldConstraint>?
+    increment: (st: SharedTable, key: string | number, delta: number) -> number,
+function FromName(self, Name: string): EnumUserReturnStatus?
+ScriptWhitespace: EnumStudioStyleGuideColor
+  lua_keywords = lua_keywords
+invalid header nameinvalid header valueinvalid new lineinvalid response statusinvalid tokentoo many headersinvalid HTTP version[crates]\index.crates.io-1949cf8c6b5b557f\httparse-1.10.1\src\lib.rs
+TelemetryBackend: EnumTelemetryBackend_INTERNAL,
+function IsBestFriendsWith(self, userId: (User | number)): boolean
+Gamepad2: EnumUserInputType
+World0: EnumKeyCode
+typeinternally tagged enum UserAttentionTypeUserAttentionTypeCriticalInformationalminWidthminHeightmaxWidthmaxHeight
+"COMODO ECC Certification Authority0
+function GetUserIds(self): { number }
+Days0To30: EnumWhenUserFirstPlayed
+Exclude: EnumKeywordFilterType
+LeftParenthesis: EnumKeyCode
+FilterButtonBorderAlt: EnumStudioStyleGuideColor
+CloseNotifyUnexpectedMessageBadRecordMacDecryptionFailedRecordOverflowDecompressionFailureHandshakeFailureNoCertificateBadCertificateUnsupportedCertificateCertificateRevokedCertificateExpiredCertificateUnknownIllegalParameterUnknownCAAccessDeniedDecodeErrorDecryptErrorExportRestrictionProtocolVersionInsufficientSecurityInternalErrorInappropriateFallbackUserCanceledNoRenegotiationMissingExtensionUn
+NoUserInput: EnumScopeCheckResult
+function GetSessionTag(self, sid: string): string
+function GetAsync(self, key: string, options: DataStoreGetOptions?): (number?, DataStoreKeyInfo)
+declare extern type EnumExperienceAuthScope_INTERNAL extends Enum with
+Up: EnumKeyCode
+IsLuobuServer: EnumTriStateBoolean
+    CompFor = key("for" * Name * sym("=") * Ct(Exp * sym(",") * Exp * (sym(",") * Exp) ^ -1) / mark("for")),
+TwoAttachment: EnumPositionAlignmentMode
+OneAttachment: EnumPositionAlignmentMode
+ key exchange, but no 
+function FromValue(self, Value: number): EnumUIDragDetectorDragStyle?
+equestWithWrongSessionIdIllegalHelloRetryRequestWithInvalidEchIllegalMiddleboxChangeCipherSpecIllegalTlsInnerPlaintextIncorrectBinderInvalidCertCompressionInvalidMaxEarlyDataSizeInvalidKeyShareKeyEpochWithPendingFragmentKeyUpdateReceivedInQuicConnectionMessageInterleavedWithHandshakeMessageMissingBinderInPskExtensionMissingKeyShareMissingPskModesExtensionMissingQuicTransportParametersOfferedDuplic
+declare extern type EnumUserCFrame_INTERNAL extends Enum with
+ScriptNumber: EnumStudioStyleGuideColor
+          if ntype(key) == "key_literal" and data.lua_keywords[key[2]] then
+      local key_name, val_name = NameProxy("key"), NameProxy("val")
+function AddGlobalPointsField(self, key: string, value: number): nil
+A Tokio 1.x context was found, but IO is disabled. Call `enable_io` on the runtime builder to enable IO.A Tokio 1.x context was found, but timers are disabled. Call `enable_time` on the runtime builder to enable timers.[crates]\index.crates.io-1949cf8c6b5b557f\tokio-1.52.3\src\runtime\scheduler\multi_thread\worker.rs
+function GetChatableUserCountAsync(self, userId: (User | number), context: string): number
+MessageTooLongmax_sizeWrongHttpMethodWrongHttpVersionMissingConnectionUpgradeHeaderMissingUpgradeWebSocketHeaderMissingSecWebSocketVersionHeaderMissingSecWebSocketKeySecWebSocketAcceptKeyMismatch
+declare extern type FacialAnimationStreamingSubsessionStats extends Instance with
+function GetVersionAtTimeAsync(self, key: string, timestamp: number): ...any
+@[deprecated {use = "KeyframeSequenceProvider:GetAnimationsAsync"}]
+thought thaton the basiscellpadding=image of thereturning toinformation,separated byassassinateds" content="authority ofnorthwestern</div>
+@[deprecated {use = "InsertService:GetUserSets"}]
+            key_name,
+UserDialog: string
+function GetKeyframeSequenceById(self, assetId: number, useCache: boolean): Instance
+DiffTextNoChangeBackground: EnumStudioStyleGuideColor
+declare extern type EnumKeyCode_INTERNAL extends Enum with
+UIDragDetectorDragRelativity: EnumUIDragDetectorDragRelativity_INTERNAL,
+function StartSessionWithPathAsync(self, filePath: string): AssetImportSession
+Failed to serve session: 
+PlacelaunchHashExpired: EnumConnectionError
+TableItem: EnumStudioStyleGuideColor
+Thumbstick2Down: EnumKeyCode
+TOKIO_WORKER_THREADS
+get sessionaccept messagecreate streamcreate session id headerempty responseno response message received from handler
+function GetEnumItems(self): { EnumExperienceAuthScope }
+[crates]\index.crates.io-1949cf8c6b5b557f\winreg-0.52.0\src\reg_key.rs
+      if ntype(part) == "dot" and lua_keywords[part[2]] then
+UserAssistant
+function SetKeys(self, keys: { any }): number
+YY: EnumUIDragSpeedAxisMapping
+function AddKeyframe(self, keyframe: Keyframe): nil
+function SignalPromptRobloxSubscriptionPurchaseFinished(self, subscriptionId: string, didTryPurchasing: boolean): nil
+Admin: EnumPrivilegeType
+StudioStyleGuideModifier: EnumStudioStyleGuideModifier_INTERNAL,
+llowedEncryptedExtensionDuplicateClientHelloExtensionsDuplicateEncryptedExtensionsDuplicateHelloRetryRequestExtensionsDuplicateNewSessionTicketExtensionsDuplicateServerHelloExtensionsDuplicateServerNameTypesEarlyDataAttemptedInSecondClientHelloEarlyDataExtensionWithoutResumptionEarlyDataOfferedWithVariedCipherSuiteHandshakeHashVariedAfterRetryIllegalHelloRetryRequestWithEmptyCookieIllegalHelloRetr
+ScriptBool: EnumStudioStyleGuideColor
+TabKeyboardNavigation: boolean
+declare extern type EnumSubscriptionState_INTERNAL extends Enum with
+ContinueToPlay: EnumUserAcquisitionSource
+PromptRobloxSubscriptionPurchaseFinished: RBXScriptSignal<(Player, boolean)>
+  user_error = user_error,
+function TypeKey(self, key: string): nil
+Backspace: EnumKeyCode
+    Statement = pos(Import + While + With + For + ForEach + Switch + Return + Local + Export + BreakLoop + Ct(ExpList) * (Update + Assign) ^ -1 / format_assign) * Space * ((key("if") * Exp * (key("else") * Exp) ^ -1 * Space / mark("if") + key("unless") * Exp / mark("unless") + CompInner / mark("comprehension")) * Space) ^ -1 / wrap_decorator,
+ActiveUserSignedOut: RBXScriptSignal<number>
+ButtonRight: EnumKeyCode
+    If = key("if") * IfCond * key("then") ^ -1 * Body * IfElseIf ^ 0 * IfElse ^ -1 / mark("if"),
+World73: EnumKeyCode
+Gamepad1: EnumUserInputType
+declare extern type EnumUserReturnStatus extends EnumItem with end
+NavigationRequested: RBXScriptSignal<(CFrame, EnumUserCFrame)>
+Comma: EnumKeyCode
+function SignalPromptProductPurchaseFinished(self, userId: number, productId: number, success: boolean): nil
+Power: EnumKeyCode
+userdata
+UserChoice: EnumDevComputerCameraMovementMode
+this %s does not have a key named '%s'
+SecondaryModifier: EnumKeyCode
+function IsNavigationGamepad(self, gamepadEnum: EnumUserInputType): boolean
+          "key_literal",
+World38: EnumKeyCode
+simon<fontreplymeetsuntercheaptightBrand) != dressclipsroomsonkeymobilmain.Name platefunnytreescom/"1.jpgwmodeparamSTARTleft idden, 201);
+DataModelSessionStarted: RBXScriptSignal<Instance>
+DisconnectSecurityKeyMismatch: EnumConnectionError
+function FromName(self, Name: string): EnumKeyCodeStringFormat?
+efreshretry-aftersec-websocket-acceptsec-websocket-extensionssec-websocket-keysec-websocket-protocolsec-websocket-versionserverset-cookiestrict-transport-securitytetrailertransfer-encodinguser-agentupgradeupgrade-insecure-requestsvaryviawarningwww-authenticatex-content-type-optionsx-dns-prefetch-controlx-frame-optionsx-xss-protection
+    CompClause = CompFor + CompForEach + key("when") * Exp / mark("when"),
+ButtonR3: EnumKeyCode
+function GetEnumItems(self): { EnumSubscriptionPaymentStatus }
+World74: EnumKeyCode
+function GetUserBadgesAsync(self, userId: (User | number), badgeIds: { any }): { any }
+KeypadTwo: EnumKeyCode
+T-compatible key exchange groups were present in `CryptoProvider`'s `kx_groups` field
+function GamepadSupports(self, gamepadNum: EnumUserInputType, gamepadKeyCode: EnumKeyCode): boolean
+function GetVideoGenTriggersAsync(self, sessionId: string, lookbackSeconds: number): { [string]: any }
+function FromValue(self, Value: number): EnumUserCFrame?
+C: EnumKeyCode
+UiNavigationKeyBindEnabled: boolean
+function HandleGamepadAxisInput(self, objectId: number, keyCode: EnumKeyCode, x: number, y: number, z: number): nil
+DialogButtonText: EnumStudioStyleGuideColor
+Z: EnumKeyCode
+function SetEntrySource(self, key: string, source: string, context: string, newSource: string): nil
+World89: EnumKeyCode
+function RemoveKeyAtIndex(self, startingIndex: number, count: number?): number
+OnboardingCover: EnumStudioStyleGuideColor
+ingcontent-languagecontent-lengthcontent-locationcontent-rangecontent-security-policycontent-security-policy-report-onlycontent-typecookiedntdateetagexpectexpiresforwardedfromhostif-matchif-modified-sinceif-none-matchif-rangeif-unmodified-sincelast-modifiedlinklocationmax-forwardsoriginpragmaproxy-authenticateproxy-authorizationpublic-key-pinspublic-key-pins-report-onlyrangerefererreferrer-policyr
+mime_typeUserAssistant
+function GetPointBalance(self, userId: number): number
+Midlight: EnumStudioStyleGuideColor
+BoundingBehavior: EnumUIDragDetectorBoundingBehavior
+Automatic: EnumFluidFidelity
+        val = props[key]
+Days91To180: EnumWhenUserFirstPlayed
+D: EnumKeyCode
+LuauKeyword: EnumStudioScriptEditorColorCategories
+function LogFlagLinkedUserLayerExposure(self, layerName: string): nil
+event [crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\streamable_http_server\session\local.rs:644
+local keyword_refs = {
+New: EnumUserReturnStatus
+function RegisterEncryptedAsset(self, assetId: ContentId, encryptionKey: string): nil
+function CreateHumanoidModelFromUserIdAsync(self, userId: (User | number)): Model
+function GetUserFromGlobalUserIdAsync(self, userId: number): User
+declare ValueCurveKey: {
+function GetVideoGenSessionAsync(self): ...any
+rterService", "HiddenSurfaceRemovalAsset", "Highlight", "Humanoid", "HumanoidDescription", "HumanoidRigDescription", "IKControl", "InputAction", "InputBinding", "InputContext", "InternalSyncItem", "RotateP", "RotateV", "Glue", "ManualGlue", "ManualWeld", "Motor", "Motor6D", "Rotate", "Snap", "VelocityMotor", "Weld", "Keyframe", "KeyframeMarker", "PointLight", "SpotLight", "SurfaceLight", "Localiza
+InvalidRegexAccess-Control-Allow-CredentialsAccess-Control-Allow-HeadersAccess-Control-Allow-MethodsAccess-Control-Expose-HeadersAccess-Control-Max-AgeCross-Origin-Embedder-PolicyCross-Origin-Opener-PolicyCross-Origin-Resource-PolicyPermission-PolicyService-Worker-AllowedTiming-Allow-OriginX-Content-Type-OptionsTauri-Custom-Header
+function GetString(self, targetLocaleId: string, key: string): string
+Default: EnumStudioStyleGuideModifier
+PageUp: EnumSpecialKey
+Stopping: EnumVRSessionState
+InfoText: EnumStudioStyleGuideColor
+Server: EnumAuthorityMode
+ConfirmPlayerHasRobloxSubscription: RBXScriptSignal<()>
+function GetAvailableSubscriptionProductsAsync(self, productType: string): { any }
+Injection failed (exit code 
+KeypadMultiply: EnumKeyCode
+function InspectPlayerFromUserId(self, userId: (User | number)): nil
+function GetEnumItems(self): { EnumUIDragDetectorBoundingBehavior }
+%USERTrust ECC Certification Authority0
+            assign = self:line("[", _with_0:value(key), "]")
+  local key
+  function uid() {
+function GetEnumItems(self): { EnumAuthorityMode }
+        user_error("Can't destructure into chain ending in " .. tostring(ntype(value[#value])), pos)
+''''always at least one key
+paymenttroubleconceptcompareparentsplayersregionsmonitor ''The winningexploreadaptedGalleryproduceabilityenhancecareers). The collectSearch ancientexistedfooter handlerprintedconsoleEasternexportswindowsChannelillegalneutralsuggest_headersigning.html">settledwesterncausing-webkitclaimedJusticechaptervictimsThomas mozillapromisepartieseditionoutside:false,hundredOlympic_buttonauthorsreachedchronicd
+declare extern type FloatCurveKey with
+/index.phparrival of-jssdk'));managed toincompletecasualtiescompletionChristiansSeptember arithmeticproceduresmight haveProductionit appearsPhilosophyfriendshipleading togiving thetoward theguaranteeddocumentedcolor:#000video gamecommissionreflectingchange theassociatedsans-serifonkeypress; padding:He was theunderlyingtypically , and the srcElementsuccessivesince the should be networkingaccounting
+World17: EnumKeyCode
+CertifiedKeycertkeyocspCipherSuiteHandshakeTypeCertificateTypeSignatureSchemeAlertDescriptionEchClientHelloType
+<div class="more commonlyorganisationsfunctionalitywas completed &amp;mdash; participationthe characteran additionalappears to befact that thean example ofsignificantlyonmouseover="because they async = true;problems withseems to havethe result of src="http://familiar withpossession offunction () {took place inand sometimessubstantially<span></span>is often usedin an attemptgreat deal ofEnvironment
+World35: EnumKeyCode
+LeftSuper: EnumKeyCode
+declare extern type KeyframeMarker extends Instance with
+TwoAttachment: EnumOrientationAlignmentMode
+function CreateAssetOrAssetVersionAndPollAssetWithTelemetryAsyncWithAddParam(self, serializedInstance: string, publishInfo: { [string]: any }): { [string]: any }
+          return rawget(node, index[key])
+HitPoint: EnumUIDragDetectorBoundingBehavior
+The window could not do that.opener!function(){"use strict";"function"==typeof SuppressedError&&SuppressedError,window.addEventListener("click",function(e){if(e.defaultPrevented||0!==e.button||e.metaKey||e.altKey)return;const t=e.composedPath().find(e=>e instanceof Node&&"A"===e.nodeName.toUpperCase());if(!t||!t.href||"_blank"!==t.target&&!e.ctrlKey&&!e.shiftKey)return;const n=new URL(t.href);["ht
+ScriptKeyword: EnumStudioStyleGuideColor
+function GetEnumItems(self): { EnumTelemetryBackend }
+["Keyword Color"]: Color3
+HeaderSection: EnumStudioStyleGuideColor
+function SetUserGuiRendering(self, enabled: boolean, guiAdornee: Instance, faceId: EnumNormalId, horizontalCurvature: number?): nil
+function GetEnumItems(self): { EnumSpecialKey }
+OpenAuthPrompt: RBXScriptSignal<(string, { any }, { [string]: any })>
+PlacelaunchUserPrivacyUnauthorized: EnumConnectionError
+user32.dllGetPointerPenInfo
+new: ((n: number) -> NumberSequence) & ((n0: number, n1: number) -> NumberSequence) & ((keypoints: { NumberSequenceKeypoint }) -> NumberSequence),
+RobloxPlayerBeta.exe
+function OpenScriptAtLine(self, guid: string, debuggerConnectionId: number, line: number, showErrorOnFail: boolean): nil
+function GetEnumItems(self): { EnumModifierKey }
+MouseButton2: EnumUserInputType
+dowEffectsincognitoparentproxyUrlzoomHotkeysEnabledbrowserExtensionsEnableduseHttpsSchemedevtoolsbackgroundColorbackgroundThrottlingjavascriptDisabledallowLinkPreviewdisableInputAccessoryViewdataDirectorydataStoreIdentifierscrollBarStyleactivityNamecreatedByActivityNamerequestedBySceneIdentifiergeneralAutofillEnablednameversionshortVersionauthorscommentscopyrightlicensewebsitewebsiteLabelcreditski
+SingleProtocolNamePskKeyExchangeModesSessionIDDHEECDHE
+ScriptMethod: EnumStudioStyleGuideColor
+Unknown: EnumDebuggerPauseReason
+Deserializing user defined type function arguments: mysterious type is being deserialized
+function GetRobloxSubscriptionDetailsAsync(self, user: Player): { [string]: any }
+function CancelNotification(self, userId: number, alertId: number): nil
+function ImportFBXAnimationFromFilePathUserMayChooseModel(self, fbxFilePath: string, selectedRig: Instance, userChooseModelThenImportCB: ((...any) -> ...any)): Instance
+function getInternalSubscribePause(self, userId: number): boolean
+Include: EnumKeywordFilterType
+    UserId: number,
+ClientSessionMemoryCache
+function IsSubscribePaused(self, userId: number): boolean
+World71: EnumKeyCode
+Only constants keys 'use' and 'reason' are allowed for @deprecated attribute
+KeypadPeriod: EnumKeyCode
+Shift: EnumModifierKey
+O: EnumKeyCode
+@[deprecated {use = "Attachment.Axis"}]
+function saveNumber(self, key: string, value: number): nil
+event [crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\service.rs:681progress_token
+function loadInstance(self, key: string): Instance
+World90: EnumKeyCode
+SysReq: EnumKeyCode
+function GetEnumItems(self): { EnumUserIdMode }
+Cancel: EnumUserInputState
+DPadRight: EnumKeyCode
+function ClearUserLayers(self): nil
+function RemoveEntryValue(self, key: string, source: string, context: string, localeId: string): nil
+function GetMotor(self, inputType: EnumUserInputType, vibrationMotor: EnumVibrationMotor): ...any
+RightCurly: EnumKeyCode
+function AddGlobalPointsTag(self, key: string, value: string): nil
+Dollar: EnumKeyCode
+World36: EnumKeyCode
+    ClassDecl = key("class") * -P(":") * (Assignable + Cc(nil)) * (key("extends") * PreventIndent * ensure(Exp, PopIndent) + C("")) ^ -1 * (ClassBlock + Ct("")) / mark("class"),
+declare RotationCurveKey: {
+function SetSetting(self, key: string, value: any): nil
+serialize_value called before serialize_key
+    return node ~= "..." and not keyword_refs[node]
+LinkText: EnumStudioStyleGuideColor
+AttributeCog: EnumStudioStyleGuideColor
+    ForEach = key("for") * Ct(AssignableNameList) * key("in") * DisableDo * ensure(Ct(sym("*") * Exp / mark("unpack") + ExpList), PopDo) * key("do") ^ -1 * Body / mark("foreach"),
+World22: EnumKeyCode
+World87: EnumKeyCode
+declare extern type EnumTelemetryStandardizedField extends EnumItem with end
+TaggedUsers: string
+ButtonStart: EnumKeyCode
+function IterateVoxelsAsync_beta(self, region: Region3, resolution: number, channelIds: { any }): TerrainIterateOperation
+AccessError#comparing environment keys failed: 
+World28: EnumKeyCode
+function MultiGetCanCollaborate(self, userIds: string): nil
+function RemoveItem(self, key: string): boolean
+[crates]\index.crates.io-1949cf8c6b5b557f\tao-0.35.3\src\platform_impl\windows\keyboard.rs
+World72: EnumKeyCode
+function Call(self, key: string, input: any): any
+declare extern type EnumUserInputState extends EnumItem with end
+function SetAsync(self, key: string, value: any, expiration: number): boolean
+In  powerPolski-colorjordanBottomStart -count2.htmlnews">01.jpgOnline-rightmillerseniorISBN 00,000 guidesvalue)ectionrepair.xml"  rights.html-blockregExp:hoverwithinvirginphones</tr>
+function FromName(self, Name: string): EnumKeyInterpolationMode?
+Connected to the client port. Attach should work now.
+function GetUserStatusForLayer(self, layerName: string): EnumIXPLoadingStatus?
+OtherKeyMismatchUnknownEcPointsExtensionRequiredExtendedMasterSecretExtensionRequiredIncorrectCertificateTypeExtensionKeyShareExtensionRequiredNamedGroupsExtensionRequiredNoCertificateRequestSignatureSchemesInCommonNoCipherSuitesInCommonNoEcPointFormatsInCommonNoKxGroupsInCommonNoSignatureSchemesInCommonNullCompressionRequiredServerDoesNotSupportTls12Or13ServerSentHelloRetryRequestWithUnknownExten
+Left: EnumKeyCode
+SpecialKey: EnumSpecialKey_INTERNAL,
+data did not match any variant of untagged enum InnerColorlabelcreateurluser-agentuserAgentdrag-drop-enableddragDropEnabledcenterxymin-widthminWidthmin-heightminHeightmax-widthmaxWidthmax-heightmaxHeightprevent-overflowpreventOverflowresizablemaximizableminimizableclosabletitlefullscreenfocusfocusabletransparentmaximizedvisibledecorationsalways-on-bottomalwaysOnBottomalways-on-topalwaysOnTopvisibl
+model_preferencessystem_promptinclude_contextmax_tokensstop_sequencestool_choice
+DiffLineNumDeletionBackground: EnumStudioStyleGuideColor
+DragSpace: EnumUIDragDetectorDragSpace
+ButtonL3: EnumKeyCode
+U: EnumKeyCode
+function SetOutputDevice(self, name: string, guid: string): nil
+At: EnumKeyCode
+function ReportUGCValidationFailureTelemetry(self, errorType: string): nil
+drawhugespotfundburnhrefcellkeystickhourlossfuel12pxsuitdealRSS"agedgreyGET"easeaimsgirlaids8px;navygridtips#999warsladycars); }php?helltallwhomzh:
+TouchDelta: EnumKeyCode
+function FromValue(self, Value: number): EnumKeyInterpolationMode?
+function FromValue(self, Value: number): EnumSubscriptionPaymentStatus?
+function SetEntryContext(self, key: string, source: string, context: string, newContext: string): nil
+function SetUserIdAccessList(self, userIds: { any }): nil
+Backward: EnumKeyCode
+Send: EnumReturnKeyType
+RightHand: EnumUserCFrame
+function GetUserSubscriptionDetailsAsync(self, user: Player, subscriptionId: string): { [string]: any }
+function SetScriptLineMarker(self, guid: string, debuggerConnectionId: number, line: number, lineMarkerType: boolean): nil
+        user_error("Can't destructure into '...'", pos)
+function FromValue(self, Value: number): EnumUIDragDetectorDragSpace?
+restore_session returned AlreadyPresent unexpectedly; session manager might have modified the session store outside of the restore_session APIsession restored from external storeserve_server initialization failed during restore
+CapsLock: EnumKeyCode
+efreshretry-aftersec-websocket-acceptsec-websocket-extensionssec-websocket-keysec-websocket-protocolsec-websocket-versionserverset-cookiestrict-transport-securitytetrailertransfer-encodinguser-agentupgradeupgrade-insecure-requestsvaryviawarningwww-authenticatex-content-type-optionsx-dns-prefetch-controlx-frame-optionsx-xss-protection!cannot advance past `remaining`: 
+UserCaptureSaved: RBXScriptSignal<ContentId>
+function GetEnumItems(self): { EnumUserReturnStatus }
+add-t-HmissingnotConnectedoutdatedconnectedunreadable.codex.cursorCodeUserCLAUDE_CONFIG_DIR.claude.jsonconfig.tomlmcp.jsonclaude-codecodexcursorvscode
+authority implies host[crates]\index.crates.io-1949cf8c6b5b557f\hyper-util-0.1.20\src\client\legacy\client.rs
+UserAudio: EnumAvatarChatServiceFeature
+function GetColor(self, styleguideitem: EnumStudioStyleGuideColor, modifier: EnumStudioStyleGuideModifier?): Color3
+World82: EnumKeyCode
+function FromValue(self, Value: number): EnumUserInputState?
+Reference: EnumUIDragDetectorDragSpace
+function GetEnumItems(self): { EnumKeyCodeStringFormat }
+Keyword: EnumStudioScriptEditorColorCategories
+</script>other languagescompared to theportions of thethe Netherlandsthe most commonbackground:url(argued that thescrolling="no" included in theNorth American the name of theinterpretationsthe traditionaldevelopment of frequently useda collection ofvery similar tosurrounding theexample of thisalign="center">would have beenimage_caption =attached to thesuggesting thatin the form of involved in thei
+function GetEnumItems(self): { EnumKeywordFilterType }
+declare extern type EnumSubscriptionState extends EnumItem with end
+RightShift: EnumKeyCode
+        if key[1] == "key_literal" and key[2] == CONSTRUCTOR_NAME then
+potassium.tmpcmd.exe/Cmcpremove-suser
+Entrypoint: EnumDebuggerPauseReason
+this deployment is not a WindowsPlayer build.ziphttps://files.potassium.pro/versionversionRobloxthe version response has no 'versionRoblox'
+DPadDown: EnumKeyCode
+RightParenthesis: EnumKeyCode
+SensitiveText: EnumStudioStyleGuideColor
+Paid: EnumSubscriptionPaymentStatus
+Default: EnumReturnKeyType
+function CanSendGameInviteAsync(self, player: Player, recipientId: (User | number)?): boolean
+function GetUserId(self): number
+UnsupportedCrlSignatureAlgorithmForPublicKeyContextUnsupportedSignatureAlgorithmForPublicKeyUnsupportedSignatureAlgorithmForPublicKeyContext
+leTVTerrestrialAnalogTVTerrestrialDigitalTVTimerAVRInputAVRPowerColorF0RedColorF1GreenColorF2YellowColorF3BlueColorF4GreyColorF5BrownClosedCaptionToggleDimmerDisplaySwapDVRExitFavoriteClear0FavoriteClear1FavoriteClear2FavoriteClear3FavoriteRecall0FavoriteRecall1FavoriteRecall2FavoriteRecall3FavoriteStore0FavoriteStore1FavoriteStore2FavoriteStore3GuideGuideNextDayGuidePreviousDayInfoInstantReplayLi
+Button: EnumStudioStyleGuideColor
+F12: EnumKeyCode
+declare extern type EnumKeyInterpolationMode_INTERNAL extends Enum with
+function GetEnumItems(self): { EnumSubscriptionPeriod }
+function SetKeyUp(self, key: string): nil
+BreakpointMarker: EnumStudioStyleGuideColor
+RibbonTab: EnumStudioStyleGuideColor
+NewSessionTicketExtensions
+ImguiDebugLeave: EnumVoiceClientLeaveReasons
+function GetAnimationsAsync(self, userId: (User | number)): Instance
+Notification: EnumStudioStyleGuideColor
+LeftMeta: EnumKeyCode
+function FromName(self, Name: string): EnumAnalyticsCustomFieldKeys?
+rvice", "DraggerService", "EditableService", "EditorSourceService", "EncodingService", "EventIngestService", "ExampleV2Service", "ExperienceAuthService", "ExperienceNotificationService", "ExperienceService", "ExperienceStateCaptureService", "ExperienceStateRecordingService", "ExplorerServiceVisibilityService", "FaceAnimatorService", "FacialAgeEstimationService", "FacialAnimationRecordingService", 
+urrentreadinglibrarylimitedmanagerfurthersummarymachineminutesprivatecontextprogramsocietynumberswrittenenabledtriggersourcesloadingelementpartnerfinallyperfectmeaningsystemskeepingculture&quot;,journalprojectsurfaces&quot;expiresreviewsbalanceEnglishContentthroughPlease opinioncontactaverageprimaryvillageSpanishgallerydeclinemeetingmissionpopularqualitymeasuregeneralspeciessessionsectionwritersco
+hmac: (key: string, data: string, algorithm: string) -> string,
+EphemeralCounter: EnumTelemetryBackend
+function GetEnumItems(self): { EnumKeyCode }
+Insert: EnumSpecialKey
+declare extern type UserStorageService extends LocalStorageService with
+@[deprecated {use = "VRService:GetUserCFrame"}]
+ProductDeleted: EnumSubscriptionExpirationReason
+FilterButtonBorder: EnumStudioStyleGuideColor
+ButtonL1: EnumKeyCode
+Cubic: EnumKeyInterpolationMode
+World58: EnumKeyCode
+function GetPlayerByUserId(self, userId: number): Player?
+X: EnumKeyCode
+ScriptMatchingWordSelectionBackground: EnumStudioStyleGuideColor
+declare extern type EnumFluidFidelity extends EnumItem with end
+UnixTimeCertificatePayloadTooLargeHandshakePayloadTooLargeInvalidCcsInvalidContentTypeInvalidCertificateStatusTypeInvalidCertRequestInvalidDhParamsInvalidEmptyPayloadInvalidKeyUpdateInvalidServerNameMessageTooLargeMessageTooShort
+UserCompletedVideo: EnumAdEventType
+World84: EnumKeyCode
+User: EnumRecommendationPreferenceTargetType
+Source: EnumTerrainLiquidMergeOperation
+function StartTestSession(self): nil
+function GetImageForKeyCode(self, keyCode: EnumKeyCode): ContentId
+all user-defined type functions must have an associated function definition
+PlacelaunchUnauthorized: EnumConnectionError
+Minus: EnumKeyCode
+failed to parse ECDSA private key as PKCS#8 or SEC1
+mcp-token
+function RegisterDefaultSessionKey(self, sessionKey: string): nil
+ButtonA: EnumKeyCode
+function setModerationModeEnabled(self, userId: number, enabled: boolean): boolean
+AICOOverlayText: EnumStudioStyleGuideColor
+-Found empty token while parsing accelerator: 
+function FromName(self, Name: string): EnumWhenUserFirstPlayed?
+function ReportLog(self, fingerprint: string, uuid: string, desc: string, attributes: { [string]: any }, annotations: { [string]: any }): boolean
+function SetSession(self, parentSid: string, childSid: string, tag: string, context: string?): nil
+UserAcquisitionSource: EnumUserAcquisitionSource_INTERNAL,
+    new: (time: number, value: any, interpolation: EnumKeyInterpolationMode) -> ValueCurveKey
+user_error = require("moonscript.errors").user_error
+event [crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\worker.rs:129
+bad __TAURI_INVOKE_KEY__ value received in ipc messageAonly alphanumeric, '-', '/', ':', '_' permitted for event names: 
+function FromName(self, Name: string): EnumKeyCode?
+GamepadDisconnected: RBXScriptSignal<EnumUserInputType>
+System DavidcancertablesprovedApril reallydriveritem">more">boardscolorscampusfirst || [];media.guitarfinishwidth:showedOther .php" assumelayerswilsonstoresreliefswedenCustomeasily your String
+Default: EnumFluidForces
+    UserIds: {number}
+Go: EnumReturnKeyType
+    setwriteproperty: (self: type, key: type, value: type?) -> (),
+["Luau Keyword Color"]: Color3
+function GetEnumItems(self): { EnumUserCFrame }
+WhenUserFirstPlayed: EnumWhenUserFirstPlayed_INTERNAL,
+Backquote: EnumKeyCode
+GamepadKeyCode: EnumKeyCode
+function CreateOrUpdateChannelPreferenceAsync(self, userId: number, channelId: string, placeId: number, channelContentPreference: EnumAnnotationChannelContentPreference): nil
+Friends: EnumUserAcquisitionSource
+"clear_acrylic()" is only available on Windows 10 v1809 or newer and Windows 11.user32.dll
+t_user_attentionrequest_user_attis_always_on_topset_skip_taskbarset_cursor_visible
+ModifierKey: EnumModifierKey_INTERNAL,
+function GetUserSets(self, userId: (User | number)): { any }
+timedownlifeleftbackcodedatashowonlysitecityopenjustlikefreeworktextyearoverbodyloveformbookplaylivelinehelphomesidemorewordlongthemviewfindpagedaysfullheadtermeachareafromtruemarkableuponhighdatelandnewsevennextcasebothpostusedmadehandherewhatnameLinkblogsizebaseheldmakemainuser') +holdendswithNewsreadweresigntakehavegameseencallpathwellplusmenufilmpartjointhislistgoodneedwayswestjobsmindalsologo
+DiffLineNumSeparatorBackground: EnumStudioStyleGuideColor
+   * A runtime generated key to ensure an IPC call comes from an initialized frame.
+DiffTextDeletionBackground: EnumStudioStyleGuideColor
+event [crates]\index.crates.io-1949cf8c6b5b557f\rmcp-2.2.0\src\transport\streamable_http_server\session\local.rs:1059error
+has_authority means set_username shouldn't fail
+%failed to parse Ed25519 private key: 
+declare extern type EnumAnalyticsCustomFieldKeys extends EnumItem with end
+Search: EnumUserAcquisitionSource
+KeyboardModeSwitchKeyCode: EnumKeyCode
+            key_exp
+declare extern type StudioUserService extends Instance with
+function SubscribeUnblock(self, userId: number): boolean
+World76: EnumKeyCode
+ButtonText: EnumStudioStyleGuideColor
+MutedByLocalUser: boolean
+function IsMotorSupported(self, inputType: EnumUserInputType, vibrationMotor: EnumVibrationMotor): boolean
+function GetKeyframeSequencesForSelectedRestPoseWithClip(self, modelInstance: Instance, restPoseSource: EnumRestPoseModel, animationIndex: number): { Instance }
+    UserRsvpStatus: EnumRsvpStatus?
+invalid HTTP method parsedinvalid HTTP version parsedinvalid HTTP version parsed (found HTTP2 preface)invalid URIURI too longinvalid HTTP header parsedinvalid content-length parsedinvalid transfer-encoding parsedunexpected transfer-encoding parsedmessage head is too largeinvalid HTTP status-code parsedinternal error inside Hyper and/or its dependencies, please reporterror from user's Body streamus
+Euro: EnumKeyCode
+function CreateVoxelBuffer_beta(self): VoxelBuffer
+function GetDeviceAccessToken(self): string
+Mid: EnumStudioStyleGuideColor
+function AwardBadge(self, userId: (User | number), badgeId: number): boolean
+A: EnumKeyCode
+declare extern type EnumUserCFrame extends EnumItem with end
+GuidNameChanged: RBXScriptSignal<(string, string)>
+KeyPressed: RBXScriptSignal<(string, string)>
+(SSL.com Root Certification Authority ECC0
+function FromValue(self, Value: number): EnumKeyCode?
+Semicolon: EnumKeyCode
+    local index = key_table[node_type]
+UserIdMode: EnumUserIdMode_INTERNAL,
+function FromName(self, Name: string): EnumStudioStyleGuideColor?
+XX: EnumUIDragSpeedAxisMapping
+Three: EnumKeyCode
+World7: EnumKeyCode
+"TextureGenerationService", "ThirdPartyUserService", "TimerService", "ToastNotificationService", "TouchInputService", "TraceRouteService", "TracerService", "TutorialService", "TweenService", "UGCAvatarService", "UGCValidationService", "UIDragDetectorService", "UniqueIdLookupService", "UnvalidatedAssetService", "UserGameSettings", "UserInputService", "UserService", "VRService", "VRStatusService", "
+World37: EnumKeyCode
+PromptRobloxSubscriptionPurchaseRequested: RBXScriptSignal<()>
+function PromptCancelSubscription(self, user: Player, subscriptionId: string): nil
+DiffLineNum: EnumStudioStyleGuideColor
+function BindActivate(self, userInputTypeForActivation: EnumUserInputType, ...: any): nil
+declare extern type UserService extends Instance with
+ButtonSelect: EnumKeyCode
+World67: EnumKeyCode
+function ShowProfile(self, platformUserId: string): nil
+L: EnumKeyCode
+SubscriberCancelled: EnumSubscriptionExpirationReason
+AttachmentPoint: CFrame
+World94: EnumKeyCode
+FluidFidelity: EnumFluidFidelity_INTERNAL,
+function FromValue(self, Value: number): EnumUserIdMode?
+declare extern type EnumFluidForces_INTERNAL extends Enum with
+function GetKeyframeSequence(self, assetId: ContentId): Instance
+declare function keypress(keycode: number): ()
+World18: EnumKeyCode
+Seven: EnumKeyCode
+ScriptNil: EnumStudioStyleGuideColor
+function GetPlayerPlaceInstanceAsync(self, userId: number): (boolean, string, number, string)
+ServerNameMaxFragmentLengthClientCertificateUrlTrustedCAKeysTruncatedHMACStatusRequestUserMappingClientAuthzServerAuthzCertificateTypeEllipticCurvesECPointFormatsSRPSignatureAlgorithmsUseSRTPHeartbeatALProtocolNegotiationSCTClientCertificateTypeServerCertificateTypePaddingExtendedMasterSecretCompressCertificateSessionTicketPreSharedKeyEarlyDataSupportedVersionsCookiePSKKeyExchangeModesTicketEarlyD
+-Sectigo Public Server Authentication Root R460
+KeypadFour: EnumKeyCode
+function SetModerationAccessKey(self, moderationAccessKey: string): nil
+Q: EnumKeyCode
+EmulatorBar: EnumStudioStyleGuideColor
+function SetItem(self, key: string, value: string?): nil
+session store load failed during restore
+Comment directive is ignored because it is placed after the first non-comment token
+function GetUserSubscriptionStatusAsync(self, user: Player, subscriptionId: string): { [string]: any }
+function SubscribeBlock(self, userId: number): boolean
+meta property="og:t<input type="text"  style="text-align:the development of tylesheet" type="tehtml; charset=utf-8is considered to betable width="100%" In addition to the contributed to the differences betweendevelopment of the It is important to </script>
+function UpdateAsync(self, key: string, transformFunction: ((number?, DataStoreKeyInfo) -> (number, { number }?, {}?))): (number?, DataStoreKeyInfo)
+Authorization: 
+OneAttachment: EnumOrientationAlignmentMode
+declare extern type DataStoreKey extends Instance with
+ColorPickerFrame: EnumStudioStyleGuideColor
+declare ColorSequenceKeypoint: {
+Quote: EnumKeyCode
+function ResetKeyboardMode(self): nil
+function ListVersionsAsync(self, key: string, sortDirection: EnumSortDirection?, minDate: number?, maxDate: number?, pageSize: number?): DataStoreVersionPages
+.setAttribute(Administration= new Array();<![endif]-->
+        && keys.every(
+    FnArgsDef = sym("(") * White * Ct(FnArgDefList ^ -1) * (key("using") * Ct(NameList + Space * "nil") + Ct("")) * White * sym(")") + Ct("") * Ct(""),
+SecurityKeyMismatch: EnumConnectionError
+function GetFriendsAsync(self, userId: (User | number)): FriendPages
+nkListProgramLiveContentLockMediaAppsMediaAudioTrackMediaLastMediaSkipBackwardMediaSkipForwardMediaStepBackwardMediaStepForwardMediaTopMenuNavigateInNavigateNextNavigateOutNavigatePreviousNextFavoriteChannelNextUserProfileOnDemandPairingPinPDownPinPMovePinPTogglePinPUpPlaySpeedDownPlaySpeedResetPlaySpeedUpRandomToggleRcLowBatteryRecordSpeedNextRfBypassScanChannelsToggleScreenModeNextSettingsSplitS
+World43: EnumKeyCode
+function GetEnumItems(self): { EnumStudioStyleGuideColor }
+    keywords[chars] = true
+Attachment1: EnumActuatorRelativeTo
+declare extern type TelemetryService extends Instance with

@@ -1,0 +1,6 @@
+﻿# vendor binaries are not redistributed
+*.exe
+*.dll
+*.zip
+analysis/dump_*/
+*.bin

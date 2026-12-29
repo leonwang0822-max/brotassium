@@ -1,0 +1,338 @@
+[
+ {
+  "name": "shell_30CBD000_0061F018_838059.text",
+  "dump": "shell",
+  "size": 838059,
+  "kind": "text",
+  "head": "--#METADATA#{\"CREATABLE_INSTANCES\": [\"AccessoryDescription\", \"Accoutrement\", \"Accessory\", \"Hat\", \"AdPortal\", \"AdvancedDr"
+ },
+ {
+  "name": "shell_CE09F000_000529DD_182630.js",
+  "dump": "shell",
+  "size": 182630,
+  "kind": "js",
+  "head": "|`;for(let n=0;n<t.length;n++)at.set(t.charCodeAt(n),1);const e=\".,;:\";for(let n=0;n<e.length;n++)at.set(e.charCodeAt(n)"
+ },
+ {
+  "name": "shell_CDFC0000_00011C3D_182620.js",
+  "dump": "shell",
+  "size": 182620,
+  "kind": "js",
+  "head": "|`;for(let n=0;n<t.length;n++)at.set(t.charCodeAt(n),1);const e=\".,;:\";for(let n=0;n<e.length;n++)at.set(e.charCodeAt(n)"
+ },
+ {
+  "name": "shell_CFE84000_0002933D_182620.js",
+  "dump": "shell",
+  "size": 182620,
+  "kind": "js",
+  "head": "|`;for(let n=0;n<t.length;n++)at.set(t.charCodeAt(n),1);const e=\".,;:\";for(let n=0;n<e.length;n++)at.set(e.charCodeAt(n)"
+ },
+ {
+  "name": "renderer_7BC00A08_00000000_145871.text",
+  "dump": "renderer",
+  "size": 145871,
+  "kind": "text",
+  "head": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1920 1080\" preserveAspectRatio=\"xMidYMid slice\"><defs>\n<linearGradi"
+ },
+ {
+  "name": "renderer_7BC00EE4_0002800C_145871.text",
+  "dump": "renderer",
+  "size": 145871,
+  "kind": "text",
+  "head": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1920 1080\" preserveAspectRatio=\"xMidYMid slice\"><defs>\n<linearGradi"
+ },
+ {
+  "name": "renderer_7BC00EE4_0000000C_145859.css",
+  "dump": "renderer",
+  "size": 145859,
+  "kind": "css",
+  "head": ".codicon-add:before { content: '\\ea60'; }\n.codicon-plus:before { content: '\\ea60'; }\n.codicon-gist-new:before { content:"
+ },
+ {
+  "name": "renderer_7BC00EE4_0005000C_138254.css",
+  "dump": "renderer",
+  "size": 138254,
+  "kind": "css",
+  "head": ".codicon-add:before { content: '\\ea60'; }\n.codicon-plus:before { content: '\\ea60'; }\n.codicon-gist-new:before { content:"
+ },
+ {
+  "name": "renderer_FFC3D9DC_01BB4520_132315.text",
+  "dump": "renderer",
+  "size": 132315,
+  "kind": "text",
+  "head": "{\"nurturing_campaign_metadata\": [{\"campaign_id\": \"SitePinningPromo\",\"notification_id_int\": 920,\"notification_category\": "
+ },
+ {
+  "name": "renderer_FFC3D9DC_0261A110_116584.text",
+  "dump": "renderer",
+  "size": 116584,
+  "kind": "text",
+  "head": "eyI4IjogeyIwIjogW3siZXhwIjogIi4qZmF2b3BlblxcLmNvbVxcLy4qIiwgInJ1bGUiOiAicmVnZXgifSwgeyJleHAiOiAiLipcXC5iZFxcLmRzenRmc29c"
+ },
+ {
+  "name": "renderer_1CB01000_00A9AE24_101550.css",
+  "dump": "renderer",
+  "size": 101550,
+  "kind": "css",
+  "head": ".codicon-add:before { content: '\\ea60'; }\n.codicon-plus:before { content: '\\ea60'; }\n.codicon-gist-new:before { content:"
+ },
+ {
+  "name": "renderer_1CB01000_00BDB4A8_101550.css",
+  "dump": "renderer",
+  "size": 101550,
+  "kind": "css",
+  "head": ".codicon-add:before { content: '\\ea60'; }\n.codicon-plus:before { content: '\\ea60'; }\n.codicon-gist-new:before { content:"
+ },
+ {
+  "name": "shell_CB747000_0001256D_68867.js",
+  "dump": "shell",
+  "size": 68867,
+  "kind": "js",
+  "head": "|`;for(let n=0;n<t.length;n++)at.set(t.charCodeAt(n),1);const e=\".,;:\";for(let n=0;n<e.length;n++)at.set(e.charCodeAt(n)"
+ },
+ {
+  "name": "renderer_1CB01000_00A89FC8_66319.text",
+  "dump": "renderer",
+  "size": 66319,
+  "kind": "text",
+  "head": "--vscode-icon-add-content: '\\ea60'; --vscode-icon-add-font-family: 'codicon'; --vscode-icon-plus-content: '\\ea60'; --vsc"
+ },
+ {
+  "name": "renderer_FFC3D9DC_01C28270_54243.text",
+  "dump": "renderer",
+  "size": 54243,
+  "kind": "text",
+  "head": "{\"namespace\":\"networkingPrivate\",\"functions\":[{\"name\":\"getProperties\",\"type\":\"function\",\"parameters\":[{\"type\":\"string\",\""
+ },
+ {
+  "name": "shell_CB747000_0000550F_53255.js",
+  "dump": "shell",
+  "size": 53255,
+  "kind": "js",
+  "head": "\"),n}function T(t,e,...n){return Fn(typeof t==\"number\"?oi(t,e):e,n)}function oi(t,e){var r;const n=(r=ai())==null?void 0"
+ },
+ {
+  "name": "shell_CDFC0000_00004BDF_53255.js",
+  "dump": "shell",
+  "size": 53255,
+  "kind": "js",
+  "head": "\"),n}function T(t,e,...n){return Fn(typeof t==\"number\"?oi(t,e):e,n)}function oi(t,e){var r;const n=(r=ai())==null?void 0"
+ },
+ {
+  "name": "shell_CE09F000_0004597F_53255.js",
+  "dump": "shell",
+  "size": 53255,
+  "kind": "js",
+  "head": "\"),n}function T(t,e,...n){return Fn(typeof t==\"number\"?oi(t,e):e,n)}function oi(t,e){var r;const n=(r=ai())==null?void 0"
+ },
+ {
+  "name": "shell_CFE84000_0001C2DF_53255.js",
+  "dump": "shell",
+  "size": 53255,
+  "kind": "js",
+  "head": "\"),n}function T(t,e,...n){return Fn(typeof t==\"number\"?oi(t,e):e,n)}function oi(t,e){var r;const n=(r=ai())==null?void 0"
+ },
+ {
+  "name": "shell_CDF1D000_000099DF_52577.js",
+  "dump": "shell",
+  "size": 52577,
+  "kind": "js",
+  "head": "\"),n}function T(t,e,...n){return Fn(typeof t==\"number\"?oi(t,e):e,n)}function oi(t,e){var r;const n=(r=ai())==null?void 0"
+ },
+ {
+  "name": "renderer_FFC3D9DC_011A1920_48093.text",
+  "dump": "renderer",
+  "size": 48093,
+  "kind": "text",
+  "head": "--color-app-menu-highlight-severity-low--color-app-menu-highlight-severity-high--color-app-menu-highlight-severity-mediu"
+ },
+ {
+  "name": "renderer_FFC3D9DC_014817D9_47570.text",
+  "dump": "renderer",
+  "size": 47570,
+  "kind": "text",
+  "head": "\n    # wildcardFilter = \"*.txt\") before any explicit -Filter.\n    if ($wildcardFilter) {\n        $results = @($results |"
+ },
+ {
+  "name": "renderer_1BAB22F0_007C71B3_44469.text",
+  "dump": "renderer",
+  "size": 44469,
+  "kind": "text",
+  "head": "\n<cr-iconset name=\"cr20\" size=\"20\">\n  <svg>\n    <defs>\n      <!--\n      Keep these in sorted order by id=\"\".\n      -->\n "
+ },
+ {
+  "name": "renderer_FFC3D9DC_014698E0_43383.js",
+  "dump": "renderer",
+  "size": 43383,
+  "kind": "js",
+  "head": "\n# Copyright (C) Microsoft Corporation. All rights reserved.\n#\n# Broker-mediated CIM/WMI proxy module for LPAC sandboxed"
+ },
+ {
+  "name": "renderer_FFC3D9DC_01C06EA0_43117.text",
+  "dump": "renderer",
+  "size": 43117,
+  "kind": "text",
+  "head": "{\"namespace\":\"automation\",\"functions\":[{\"name\":\"getDesktop\",\"type\":\"function\",\"parameters\":[],\"returns_async\":{\"paramete"
+ },
+ {
+  "name": "renderer_1CB01000_0042001C_36703.css",
+  "dump": "renderer",
+  "size": 36703,
+  "kind": "css",
+  "head": ".monaco-editor .inputarea.ime-input { background-color: rgba(255, 255, 255, 0.04); }\n.monaco-editor .view-overlays .curr"
+ },
+ {
+  "name": "renderer_1CB01000_008E88A8_36703.css",
+  "dump": "renderer",
+  "size": 36703,
+  "kind": "css",
+  "head": ".monaco-editor .inputarea.ime-input { background-color: rgba(255, 255, 255, 0.04); }\n.monaco-editor .view-overlays .curr"
+ },
+ {
+  "name": "renderer_1CB01000_00B0001C_34769.css",
+  "dump": "renderer",
+  "size": 34769,
+  "kind": "css",
+  "head": ".monaco-editor .inputarea.ime-input { background-color: #fffffe; }\n.monaco-editor .view-overlays .current-line-exact { b"
+ },
+ {
+  "name": "renderer_1CB01000_00BF4164_34769.css",
+  "dump": "renderer",
+  "size": 34769,
+  "kind": "css",
+  "head": ".monaco-editor .inputarea.ime-input { background-color: #fffffe; }\n.monaco-editor .view-overlays .current-line-exact { b"
+ },
+ {
+  "name": "renderer_FFC3D9DC_02131CD0_31432.text",
+  "dump": "renderer",
+  "size": 31432,
+  "kind": "text",
+  "head": "{\"nurturing_campaign_metadata\": [{\"campaign_id\": \"Test_Campaign1\",\"notification_id_int\": 438,\"group_id\": \"Group_Test_Gro"
+ },
+ {
+  "name": "renderer_FFC3D9DC_027B4550_31261.text",
+  "dump": "renderer",
+  "size": 31261,
+  "kind": "text",
+  "head": "[[{\\U00000030\\U0000FE00}][{\\U00002205\\U0000FE00}][{\\U00002229\\U0000FE00}][{\\U0000222A\\U0000FE00}][{\\U00002268\\U0000FE00}"
+ },
+ {
+  "name": "renderer_1CB01000_005C4A54_30641.js",
+  "dump": "renderer",
+  "size": 30641,
+  "kind": "js",
+  "head": "globalParams = {'sdkVersion': 7,'useNativeEvent': true,'usePostMessageWithAdditionalObjects': true};(()=>{if(window.Embe"
+ },
+ {
+  "name": "renderer_7BC00548_0000000C_30640.js",
+  "dump": "renderer",
+  "size": 30640,
+  "kind": "js",
+  "head": "globalParams = {'sdkVersion': 7,'useNativeEvent': true,'usePostMessageWithAdditionalObjects': true};(()=>{if(window.Embe"
+ },
+ {
+  "name": "renderer_FFC3D9DC_01757030_30518.js",
+  "dump": "renderer",
+  "size": 30518,
+  "kind": "js",
+  "head": "(()=>{if(window.EmbeddedBrowserWebView){window.chrome||(window.chrome={});const e=window.EmbeddedBrowserWebView,t=global"
+ },
+ {
+  "name": "renderer_FFC3D9DC_01CD11A0_29862.text",
+  "dump": "renderer",
+  "size": 29862,
+  "kind": "text",
+  "head": "{\"namespace\":\"autofillPrivate\",\"types\":[{\"id\":\"autofillPrivate.AccountInfo\",\"properties\":{\"email\":{\"name\":\"email\",\"type\""
+ },
+ {
+  "name": "renderer_FFC3D9DC_01D0EC40_29358.text",
+  "dump": "renderer",
+  "size": 29358,
+  "kind": "text",
+  "head": "{\"namespace\":\"developerPrivate\",\"functions\":[{\"name\":\"launchFeedback\",\"type\":\"function\",\"parameters\":[{\"type\":\"string\",\""
+ },
+ {
+  "name": "renderer_FFC3D9DC_009E6D1F_28037.text",
+  "dump": "renderer",
+  "size": 28037,
+  "kind": "text",
+  "head": "?$pure half4 sk_error(){return half4(1.,0.,0.,1.);}$pure half4 sk_passthrough(half4 a){return a;}$pure half4 sk_rgb_opaq"
+ },
+ {
+  "name": "renderer_1CB01000_00E8001C_27511.text",
+  "dump": "renderer",
+  "size": 27511,
+  "kind": "text",
+  "head": "[0,0,0,51229,51255,12,44061,44087,12,127462,127487,6,7083,7085,5,47645,47671,12,54813,54839,12,128678,128678,14,3270,327"
+ },
+ {
+  "name": "renderer_FFC3D9DC_0148D402_25369.text",
+  "dump": "renderer",
+  "size": 25369,
+  "kind": "text",
+  "head": "\n\n#region WinEvent Helpers\n\n$script:EventLogAuditSuccessKeyword = '9007199254740992' #0x0020000000000000\n$script:EventLo"
+ },
+ {
+  "name": "renderer_7BC003DC_0000D7CC_24919.js",
+  "dump": "renderer",
+  "size": 24919,
+  "kind": "js",
+  "head": "st r of t){const t=this.getObjectByObjectId(r);if(t){const s=this._getProxyOptions(t);s&&s.remoteSequenceId<=e&&(delete "
+ },
+ {
+  "name": "renderer_7BC003DC_000158DC_24543.js",
+  "dump": "renderer",
+  "size": 24543,
+  "kind": "js",
+  "head": "nProperty(this._serializationOptionsPropertyName)&&(t=e.parameters.result[this._serializationOptionsPropertyName].cache_"
+ },
+ {
+  "name": "renderer_FFC3D9DC_01995710_23965.text",
+  "dump": "renderer",
+  "size": 23965,
+  "kind": "text",
+  "head": "--color-ref-primary0--color-ref-primary10--color-ref-primary20--color-ref-primary25--color-ref-primary30--color-ref-prim"
+ },
+ {
+  "name": "renderer_FFC3D9DC_01586200_22624.text",
+  "dump": "renderer",
+  "size": 22624,
+  "kind": "text",
+  "head": "Every day at 7:30am, build me a daily brief page using the whole following prompt.\n\n# Daily Brief\n\nGenerate a personaliz"
+ },
+ {
+  "name": "shell_30CBD000_00602C6A_21929.text",
+  "dump": "shell",
+  "size": 21929,
+  "kind": "text",
+  "head": "local Transformer\r\nTransformer = require(\"moonscript.transform.transformer\").Transformer\r\nlocal NameProxy, LocalName, is"
+ },
+ {
+  "name": "renderer_FFC3D9DC_0147425A_21066.text",
+  "dump": "renderer",
+  "size": 21066,
+  "kind": "text",
+  "head": " [PSCustomObject]@{} blocked in ConstrainedLanguage.\n        $config = @{\n            InterfaceAlias       = $adapter.Na"
+ },
+ {
+  "name": "renderer_FFC3D9DC_011ADDE0_21021.text",
+  "dump": "renderer",
+  "size": 21021,
+  "kind": "text",
+  "head": "--color-edge-account-transfer-icon-background--color-edge-account-transfer-icon-color--color-edge-avatar-button-highligh"
+ },
+ {
+  "name": "shell_30CBD000_005EFC5F_20482.text",
+  "dump": "shell",
+  "size": 20482,
+  "kind": "text",
+  "head": "local util = require(\"moonscript.util\")\r\nlocal dump = require(\"moonscript.dump\")\r\nlocal transform = require(\"moonscript."
+ },
+ {
+  "name": "renderer_1CB01000_0100001C_20041.text",
+  "dump": "renderer",
+  "size": 20041,
+  "kind": "text",
+  "head": "{\"_common\":[8232,32,8233,32,5760,32,8192,32,8193,32,8194,32,8195,32,8196,32,8197,32,8198,32,8200,32,8201,32,8202,32,8287"
+ }
+]
