@@ -1,6 +1,10 @@
-﻿# vendor binaries are not redistributed
+﻿# vendor binaries / build output
 *.exe
 *.dll
 *.zip
-analysis/dump_*/
 *.bin
+build/
+dist/
+__pycache__/
+*.pyc
+analysis/dump_*/
