@@ -1,0 +1,21 @@
+{
+ "first": 1798512004,
+ "last": 1798512004,
+ "version": {
+  "versionPotassium": "2.7.6",
+  "versionRoblox": "version-52ce6b53b208434f",
+  "versionUI": "1.0.7",
+  "versionUIv2": "1.8.1"
+ },
+ "hashes": {
+  "Decompiler.exe": "eb9cdc2394b3a807de2edb19d7dc1b8115227e4bc5686a93cd9f712de5b4952f",
+  "Potassium.dll": "9ea5635566d489d7b18d84e7ac7a882b56c79248564b79af29a63d3a3b478a61",
+  "Potassium.exe": "eb49692a22b6d911baba253804fc6cb6ed44f957c6820fd990dc4d079ffb40ad",
+  "UJHTsWfaQaTkMszMqHbjxeufjJRbDyJL.dll": "0f267a4db4a979c1e9978624c407bbffcd895bccaad260bb55e7ea910eb7be16",
+  "UJHTsWfaQaTkMszMqHbjxeufjJRbDyJL.exe": "00c1128e7107ac7e871b80495a8b2432bc24cf87a78d48134ed25409f17ad063",
+  "gui.zip": "c5dbe2f634abcf1f87a73e1f4d852f682079ddd086e67061f11b86387a509cbb"
+ },
+ "auth": "status-403",
+ "moved_at": null,
+ "events": []
+}

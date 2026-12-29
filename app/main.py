@@ -21,12 +21,14 @@ import subprocess
 import sys
 import threading
 import time
+import queue
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from core import offsets as offmod  # noqa: E402
+from core import watch as watchmod  # noqa: E402
 
 APP_NAME = "Brotassium"
 CFG_DIR = Path(os.environ.get("LOCALAPPDATA", ".")) / APP_NAME
@@ -147,10 +149,12 @@ class App(tk.Tk):
         self.title(f"{APP_NAME} - no login")
         self.geometry("980x640")
         self.minsize(860, 560)
+        self._ui_q = queue.Queue()
         self.cfg = load_cfg()
         self.sigdb = offmod.DEFAULT_SIGDB
         self.golden_path = Path(__file__).resolve().parent.parent / "core" / "golden.json"
         self._build()
+        self._drain_ui()
 
     # -- layout
     def _build(self):
@@ -161,9 +165,11 @@ class App(tk.Tk):
         self.tab_attach = ttk.Frame(nb)
         self.tab_offsets = ttk.Frame(nb)
         self.tab_diag = ttk.Frame(nb)
+        self.tab_watch = ttk.Frame(nb)
         nb.add(self.tab_attach, text="Attach")
         nb.add(self.tab_offsets, text="Offsets")
         nb.add(self.tab_diag, text="Diagnostics")
+        nb.add(self.tab_watch, text="Watch")
         nb.pack(fill="both", expand=True)
 
         # ---- attach tab
@@ -209,13 +215,23 @@ class App(tk.Tk):
         self.txt_diag = tk.Text(f, height=30, wrap="word", font=("Consolas", 9))
         self.txt_diag.pack(fill="both", expand=True, padx=6, pady=6)
 
+        # ---- watch tab
+        f = self.tab_watch
+        top = ttk.Frame(f); top.pack(fill="x", **pad)
+        ttk.Button(top, text="Check now", command=self.do_watch_once).pack(side="left")
+        self.btn_watch = ttk.Button(top, text="Start watching", command=self.toggle_watch)
+        self.btn_watch.pack(side="left", padx=6)
+        ttk.Label(top, text="(tells you WHICH kind of waiting you are doing)").pack(side="left", padx=8)
+        self.txt_watch = tk.Text(f, height=28, wrap="word", font=("Consolas", 9))
+        self.txt_watch.pack(fill="both", expand=True, padx=6, pady=6)
+        self._watching = False
+
         self.refresh_clients()
         self.refresh_builds()
 
     # -- helpers
     def log(self, s: str):
-        self.txt_log.insert("end", s.rstrip() + "\n")
-        self.txt_log.see("end")
+        self._post(self.txt_log, s)
 
     def _pick_bin(self):
         d = filedialog.askdirectory(initialdir=self.var_bin.get())
@@ -280,14 +296,14 @@ class App(tk.Tk):
 
     # -- offsets
     def do_scan(self):
+        say = lambda s: self._post(self.txt_off, s)
         name = self.var_build.get()
         builds = {b.name: b for b in list_roblox_builds()}
         if name not in builds:
             messagebox.showwarning(APP_NAME, "Pick a Roblox build first.")
             return
         exe = builds[name] / "RobloxPlayerBeta.exe"
-        self.txt_off.delete("1.0", "end")
-        self.txt_off.insert("end", f"scanning {exe}\n\n")
+        say(f"scanning {exe}\n")
 
         def run():
             try:
@@ -307,10 +323,10 @@ class App(tk.Tk):
                     lines += ["", "diff vs golden:", json.dumps(rep, indent=1)]
                 else:
                     lines += ["", "no golden.json yet - hit 'Promote to golden' to create the baseline"]
-                self.txt_off.delete("1.0", "end")
-                self.txt_off.insert("end", "\n".join(lines))
+                for ln in lines:
+                    say(ln)
             except Exception as e:
-                self.txt_off.insert("end", f"\n[!] {e}\n")
+                say(f"[!] {e}")
 
         threading.Thread(target=run, daemon=True).start()
 
@@ -321,20 +337,71 @@ class App(tk.Tk):
             return
         cur = offmod.harvest(str(builds[name] / "RobloxPlayerBeta.exe"), self.sigdb, build=name)
         self.golden_path.write_text(cur.to_json(), encoding="utf-8")
-        self.txt_off.insert("end", f"\n[+] golden written -> {self.golden_path}\n")
+        self._post(self.txt_off, f"[+] golden written -> {self.golden_path}")
+
+    # -- watch: is "waiting" actually going anywhere?
+    # Tk is single-threaded: workers may never touch widgets directly.
+    # All text goes through a queue drained by the main loop.
+    def _post(self, widget, line: str):
+        try:
+            self._ui_q.put((widget, line))
+        except Exception:
+            pass
+
+    def _drain_ui(self):
+        try:
+            while True:
+                widget, line = self._ui_q.get_nowait()
+                widget.insert("end", line.rstrip() + "\n")
+                widget.see("end")
+        except queue.Empty:
+            pass
+        self.after(120, self._drain_ui)
+
+    def _watch_say(self, line: str):
+        self._post(self.txt_watch, line)
+
+    def do_watch_once(self):
+        def run():
+            try:
+                watchmod.tick(say=self._watch_say)
+            except Exception as e:
+                self._watch_say(f"[!] {e}")
+        threading.Thread(target=run, daemon=True).start()
+
+    def toggle_watch(self):
+        if self._watching:
+            self._watching = False
+            self.btn_watch.config(text="Start watching")
+            self._watch_say("[*] stopped")
+            return
+        self._watching = True
+        self.btn_watch.config(text="Stop watching")
+
+        def run():
+            import io, contextlib
+            while self._watching:
+                try:
+                    watchmod.tick(say=self._watch_say)
+                except Exception as e:
+                    self._watch_say(f"[!] {e}")
+                for _ in range(watchmod.INTERVAL):
+                    if not self._watching:
+                        break
+                    time.sleep(1)
+        threading.Thread(target=run, daemon=True).start()
 
     # -- diagnostics: the honest "why did it fail" panel
     def do_diag(self):
+        bin_dir = Path(self.var_bin.get())        # read Tk var on the main thread
         self.txt_diag.delete("1.0", "end")
 
         def say(s):
-            self.txt_diag.insert("end", s.rstrip() + "\n")
-            self.txt_diag.see("end")
+            self._post(self.txt_diag, s)
 
         def run():
             say(f"{APP_NAME} diagnostics  {time.strftime('%Y-%m-%d %H:%M:%S')}\n")
 
-            bin_dir = Path(self.var_bin.get())
             say(f"injector      {(bin_dir / 'bin' / 'Potassium.exe').exists()}")
             say(f"payload       {(bin_dir / 'bin' / 'Potassium.dll').exists()}")
             say(f"account refs  none (no user.bin, no JWT, no api.potassium.pro in this app)")

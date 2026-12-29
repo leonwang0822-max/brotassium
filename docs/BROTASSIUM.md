@@ -90,3 +90,64 @@ core/golden.json   baseline (empty until a real scan succeeds)
 
 Lab tooling for an asset the operator owns. Vendor binaries are not redistributed; the
 release ships only `Brotassium.exe`.
+
+---
+
+## v1.1.0 — Watch tab, and what `/hashes` revealed
+
+### `/hashes` comparison (2026-12-28)
+
+```
+Potassium.dll   server 9ea56355...   local 0f267a4d...   DIFF
+Potassium.exe   server eb49692a...   local 00c1128e...   DIFF
+Decompiler.exe  server eb9cdc23...   local eb9cdc23...   SAME
+UJHTsWfaQaTkMszMqHbjxeufjJRbDyJL.dll -> 0f267a4d... = local Potassium.dll
+UJHTsWfaQaTkMszMqHbjxeufjJRbDyJL.exe -> 00c1128e... = local bin\Potassium.exe
+```
+
+The server hosts **two sets**: a version-pinned pair (the id from `/resource`, which is what
+the operator has) and an unprefixed, newer pair. So the local copy is **not stale** — it is
+one of the two currently-valid builds. That also explains why `(3).zip` and `(4).zip` are
+byte-identical.
+
+### Why "wait" needed a measuring instrument
+
+Waiting has three outcomes and they look identical from the outside:
+
+| kind | watcher signature | meaning |
+| --- | --- | --- |
+| event resolved | auth host flips to `json-ok` | **works, attach** |
+| they shipped something | `/version` or `/hashes` changed recently | keep waiting |
+| project is dead | nothing moves for 7 days | waiting is wasted time |
+
+`core/watch.py` distinguishes them. It is deliberately silent unless something moved, and
+it prints a verdict:
+
+```
+ALIVE          auth host answered JSON        -> run Brotassium and attach
+ALIVE_BUILDING something shipped recently     -> keep waiting
+FROZEN         nothing moved in 7 days        -> patch the payload instead
+```
+
+Measured baseline (2026-12-28 21:37, this network):
+
+```
+baseline  build=2.7.6  auth=status-403
+quiet     build=2.7.6  auth=status-403
+```
+
+### The 403 has two forms, which matters for "wait" and "change IP"
+
+| source | response |
+| --- | --- |
+| this host's IP `12.12.113.11` | `Sorry, you have been blocked` (hard WAF block) |
+| r.jina.ai (other ASN/country) | `Just a moment...` (JS challenge only) |
+| nonexistent sibling host | TLS EOF (not configured) |
+| any path on the auth host | 403 — **no 404 anywhere**, so the rule is host-wide |
+| any path on files./root | normal 404 |
+
+Certificate for the auth host is dedicated and valid to **2027-02-26**, so the hostname is
+still configured at the edge — the routing behind it is what is dead.
+
+Consequence: another IP can change *which wall* you hit, but only the `json-ok` form makes
+injection work. A JS challenge is just as fatal to a native injector as a hard block.
